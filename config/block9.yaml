@@ -1,0 +1,8 @@
+# Table0 block 9, loaded at 0x8017B410
+sha1: c4dc7e4055ca149bf0ccc56e2f4bb75118a8c26c
+files:
+  - [0x0, c, diedemo]
+  - [0x1490, c, diespr]
+  - [0x2F60, .rodata, diespr]
+  - [0x2FB0, .data, diedemo]
+  - [0x3350, .data, diespr]

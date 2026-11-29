@@ -1,0 +1,53 @@
+Config_key_hilite = 0x8017B410; // module=config
+Config = 0x8017B4A4; // module=config
+Config_main = 0x8017B558; // module=config
+Config_fade_in_wait = 0x8017B574; // module=config
+Config_fade_out_set = 0x8017B5CC; // module=config
+Config_fade_out_wait = 0x8017B6B0; // module=config
+Config_init = 0x8017B89C; // module=config
+Config_exit = 0x8017BA84; // module=config
+Config_padd_main = 0x8017BB98; // module=config
+Config_padd_opt = 0x8017BC1C; // module=config
+Config_key_trans = 0x8017BF9C; // module=config
+Config_padd_con = 0x8017C020; // module=config
+Config_padd_snd = 0x8017C480; // module=config
+Config_padd_clr = 0x8017CFE4; // module=config
+Config_padd_res = 0x8017D07C; // module=config
+Config_move = 0x8017D468; // module=config
+Config_main_trans = 0x8017D5C4; // module=config
+Config_suuji_trans = 0x8017D9A0; // module=config
+Config_lrgb = 0x8017DB90; // module=config
+Config_suuji = 0x8017DC48; // module=config
+Cnf_st = 0x8017DE20;
+Botan_offset = 0x8017DE2C;
+Cnf_char = 0x8017DE38;
+Cnf_work = 0x8017DF58;
+Mojiretu = 0x8017E210;
+Cnf_key_sprt = 0x8017E300;
+Config_tblj = 0x8017E530;
+Config_padd = 0x8017E548;
+Cnf_img = 0x8017E55C;
+Cnf_key_img = 0x8017E594;
+Cnf_tex_end = 0x8017E5B0;
+Cnf_bak_view = 0x8017E5B4;
+Cnf_bak_bg_no = 0x8017E5B8;
+Cnf_bg_idx = 0x8017E5BC;
+Cnf_key_idx = 0x8017E5BD;
+Cnf_debug = 0x8017E5BE;
+Cnf_status = 0x8017E5BF;
+D_8017E5C0 = 0x8017E5C0;
+Cnf_vol_step = 0x8017E5C1;
+Cnf_out_wait = 0x8017E5C2;
+Cnf_vol_cnt = 0x8017E5C3;
+Cnf_cur = 0x8017E5C4;
+Cnf_r_no = 0x8017E5C9;
+Cnf_kido = 0x8017E5CA;
+Cnf_bak_scrl_type = 0x8017E5CB;
+Cnf_mode_naw = 0x8017E5CC;
+Cnf_mode_next = 0x8017E5CD;
+Bak_cut = 0x8017E5CE;
+B_rgb = 0x8017E5D0;
+pBak_light = 0x8017E5D4;
+pOprim = 0x8017E5D8;
+Suuji = 0x8017E5DC;
+Cnf_Oprim = 0x8017E9E4;

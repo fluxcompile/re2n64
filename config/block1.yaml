@@ -1,0 +1,28 @@
+# Table0 block 1, loaded at 0x8017B410
+sha1: 1f2e8005406e9ac32fba6bfd370975366f7f987e
+files:
+  - [0x0, c, n64glue]
+  - [0x398, c, getbits]
+  - [0xB20, c, getblk]
+  - [0x1CE0, c, gethdr]
+  - [0x29A0, c, getpic]
+  - [0x3E50, c, getvlc]
+  - [0x4680, c, idct]
+  - [0x4C60, c, n64mem]
+  - [0x4D40, c, motion]
+  - [0x51E0, c, movie_cue]
+  - [0x5610, c, movie_vi]
+  - [0x5C10, c, mpeg2dec]
+  - [0x6490, c, recon]
+  # RSP microcode from here on (it ends with the usual SP_STATUS write and break, uses
+  # LWC2/SWC2 vector loads/stores and polls the SP DMA registers): not CPU code
+  - [0x8C50, c, ucode]
+  - [0x96B0, .rodata, n64glue]
+  - [0x96E0, .rodata, gethdr]
+  - [0x9710, .data, n64glue]
+  - [0x9740, .data, getpic]
+  - [0x9760, .data, getvlc]
+  - [0xA050, .data, n64mem]
+  - [0xA060, .data, movie_cue]
+  - [0xA090, .data, mpeg2dec]
+  - [0xB890, .data, idct]

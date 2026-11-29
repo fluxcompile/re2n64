@@ -1,0 +1,47 @@
+Em129 = 0x80161CF0; // module=em29
+Em29_Init = 0x80161FFC; // module=em29
+Em29_Move = 0x801621D8; // module=em29
+Em29_taiki_br = 0x80162254; // module=em29
+Em29_taiki = 0x8016225C; // module=em29
+Em29_run_br = 0x80162330; // module=em29
+Em29_run = 0x80162338; // module=em29
+Em29_fly_br = 0x801625A4; // module=em29
+Em29_fly = 0x801625AC; // module=em29
+Em29_hold_br = 0x80162B58; // module=em29
+Em29_hold = 0x80162B60; // module=em29
+Em29_fall_br = 0x80162D4C; // module=em29
+Em29_fall = 0x80162D54; // module=em29
+Em29_die_ck = 0x80163020; // module=em29
+Em29_Die = 0x80163040; // module=em29
+Em29_Scenario = 0x801630C8; // module=em29
+Em29_Dead = 0x801630D0; // module=em29
+Em29_die0 = 0x801630D8; // module=em29
+Em29_die1 = 0x80163280; // module=em29
+Em129_Pldm = 0x80163338; // module=em29
+Em29_Pl00 = 0x80163388; // module=em29
+Em29_Pl0f = 0x80163454; // module=em29
+Em29_Dir_set = 0x801634C8; // module=em29
+Em29_sel_hold = 0x8016358C; // module=em29
+Dm_eff = 0x80163638; // module=em29
+Dm_eff_disp = 0x801636E4; // module=em29
+Dm_eff_explosion = 0x80163760; // module=em29
+D_801637C0 = 0x801637C0;
+Em23_life = 0x80163830;
+Em23_life_easy = 0x80163832;
+Em2a_life = 0x80163834;
+Em2a_life_easy = 0x80163848;
+Em2b_life = 0x8016385C;
+Em2b_life_easy = 0x8016385E;
+Hold_rumble_tbl = 0x80163860;
+Em29_pldm_tbl = 0x801638E4;
+Em29_routine_0 = 0x801638EC;
+Em29_mv_br = 0x8016390C;
+Em29_mv = 0x80163920;
+Em29_die = 0x80163934;
+Hold_tbl = 0x8016393C;
+D_80163AFC = 0x80163AFC;
+Hold_info = 0x80163B00;
+Hold_num = 0x80163B04;
+Critical_flg = 0x80163B08;
+Hold_time = 0x80163B0C;
+Hold_dead_time = 0x80163B10;

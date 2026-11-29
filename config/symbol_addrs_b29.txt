@@ -1,0 +1,118 @@
+Em133 = 0x80161CF0; // module=em33
+Em33_Init = 0x80161EC8; // module=em33
+Em33_Move = 0x80162114; // module=em33
+Em33_Mv_tojo = 0x80162194; // module=em33
+Em33_Mv_tojo00 = 0x801621C8; // module=em33
+Em33_Mv_tojo10 = 0x80162314; // module=em33
+Mv_tojo20_0 = 0x80162390; // module=em33
+Mv_tojo20_1 = 0x801623E4; // module=em33
+Em33_Mv_tojo20 = 0x80162444; // module=em33
+Em33_Mv_tojo30 = 0x80162AF8; // module=em33
+Em33_Mv_taiki = 0x80162BE4; // module=em33
+Em33_Mv_walk = 0x80162C88; // module=em33
+Mv_atck_ck = 0x80162EA8; // module=em33
+Em33_Mv_turn = 0x80163038; // module=em33
+Mv_turn_ck = 0x801631D4; // module=em33
+Em33_Mv_atck = 0x8016326C; // module=em33
+Em33_Mv_atck00 = 0x80163308; // module=em33
+Em33_Mv_atck10 = 0x80163404; // module=em33
+Arm_spark_ck = 0x80163620; // module=em33
+Em33_Mv_atck20 = 0x80163720; // module=em33
+Mv_kill_ck = 0x80163824; // module=em33
+Em33_Mv_combo = 0x80163860; // module=em33
+Em33_Mv_combo00 = 0x80163894; // module=em33
+Em33_Mv_combo10 = 0x80163AB4; // module=em33
+Em33_Mv_combo20 = 0x80163C30; // module=em33
+Em33_Mv_critical = 0x80163D9C; // module=em33
+Em33_Mv_critical00 = 0x80163DD0; // module=em33
+Em33_Mv_critical10 = 0x8016410C; // module=em33
+Em33_Mv_critical20 = 0x801643CC; // module=em33
+Em33_Mv_jump = 0x801644E4; // module=em33
+Em33_Mv_jump00 = 0x80164518; // module=em33
+Em33_Mv_jump10 = 0x80164784; // module=em33
+Em33_Mv_jump20 = 0x8016489C; // module=em33
+jump_ck_main = 0x80164D04; // module=em33
+Mv_jump_ck = 0x80164D9C; // module=em33
+Em33_Mv_yoro = 0x80164E34; // module=em33
+Em33_Mv_ikaku = 0x80164FAC; // module=em33
+Em33_Damage = 0x80165094; // module=em33
+Em33_dmg_nml00 = 0x801650E0; // module=em33
+Em33_dmg_nml10 = 0x80165374; // module=em33
+Em33_dmg_nml = 0x80165410; // module=em33
+Em33_dmg_mag = 0x80165418; // module=em33
+Em33_dmg_combo = 0x80165424; // module=em33
+Em33_dmg_fire = 0x801654B0; // module=em33
+Em33_dmg_H2SO4 = 0x80165598; // module=em33
+Em33_dmg_spark = 0x80165688; // module=em33
+Em33_magdmg = 0x8016578C; // module=em33
+Die_move_rot = 0x80165E14; // module=em33
+Em33_Die = 0x80165E90; // module=em33
+Em33_Scenario = 0x801664BC; // module=em33
+Em33_sce00 = 0x801664F0; // module=em33
+Em33_sce10 = 0x80166550; // module=em33
+Em33_sce20 = 0x801666E4; // module=em33
+Em33_sce30 = 0x80166834; // module=em33
+Em33_sce40 = 0x801669A8; // module=em33
+Pldamage_Em133 = 0x801669F4; // module=em33
+Em33_pldmg_push = 0x80166A30; // module=em33
+Em33_pldmg_combo1 = 0x80166B54; // module=em33
+Pldie_Em133 = 0x80166C5C; // module=em33
+Em33_Dead = 0x80166EEC; // module=em33
+Em33_Mv_core = 0x80166EF4; // module=em33
+Em33_Mv_core00 = 0x80166F28; // module=em33
+Em33_Mv_core10 = 0x80167064; // module=em33
+Em33_Mv_core20 = 0x8016710C; // module=em33
+Ck_core_tate = 0x801671CC;
+Ck_core_yoko = 0x8016721C;
+Em33_Mv_heart = 0x8016726C; // module=em33
+Set_blood = 0x80167374; // module=em33
+Set_blood2 = 0x8016747C; // module=em33
+Em33_Pl_to_dmg = 0x80167598; // module=em33
+Em33_Pl_to_dmg2 = 0x801675BC; // module=em33
+Em33_Pl_to_die = 0x801675EC; // module=em33
+Arm_touch_ck = 0x8016760C; // module=em33
+Arm_atck_ck = 0x801676CC; // module=em33
+Combo_atck_ck = 0x801677B0; // module=em33
+Ck_schit = 0x80167894; // module=em33
+Em33_core_me_mv = 0x801678E4; // module=em33
+Set_sabun = 0x80167BD8; // module=em33
+Em33_yure_move = 0x80167C1C; // module=em33
+Em33_me3_init = 0x80167D10;
+Em33_me4_init = 0x80167D14;
+Em23_life = 0x80167D30;
+Em23_life_easy = 0x80167D32;
+Em2a_life = 0x80167D34;
+Em2a_life_easy = 0x80167D48;
+Em2b_life = 0x80167D5C;
+Em2b_life_easy = 0x80167D5E;
+Em33_me_tate = 0x80167D60;
+Em33_me_yoko = 0x80167D61;
+Em33_me_tate_mv = 0x80167D62;
+Em33_me_yoko_mv = 0x80167D64;
+Em33_me_tate_a = 0x80167D66;
+Em33_me_yoko_a = 0x80167D68;
+Em33_me_tate_d = 0x80167D6A;
+Em33_me_yoko_d = 0x80167D6B;
+touch_tbl = 0x80167D6C;
+esc_rot_tbl = 0x80167D80;
+dieblood_type_tbl = 0x80167D98;
+blood_pos_tbl = 0x80167DAC;
+blood_rnd = 0x80167DB0;
+Mof_parts = 0x80167DBC;
+Em33_routine_0 = 0x80167DC4;
+Em33_Move_tbl = 0x80167DE4;
+Mv_tojo_tbl = 0x80167E0C;
+Mv_atck_tbl = 0x80167E1C;
+Mv_combo_tbl = 0x80167E28;
+Mv_critical_tbl = 0x80167E34;
+Mv_jump_tbl = 0x80167E40;
+down_dest_tbl = 0x80167E4C;
+jump_dest_tbl = 0x80167E58;
+em33_dmg_init = 0x80167F4C;
+yoro_tbl00 = 0x80167F98;
+yoro_tbl01 = 0x80167FAC;
+Em33_sce_tbl = 0x80167FC0;
+pldamage_tbl = 0x80167FD4;
+catch_parts_tbl = 0x80167FE4;
+Mv_core_tbl = 0x80167FE8;
+blood_id_tbl = 0x80167FF4;

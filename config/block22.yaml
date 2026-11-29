@@ -1,0 +1,8 @@
+# Table0 block 22, loaded at 0x80161CF0
+sha1: 8e17777be7ad54b69ce2e05f87174e3c38856ba4
+files:
+  - [0x0, c, em2b_sub]
+  - [0x1574, c, em2b]
+  - [0x4300, .rodata, em2b_sub]
+  # em2b's read-only data starts at 0x4314 and has no entry: its blocks go where its code loads them, so the jump tables stay on 8 bytes
+  - [0x4410, .data, em2b]

@@ -1,0 +1,51 @@
+Em12d = 0x80161CF0; // module=em2d
+Em2d_Init = 0x80161DC0; // module=em2d
+Em2d_Move = 0x80162084; // module=em2d
+Em2d_Move_type00 = 0x801620BC; // module=em2d
+Em2d_Move_type01 = 0x80162138; // module=em2d
+Em2d_mv00_br = 0x801621B4; // module=em2d
+Em2d_mv00 = 0x80162304; // module=em2d
+Em2d_mv01_br = 0x80162438; // module=em2d
+Em2d_mv01 = 0x801624B8; // module=em2d
+Em2d_mv02_br = 0x80162620; // module=em2d
+Em2d_mv02 = 0x80162628; // module=em2d
+Em2d_mv03_br = 0x80162630; // module=em2d
+Em2d_mv03 = 0x80162704; // module=em2d
+Em2d_mv04_br = 0x801627D0; // module=em2d
+Em2d_mv04 = 0x801627D8; // module=em2d
+Em2d_mv05_br = 0x801629E4; // module=em2d
+Em2d_mv05 = 0x801629EC; // module=em2d
+Em2d_mv06_br = 0x80162AE8; // module=em2d
+Em2d_mv06 = 0x80162AF0; // module=em2d
+Em2d_mv07_br = 0x80162B94; // module=em2d
+Em2d_mv07 = 0x80162B9C; // module=em2d
+Em2d_Damage = 0x80162BA4; // module=em2d
+Em2d_dm00 = 0x80162BD8; // module=em2d
+Em2d_Die = 0x80162C28; // module=em2d
+Em2d_die00 = 0x80162C5C; // module=em2d
+Em2d_Scenario = 0x80162D14; // module=em2d
+Em2d_sce00 = 0x80162D48; // module=em2d
+Em2d_Dead = 0x80162D50; // module=em2d
+Pldie_Em12d = 0x80162D58; // module=em2d
+Hand_display = 0x80162D8C; // module=em2d
+Pldamege_Em12d = 0x80162E38; // module=em2d
+Em2d_pldm00 = 0x80162E6C; // module=em2d
+Em23_life = 0x80162FF0;
+Em23_life_easy = 0x80162FF2;
+Em2a_life = 0x80162FF4;
+Em2a_life_easy = 0x80163008;
+Em2b_life = 0x8016301C;
+Em2b_life_easy = 0x8016301E;
+P_hand = 0x80163020;
+Em2d_routine_0 = 0x80163030;
+Em2d_Move_type = 0x80163050;
+Em2d_mv_br_type00 = 0x80163058;
+Em2d_mv_type00 = 0x80163078;
+Em2d_mv_br_type01 = 0x80163098;
+Em2d_mv_type01 = 0x801630B8;
+Em2d_dm = 0x801630D8;
+Em2d_die = 0x801630FC;
+Em2d_sce = 0x80163120;
+Pldamage_Em2d_tbl = 0x80163120;
+Pldie_Em2d_tbl = 0x80163120;
+Se_call = 0x80163130;

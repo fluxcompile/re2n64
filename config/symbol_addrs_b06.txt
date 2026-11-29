@@ -1,0 +1,55 @@
+Ending = 0x8016E880; // module=ending
+Ending_init = 0x8016E8D0; // module=ending
+Ending_exit = 0x8016EB74; // module=ending
+Ending_fade_in = 0x8016EBD0; // module=ending
+Ending_fade_out = 0x8016ECB8; // module=ending
+Ending_main = 0x8016EDB4; // module=ending
+Ending_ent_disp = 0x8016FB54; // module=ending
+Ending_result_disp = 0x8016FE30; // module=ending
+Ending_ent_set = 0x801700AC; // module=ending
+Ending_result_set = 0x80170104; // module=ending
+Ending_item_search = 0x801707D8; // module=ending
+Ending_clear_data_set = 0x801708A4; // module=ending
+Init_tbl_load = 0x80171000; // module=ending
+Ending_bg_set = 0x80171240; // module=ending
+Ending_fade_adjust = 0x80171294; // module=ending
+Staff_roll_text_line = 0x801712BC; // module=ending
+Staff_roll_rgb_line = 0x80171320; // module=ending
+Staff_roll_blank_line = 0x8017138C; // module=ending
+Staff_roll_load = 0x801713B0; // module=ending
+Staff_roll_stop = 0x80171484; // module=ending
+Staff_roll_stop_ck = 0x801714E0; // module=ending
+Staff_roll = 0x80171540; // module=ending
+Ending_main_tbl = 0x80171860;
+Ending_font_tbl = 0x80171870;
+Ending_ent = 0x80171AAC;
+Ending_str_tbl = 0x80171C20;
+Ending_tex_tbl = 0x80171CC8;
+Ending_bg_tbl = 0x80171CD8;
+Staff_roll_tbl = 0x80171CE4;
+Staff_roll_stop_tbl = 0x80171D50;
+Ending_tex0 = 0x80171D68;
+Ending_tex1 = 0x80171D84;
+Ending_tex2 = 0x80171DA0;
+Ending_tex3 = 0x80171DBC;
+Ending_rank_disp = 0x80171DD8;
+Ending_main_rtn = 0x80171DD9;
+Ending_bg_err_flg = 0x80171DDA;
+Ending_rtn = 0x80171DDB;
+Ending_rank = 0x80171DDC;
+Ending_time_pt = 0x80171DDE;
+Ending_save_pt = 0x80171DDF;
+Ending_cure_pt = 0x80171DE0;
+Ending_hour = 0x80171DE1;
+Ending_min = 0x80171DE2;
+Ending_sec = 0x80171DE3;
+Ending_save_cnt = 0x80171DE4;
+Ending_timer = 0x80171DE8;
+Ending_ent_mask = 0x80171DEC;
+Ending_rgb_add = 0x80171DF0;
+Ending_flg = 0x80171DF4;
+Ending_room = 0x80171DF8;
+Ending_work = 0x80171E80;
+Ending_result_str = 0x8017236C;
+Staff_roll_no = 0x80172378;
+pStaff_roll = 0x8017237C;

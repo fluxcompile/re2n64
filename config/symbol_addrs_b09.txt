@@ -1,0 +1,51 @@
+Die_demo = 0x8017B410; // module=diedemo
+Die_demo_move = 0x8017B4F8; // module=diedemo
+Die_move_fade_out = 0x8017B530; // module=diedemo
+Die_move_delay = 0x8017B710; // module=diedemo
+Die_move_wait = 0x8017B744; // module=diedemo
+Die_move_set_cut = 0x8017BB20; // module=diedemo
+Die_move_set_cut_usual = 0x8017BDB0; // module=diedemo
+Die_enemy_set = 0x8017BE6C; // module=diedemo
+Die_light_set = 0x8017C168; // module=diedemo
+Die_vcut_set = 0x8017C234; // module=diedemo
+Die_move_pause = 0x8017C288; // module=diedemo
+Die_move_main = 0x8017C31C; // module=diedemo
+Die_move_out = 0x8017C4F0; // module=diedemo
+Die_move_end = 0x8017C5F0; // module=diedemo
+Spiral_move = 0x8017C664; // module=diedemo
+Die_spr_init = 0x8017C8A0; // module=diespr
+Die_spr_move = 0x8017C8F0; // module=diespr
+Die_spr_move_init = 0x8017C9EC; // module=diespr
+Die_blood_move_init = 0x8017CCEC; // module=diespr
+Die_spr_move_main = 0x8017CEE8; // module=diespr
+Die_spr_move_hold = 0x8017D308; // module=diespr
+Die_spr_move_erase = 0x8017D610; // module=diespr
+Die_spr_move_end = 0x8017D968; // module=diespr
+Die_blood_move_main = 0x8017D9A0; // module=diespr
+Die_spr_load = 0x8017E150; // module=diespr
+Die_snd_trans = 0x8017E20C; // module=diespr
+Subpl_walk_8017E3C0 = 0x8017E3C0;
+Subpl_back_8017E400 = 0x8017E400;
+Subpl_dir_8017E440 = 0x8017E440;
+Subpl_ato_8017E480 = 0x8017E480;
+Subpl_run_8017E4C0 = 0x8017E4C0;
+Em4a_zobiparts_tbl_8017E500 = 0x8017E500;
+Critical_wait = 0x8017E510;
+Cutinfo = 0x8017E530;
+Critical_id = 0x8017E6D4;
+pDie_move_tbl = 0x8017E6E4;
+Diedemo = 0x8017E700;
+Dievcut = 0x8017E740;
+pDie_spr_gfx = 0x8017E754;
+Die_pl_id = 0x8017E758;
+Subpl_walk_8017E760 = 0x8017E760;
+Subpl_back_8017E7A0 = 0x8017E7A0;
+Subpl_dir_8017E7E0 = 0x8017E7E0;
+Subpl_ato_8017E820 = 0x8017E820;
+Subpl_run_8017E860 = 0x8017E860;
+Em4a_zobiparts_tbl_8017E8A0 = 0x8017E8A0;
+Camera = 0x8017E8B0;
+pDie_spr_tbl = 0x8017E8D0;
+pDiespr = 0x8017E8E0;
+Die_tex_hdr = 0x8017E8E4;
+Die_bak_view = 0x8017E900;

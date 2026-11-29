@@ -1,0 +1,3 @@
+0x8017DDE0 . = ALIGN(., 16);
+0x8017DE20 . = ALIGN(., 16);
+end . = ALIGN(., 16);

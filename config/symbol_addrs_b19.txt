@@ -1,0 +1,77 @@
+Em128 = 0x80161CF0; // module=em28
+Em28_after = 0x801620B4; // module=em28
+Em28_Init = 0x801620D0; // module=em28
+Em28_Move = 0x801626F4; // module=em28
+Em28_Move_type00 = 0x8016272C; // module=em28
+Em28_Move_type01 = 0x801627A8; // module=em28
+Em28_mv00_br = 0x80162824; // module=em28
+Em28_mv00 = 0x8016288C; // module=em28
+Em28_mv01_br = 0x80162920; // module=em28
+Em28_mv01 = 0x80162B44; // module=em28
+Em28_mv02_br = 0x80162C5C; // module=em28
+Em28_mv02 = 0x80162C64; // module=em28
+Em28_mv03_br = 0x80162DB8; // module=em28
+Em28_mv03 = 0x80162DC0; // module=em28
+Em28_mv04_br = 0x801631C4; // module=em28
+Em28_mv04 = 0x801631CC; // module=em28
+Em28_mv05_br = 0x80163280; // module=em28
+Em28_mv05 = 0x80163288; // module=em28
+Em28_mv06_br = 0x8016333C; // module=em28
+Em28_mv06 = 0x80163344; // module=em28
+Em28_mv07_br = 0x80163710; // module=em28
+Em28_mv07 = 0x80163718; // module=em28
+Em28_mv08_br = 0x801637E0; // module=em28
+Em28_mv08 = 0x801637E8; // module=em28
+Em28_mv09_br = 0x80164AC8; // module=em28
+Em28_mv09 = 0x80164C00; // module=em28
+Em28_firedm = 0x80164D40; // module=em28
+Em28_ryudm = 0x80164E20; // module=em28
+Em28_bomdm = 0x80164F00; // module=em28
+Em28_rocketdm = 0x80165038; // module=em28
+Em28_spdm = 0x8016524C; // module=em28
+Em28_mgdm = 0x80165584; // module=em28
+Em28_Damage = 0x80165954; // module=em28
+Em28_dm00 = 0x80165E1C; // module=em28
+Em28_ude = 0x80166220; // module=em28
+Em28_dm01 = 0x801669BC; // module=em28
+Em28_dm02 = 0x80166B6C; // module=em28
+Em28_Die = 0x80166E58; // module=em28
+Em28_die00 = 0x80166E9C; // module=em28
+Em28_Scenario = 0x801677C8; // module=em28
+Em28_sce00 = 0x801677FC; // module=em28
+Em28_Dead = 0x80167804; // module=em28
+Pldamege_Em128 = 0x8016780C; // module=em28
+Em28_pldm00 = 0x80167840; // module=em28
+Em28_pldm01 = 0x8016796C; // module=em28
+Pldie_Em128 = 0x80167AE4; // module=em28
+Em28_core_me_mv = 0x80167B18; // module=em28
+D_80167E30 = 0x80167E30;
+D_80167EC8 = 0x80167EC8;
+D_80167F04 = 0x80167F04;
+D_80167F18 = 0x80167F18;
+Em23_life = 0x80167F30;
+Em23_life_easy = 0x80167F32;
+Em2a_life = 0x80167F34;
+Em2a_life_easy = 0x80167F48;
+Em2b_life = 0x80167F5C;
+Em2b_life_easy = 0x80167F5E;
+Em28_routine_0 = 0x80167F60;
+Em28_iki = 0x80167F80;
+Em28_me_tate = 0x80167FC0;
+Em28_me_yoko = 0x80167FC1;
+Em28_me_tate_mv = 0x80167FC2;
+Em28_me_yoko_mv = 0x80167FC4;
+Em28_me_tate_a = 0x80167FC6;
+Em28_me_yoko_a = 0x80167FC8;
+Em28_me_tate_d = 0x80167FCA;
+Em28_me_yoko_d = 0x80167FCB;
+Em28_Move_type = 0x80167FCC;
+Em28_mv_br_type00 = 0x80167FD4;
+Em28_mv_type00 = 0x80167FFC;
+Em28_mv_br_type01 = 0x80168024;
+Em28_mv_type01 = 0x80168024;
+Em28_dm = 0x80168024;
+Em28_Dm_cnt = 0x801682AC;
+Em28_sce = 0x801682D0;
+Pldamage_Em28_tbl = 0x801682D0;
+Pldie_Em28_tbl = 0x801682D8;

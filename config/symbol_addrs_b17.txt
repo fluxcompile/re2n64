@@ -1,0 +1,30 @@
+Em126 = 0x80161CF0; // module=em26
+Em26_Init = 0x80161DB8; // module=em26
+Em26_Move = 0x80161F74; // module=em26
+Em26_Mv_dummy = 0x80161FA8; // module=em26
+Em26_Mv_walk = 0x80161FC4; // module=em26
+Em26_Mv_walk00 = 0x801621E4; // module=em26
+Em26_Mv_walk10 = 0x80162308; // module=em26
+Em26_Mv_fall = 0x80162428; // module=em26
+Em26_Mv_jump = 0x80162554; // module=em26
+Em26_Mv_swim = 0x801626BC; // module=em26
+Em26_Damage = 0x8016287C; // module=em26
+Em26_dm00 = 0x80162884; // module=em26
+Em26_dm01 = 0x801628AC; // module=em26
+Em26_dm02 = 0x801628B4; // module=em26
+Em26_Die = 0x801628BC; // module=em26
+Em26_Die00 = 0x80162938; // module=em26
+Em26_Die10 = 0x801629D0; // module=em26
+Em26_Scenario = 0x80162A54; // module=em26
+Em26_Dead = 0x80162A5C; // module=em26
+Pldamage_Em126 = 0x80162A64; // module=em26
+Em26_atck_ck = 0x80162A6C; // module=em26
+Set_blood = 0x80162B9C; // module=em26
+Em26_Pl_to_dmg = 0x80162C6C; // module=em26
+Get_sc_hit = 0x80162C90; // module=em26
+Em26_routine_0 = 0x80162D10;
+routine_tbl = 0x80162D30;
+em26_move_tbl = 0x80162D38;
+mv_walk_tbl = 0x80162D4C;
+dieblood_type_tbl = 0x80162D54;
+blood_id_tbl = 0x80162D6C;

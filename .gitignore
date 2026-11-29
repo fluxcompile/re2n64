@@ -1,0 +1,34 @@
+# N64 ROM files and extracted assets
+*.n64
+*.v64
+*.z64
+*.rom
+
+# Extracted assets
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Archives and backups
+*.zip
+*.bak
+*~
+
+/build/

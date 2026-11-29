@@ -1,0 +1,9 @@
+# Table0 block 16, loaded at 0x80161CF0
+sha1: a4daa5c97870a35b4539f79f4c234a6dfcf7dea2
+files:
+  - [0x0, c, em25]
+  - [0x2A44, c, em25_s0]
+  - [0x5EE0, .rodata, em25]
+  - [0x5F90, .rodata, em25_s0]
+  - [0x5FB0, .data, em25]
+  - [0x619C, .data, em25_s0]

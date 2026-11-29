@@ -1,0 +1,6 @@
+# Table0 block 6, loaded at 0x8016E880
+sha1: dfb300dc6706dc147a4998da936d55e48298bfd7
+files:
+  - [0x0, c, ending]
+  - [0x2EF0, .rodata, ending]
+  - [0x2FE0, .data, ending]

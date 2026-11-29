@@ -1,0 +1,12 @@
+Em13e = 0x80161CF0; // module=em3e
+Em3e_init = 0x80161D50; // module=em3e
+Em3e_move = 0x80161DF8; // module=em3e
+Em3e_wait = 0x80161F3C; // module=em3e
+Em3e_sce = 0x80161F44; // module=em3e
+Em23_life = 0x80161F50;
+Em23_life_easy = 0x80161F52;
+Em2a_life = 0x80161F54;
+Em2a_life_easy = 0x80161F68;
+Em2b_life = 0x80161F7C;
+Em2b_life_easy = 0x80161F7E;
+Em3e_routine_0 = 0x80161F80;

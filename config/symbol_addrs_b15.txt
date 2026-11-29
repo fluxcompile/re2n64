@@ -1,0 +1,81 @@
+Wall_turn_ck = 0x80161CF0; // module=em22_sub
+Wall_turn_init = 0x80161E44; // module=em22_sub
+Wall_turning = 0x80162000; // module=em22_sub
+Wall_turn_end = 0x801620A4; // module=em22_sub
+Em22_wall_hosei = 0x801621C4; // module=em22_sub
+Em22_tongue_move = 0x8016237C; // module=em22_sub
+Shadow_move = 0x8016257C; // module=em22_sub
+Em22_search_lv0 = 0x80162768; // module=em22_sub
+Em22_search_lv1 = 0x801628A0; // module=em22_sub
+Em22_Atd_set_1 = 0x801629C0; // module=em22_sub
+Em22_Atd_set_2 = 0x80162A30; // module=em22_sub
+Em22_Foot_set = 0x80162AC8; // module=em22_sub
+Blood_move = 0x80162BA4; // module=em22_sub
+Dm_eff_spark = 0x80162D04; // module=em22_sub
+Gunarea_chg = 0x80162E10; // module=em22_sub
+Color_chg = 0x80162F08; // module=em22_sub
+Em22_Wall_escape = 0x80162F58; // module=em22
+Em22_die_parts_set = 0x801630BC;
+Em22_no_br = 0x801630E8; // module=em22_sub
+Em22_mv00 = 0x801630F0; // module=em22
+Em22_mv02 = 0x801632C0; // module=em22
+Em22_mv03 = 0x8016342C; // module=em22
+Em22_mv04 = 0x80163500; // module=em22
+Em22_mv05 = 0x80163580; // module=em22
+Em22_mv06 = 0x801637C8; // module=em22
+Em22_mv08 = 0x801638D4; // module=em22
+Em22_mv09 = 0x80163BDC; // module=em22
+Em22_mv0c = 0x80163E48; // module=em22
+Em22_mv0e = 0x80164014; // module=em22
+Em22_mv13 = 0x80164108; // module=em22
+Em22_mv14 = 0x80164208; // module=em22
+Em22_mv17 = 0x801643A0; // module=em22
+Em124 = 0x80164608; // module=em22
+Em22_Init = 0x801648E0; // module=em22
+Em22_Move = 0x80164D00; // module=em22
+Em22_mv0a = 0x80164D34; // module=em22
+Dm_eff_leap_hit = 0x8016514C; // module=em22
+Em22_mv0b = 0x80165294; // module=em22
+Em22_mv0f = 0x80165528; // module=em22
+Em22_Damage = 0x801658A8; // module=em22
+Em22_damage_ck = 0x80165974; // module=em22
+Em22_damage_after_ck = 0x80165A84; // module=em22
+Em22_dm_no = 0x80165B24; // module=em22
+Em22_dm_s = 0x80165BF0; // module=em22
+Em22_dm_fall = 0x80165E2C;
+Em22_dm_lf = 0x80166104; // module=em22
+Em22_dm_lb = 0x80166368; // module=em22
+Em22_dm_flame = 0x8016656C; // module=em22
+Em22_dm_air = 0x801667A8; // module=em22
+Em22_die_ck = 0x801669E4; // module=em22
+Em22_Die = 0x80166A54; // module=em22
+Em22_die_f = 0x80166AE8; // module=em22
+Em22_die_b = 0x80166BF0; // module=em22
+Em22_die_air = 0x80166CD4; // module=em22
+Em124_Pldm = 0x80166D84; // module=em22
+Set_esp_w = 0x80166DB8; // module=em22
+Set_esp_s = 0x80166E8C; // module=em22
+Get_dir_pl = 0x80166EE0; // module=em22
+Em23_life = 0x80167150;
+Em23_life_easy = 0x80167152;
+Em22_life_easy = 0x80167154;
+Em22_life = 0x80167174;
+Em2a_life = 0x80167194;
+Em2a_life_easy = 0x801671A8;
+Em2b_life = 0x801671BC;
+Em2b_life_easy = 0x801671BE;
+Normal_type_set = 0x801671C0;
+Axis_add_tbl = 0x801671C4;
+Blood_point_tbl = 0x80167254;
+Spark_tbl = 0x80167314;
+Tongue_hit_l = 0x801673D4;
+Wep_blood_tbl = 0x801673E8;
+Em22_routine_0 = 0x80167488;
+Em22_mv = 0x80167498;
+Em22_dm = 0x801674F8;
+Em22_die = 0x80167514;
+Em22_pldm_tbl = 0x8016752C;
+pEsp2 = 0x80167530;
+D_80167534 = 0x80167534;
+Em22_add_dir = 0x80167538;
+Tongue_flg = 0x80167540;

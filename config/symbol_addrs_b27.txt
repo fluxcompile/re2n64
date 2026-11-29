@@ -1,0 +1,105 @@
+Em130 = 0x80161CF0; // module=em30
+Em30_after = 0x80161F80; // module=em30
+Em30_Init = 0x80161F88; // module=em30
+Em30_Move = 0x80162624; // module=em30
+Em30_Move_type00 = 0x8016265C; // module=em30
+Em30_Move_type01 = 0x801626D8; // module=em30
+Em30_Move_type05 = 0x80162754; // module=em30
+Em30_mv00_br = 0x80162774; // module=em30
+Em30_mv00 = 0x801627D4; // module=em30
+Em30_mv01_br = 0x80162A6C; // module=em30
+Em30_mv01 = 0x80162C44; // module=em30
+Em30_mv02_br = 0x80162DAC; // module=em30
+Em30_mv02 = 0x80162DB4; // module=em30
+Em30_mv03_br = 0x8016353C; // module=em30
+Em30_mv03 = 0x80163544; // module=em30
+Em30_mv04_br = 0x801637A8; // module=em30
+Em30_mv04 = 0x801637B0; // module=em30
+Em30_mv05_br = 0x80163F50; // module=em30
+Em30_mv05 = 0x80163FE8; // module=em30
+Em30_mv06_br = 0x80164110; // module=em30
+Em30_mv06 = 0x80164118; // module=em30
+Em30_mv07_br = 0x8016425C; // module=em30
+Em30_mv07 = 0x80164264; // module=em30
+Em30_mv08_br = 0x80164354; // module=em30
+Em30_mv08 = 0x8016435C; // module=em30
+Em30_mv09_br = 0x80164728; // module=em30
+Em30_mv09 = 0x80164730; // module=em30
+Em30_mv0a_br = 0x80165010; // module=em30
+Em30_mv0a = 0x80165018; // module=em30
+Em30_san = 0x801658DC; // module=em30
+Em30_san_mv00 = 0x80165910; // module=em30
+Em30_san_mv01 = 0x80165920; // module=em30
+Em30_san_mv02 = 0x80165BC0; // module=em30
+Em30_mv0b_br = 0x80165BC8; // module=em30
+Em30_mv0b = 0x80165BD0; // module=em30
+Em30_mv0c_br = 0x80165DCC; // module=em30
+Em30_mv0c = 0x80165DD4; // module=em30
+Em30_Damage = 0x8016623C; // module=em30
+Em30_dm00 = 0x8016665C; // module=em30
+Em30_firedm = 0x8016676C; // module=em30
+Em30_ryudm = 0x8016684C; // module=em30
+Em30_bomdm = 0x801669DC; // module=em30
+Em30_rocketdm = 0x80166B14; // module=em30
+Em30_spdm = 0x80166CA4; // module=em30
+Em30_mgdm = 0x80166FEC; // module=em30
+Em30_dm01 = 0x80167678; // module=em30
+Em30_Die = 0x80167680; // module=em30
+Em30_die00 = 0x80167990; // module=em30
+Em30_Scenario = 0x80167E24; // module=em30
+Em30_sce00 = 0x80167E58; // module=em30
+Em30_Dead = 0x80167E60; // module=em30
+Pldamege_Em130 = 0x80167E68; // module=em30
+Em30_pldm00 = 0x80167E9C; // module=em30
+Em30_pldm01 = 0x80167FC8; // module=em30
+Pldie_Em130 = 0x8016816C; // module=em30
+Em30_pldie00 = 0x801681A0; // module=em30
+Em30_core_me_mv = 0x8016841C; // module=em30
+Em30_kuchi_mv = 0x80168720; // module=em30
+Em30_core_me_sa = 0x801687F0; // module=em30
+Em30_core_mv00 = 0x80168824; // module=em30
+Em30_core_mv01 = 0x8016882C; // module=em30
+Em30_core_mv02 = 0x80168984; // module=em30
+Em30_syoku = 0x80168B3C; // module=em30
+Em30_hand = 0x80168CB4; // module=em30
+Em30_me4_init = 0x80168D60;
+D_80168D70 = 0x80168D70;
+D_80168E7C = 0x80168E7C;
+D_80168E84 = 0x80168E84;
+D_80168E8C = 0x80168E8C;
+D_80168E90 = 0x80168E90;
+Em23_life = 0x80168EA0;
+Em23_life_easy = 0x80168EA2;
+Em2a_life = 0x80168EA4;
+Em2a_life_easy = 0x80168EB8;
+Em2b_life = 0x80168ECC;
+Em2b_life_easy = 0x80168ECE;
+Em30_routine_0 = 0x80168ED0;
+Em30_dest = 0x80168EF0;
+Em30_dest303 = 0x80168EF8;
+Em30_hani = 0x80168F04;
+Em30_hani303 = 0x80168F14;
+Em30_me_tate = 0x80168F44;
+Em30_me_yoko = 0x80168F45;
+Em30_me_tate_mv = 0x80168F46;
+Em30_me_yoko_mv = 0x80168F48;
+Em30_me_tate_a = 0x80168F4A;
+Em30_me_yoko_a = 0x80168F4C;
+Em30_me_tate_d = 0x80168F4E;
+Em30_me_yoko_d = 0x80168F4F;
+Em30_Move_type = 0x80168F50;
+Em30_mv_br_type00 = 0x80168F68;
+Em30_mv_type00 = 0x80168FA0;
+Em30_mv_br_type01 = 0x80168FD8;
+Em30_mv_type01 = 0x80168FD8;
+Em30_dir = 0x80168FD8;
+Em30_dir303 = 0x80168FDC;
+Em30_iki = 0x80168FE8;
+Em30_kuchi_mv09 = 0x80169028;
+Em30_kuchi_mv09_01 = 0x80169034;
+Em30_san_tbl = 0x80169040;
+Em30_Dm_cnt = 0x8016904C;
+Em30_sce = 0x80169060;
+Pldamage_Em30_tbl = 0x80169060;
+Pldie_Em30_tbl = 0x80169068;
+Em30_core_me_sa_tbl = 0x8016906C;

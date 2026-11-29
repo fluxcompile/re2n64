@@ -1,0 +1,6 @@
+# Table0 block 3, loaded at 0x8017B410
+sha1: d1d92ce691aa0132e0ee4f9373a116c83483f622
+files:
+  - [0x0, c, mem_card]
+  - [0x4DE0, .rodata, mem_card]
+  - [0x4FE0, .data, mem_card]

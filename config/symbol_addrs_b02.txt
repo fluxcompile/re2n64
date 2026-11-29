@@ -1,0 +1,84 @@
+Title = 0x8015B030; // module=title
+Capcom_logo = 0x8015B0C8; // module=title
+Title_bg_load = 0x8015B234; // module=title
+Title_bg_reload = 0x8015B26C; // module=title
+Title_init = 0x8015B310; // module=title
+Title_main = 0x8015B488; // module=title
+Title_main_game = 0x8015B4C8; // module=title
+Title_main_wait = 0x8015B4E4; // module=title
+Title_main_reset = 0x8015B5D0; // module=title
+Title_main_select = 0x8015B678; // module=title
+Moji_Sel = 0x8015BA60; // module=title
+Init_tbl_load = 0x8015BAC8; // module=title
+Title_sel_menu = 0x8015BC3C; // module=title
+Title_sel_mode = 0x8015BE7C; // module=title
+Title_sel_player = 0x8015C23C; // module=title
+Title_sel_random = 0x8015C60C; // module=title
+Title_sel_gore = 0x8015CAE0; // module=title
+Title_sel_blood = 0x8015CE7C; // module=title
+Title_sel_sound = 0x8015D268; // module=title
+Title_main_load = 0x8015D5AC; // module=title
+Title_main_option = 0x8015D6CC; // module=title
+Title_main_information = 0x8015D754; // module=title
+Survivor_title_init = 0x8015D75C; // module=title
+Survivor_title_main = 0x8015D8C0; // module=title
+Survivor_title_fade_in = 0x8015D8F8; // module=title
+Survivor_title_sel = 0x8015DAB0; // module=title
+Title_info_sel = 0x8015DE0C; // module=title
+Moji_set_work = 0x8015E1D0; // module=title
+Moji_SelectMode = 0x8015E384; // module=title
+Moji_Rookie = 0x8015E670; // module=title
+Moji_Player = 0x8015E934; // module=title
+Moji_Random = 0x8015EC40; // module=title
+Moji_Gore = 0x8015EF4C; // module=title
+Moji_Game_mode = 0x8015F298; // module=title
+Moji_Sound = 0x8015F550; // module=title
+Moji_Survivor_sel = 0x8015F818; // module=title
+Moji_Survivor_title = 0x8015F9E4; // module=title
+Moji_PressAnyKey = 0x8015FB28; // module=title
+Moji_License = 0x8015FBB8; // module=title
+Title_lic_disp = 0x8015FC08; // module=title
+Moji_Sample = 0x8015FD08; // module=title
+Title_box_disp = 0x8015FD54; // module=title
+Title_game_init = 0x8015FDE0; // module=title
+D_801604B4 = 0x801604B4;
+Title_mes_data = 0x801604C0;
+Kage_rgb_tbl = 0x80160870;
+Blood_rgb_tbl = 0x8016087C;
+Title_box_tbl = 0x80160888;
+Moji_work_tbl = 0x801608C8;
+Title_rtn_tbl = 0x80160B38;
+Title_main_tbl = 0x80160B4C;
+Pdemo_file_tbl = 0x80160B64;
+Survivor_title_tbl = 0x80160B70;
+Frame = 0x80160B78;
+Moji_player_tbl = 0x80160BF8;
+Moji_random_tbl = 0x80160C00;
+Moji_violence_tbl = 0x80160C08;
+Moji_blood_tbl = 0x80160C14;
+File2_keep_flg = 0x80160C18;
+Ti = 0x80160C1C;
+D_80160C25 = 0x80160C25;
+D_80160C38 = 0x80160C38;
+D_80161228 = 0x80161228;
+D_801612F0 = 0x801612F0;
+Moji_tex2 = 0x80161480;
+Moji_tex = 0x8016149C;
+Blood_tex = 0x801614B8;
+pMoji_work_tbl = 0x801614D4;
+D_801614D8 = 0x801614D8;
+Title_mode_dir = 0x801614E0;
+Rookie_flg_bak = 0x801614E4;
+Title_player_dir = 0x801614E8;
+D_801614EC = 0x801614EC;
+Title_random_dir = 0x801614F0;
+D_801614F4 = 0x801614F4;
+Title_gore_dir = 0x801614F8;
+D_801614FC = 0x801614FC;
+Title_blood_dir = 0x80161500;
+D_80161504 = 0x80161504;
+Title_sound_dir = 0x80161508;
+Title_sel_val = 0x8016150C;
+pMoji_tex_end = 0x80161510;
+D_80161514 = 0x80161514;
+Blood_tex_buf = 0x80161520;

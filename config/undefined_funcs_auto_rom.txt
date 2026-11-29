@@ -1,0 +1,8 @@
+Task_sleep = 0x8004CD88;
+Idle_start = 0x8004D344;
+Vram_clr = 0x800888EC;
+Heap_alloc = 0x8008AF80;
+Heap_free_lock = 0x8008B0A4;
+voice_start = 0x800B3704;
+voice_stop = 0x800B431C;
+voice_checkactive = 0x800B43A0;

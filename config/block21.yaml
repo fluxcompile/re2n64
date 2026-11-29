@@ -1,0 +1,8 @@
+# Table0 block 21, loaded at 0x80161CF0
+sha1: 9f3bc9b1641818a6a9c06df955bcab4b895a350a
+files:
+  - [0x0, c, em2a_sub]
+  - [0xF2C, c, em2a]
+  - [0x4380, .rodata, em2a_sub]
+  - [0x43D0, .rodata, em2a]
+  - [0x4500, .data, em2a]

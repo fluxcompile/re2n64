@@ -1,0 +1,4 @@
+Em12c = 0x80161CF0; // module=em2c
+Em2c_Init = 0x80161D48; // module=em2c
+Em2c_Move = 0x80161DB0; // module=em2c
+Em2c_Esp_set = 0x80161E1C; // module=em2c

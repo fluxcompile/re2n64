@@ -1,0 +1,204 @@
+name: Resident Evil Ii (North America)
+sha1: 62ec19bead748c12d38f6c5a7ab0831edbd3d44b
+segments:
+  - name: header
+    type: header
+    start: 0x0
+
+  # CIC boot loader (IPL3)
+  - name: ipl3
+    type: bin
+    start: 0x40
+
+  # Boot program: loaded at the header's entry point, so RAM = ROM + 0x7FFFF480. Its objects
+  # (asm/boot/, src/boot/, lib/ultralib/) are listed in residentevilii.ld (DECOMP.md,
+  # "libultra (boot segment)").
+  # Code (loader, libultra, zlib) to 0x12150, then its data, with Table0 at 0x12CE0.
+  - name: boot
+    type: code
+    start: 0x1000
+    vram: 0x80000480
+
+  # Table0 block 0 (main executable), zlib 1.0.4. The build links it from src/block0/ (block0.yaml).
+  - name: block0_zlib
+    type: bin
+    start: 0x14420
+
+  # Table0 blocks 1-37 (overlays), zlib 1.0.4, one chunk per block (blocks 5, 7
+  # and 8 are empty). Each chunk includes the padding to the next even offset.
+  - name: block01_zlib
+    type: bin
+    start: 0x72610
+
+  - name: block02_zlib
+    type: bin
+    start: 0x7688E
+
+  - name: block03_zlib
+    type: bin
+    start: 0x78C0E
+
+  - name: block04_zlib
+    type: bin
+    start: 0x7AF7A
+
+  - name: block06_zlib
+    type: bin
+    start: 0x7C552
+
+  - name: block09_zlib
+    type: bin
+    start: 0x7E132
+
+  - name: block10_zlib
+    type: bin
+    start: 0x7FC12
+
+  - name: block11_zlib
+    type: bin
+    start: 0x8505E
+
+  - name: block12_zlib
+    type: bin
+    start: 0x87352
+
+  - name: block13_zlib
+    type: bin
+    start: 0x8900E
+
+  - name: block14_zlib
+    type: bin
+    start: 0x8BEF8
+
+  - name: block15_zlib
+    type: bin
+    start: 0x8E046
+
+  - name: block16_zlib
+    type: bin
+    start: 0x90698
+
+  - name: block17_zlib
+    type: bin
+    start: 0x93192
+
+  - name: block18_zlib
+    type: bin
+    start: 0x93ABA
+
+  - name: block19_zlib
+    type: bin
+    start: 0x95446
+
+  - name: block20_zlib
+    type: bin
+    start: 0x97E42
+
+  - name: block21_zlib
+    type: bin
+    start: 0x98EE0
+
+  - name: block22_zlib
+    type: bin
+    start: 0x9AED0
+
+  - name: block23_zlib
+    type: bin
+    start: 0x9D282
+
+  - name: block24_zlib
+    type: bin
+    start: 0x9D3BA
+
+  - name: block25_zlib
+    type: bin
+    start: 0x9DD02
+
+  - name: block26_zlib
+    type: bin
+    start: 0xA0344
+
+  - name: block27_zlib
+    type: bin
+    start: 0xA1414
+
+  - name: block28_zlib
+    type: bin
+    start: 0xA43B6
+
+  - name: block29_zlib
+    type: bin
+    start: 0xA733E
+
+  - name: block30_zlib
+    type: bin
+    start: 0xA9D94
+
+  - name: block31_zlib
+    type: bin
+    start: 0xAE24A
+
+  - name: block32_zlib
+    type: bin
+    start: 0xB08A2
+
+  - name: block33_zlib
+    type: bin
+    start: 0xB2D7A
+
+  - name: block34_zlib
+    type: bin
+    start: 0xB321E
+
+  - name: block35_zlib
+    type: bin
+    start: 0xB5346
+
+  - name: block36_zlib
+    type: bin
+    start: 0xB5E64
+
+  - name: block37_zlib
+    type: bin
+    start: 0xB6040
+
+  # Table0 blocks 38-65: the slot-1 patches of blocks 10-37 (DECOMP.md, "Slot-1 blocks")
+  - name: blocks38_65
+    type: bin
+    start: 0xB6248
+
+  # After Table0's last block: the build date (Tue Sep 28 02:31:44 1999)
+  - name: build_date
+    type: bin
+    start: 0xC8624
+
+  - name: table1
+    type: bin
+    start: 0xC8654
+
+  - name: assets_0x000D8324
+    type: bin
+    start: 0xD8324
+
+  - name: video
+    type: bin
+    start: 0x01440F38
+
+  - name: assets_0x02B7D8EA
+    type: bin
+    start: 0x02B7D8EA
+
+  - name: jpeg_images
+    type: bin
+    start: 0x02BDEFB2
+
+  - name: assets_0x03AF17FE
+    type: bin
+    start: 0x03AF17FE
+
+  - name: empty_data
+    type: bin
+    start: 0x03FD0DF6
+
+  # End of ROM
+  - [0x4000000]

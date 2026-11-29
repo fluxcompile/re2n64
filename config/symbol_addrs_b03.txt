@@ -1,0 +1,79 @@
+Mem_card = 0x8017B410; // module=mem_card
+Card_mes_center = 0x8017B4C8; // module=mem_card
+Card_mes_width = 0x8017B580; // module=mem_card
+Card_cheat_check = 0x8017B630; // module=mem_card
+Card_access = 0x8017CF0C; // module=mem_card
+Cardaccess_init = 0x8017E0CC; // module=mem_card
+Cardaccess_exit = 0x8017E248; // module=mem_card
+Mess_disp = 0x8017E31C; // module=mem_card
+Cursor_disp = 0x8017F150; // module=mem_card
+Search_f_num = 0x8017F190; // module=mem_card
+Check_card = 0x8017F210; // module=mem_card
+Card_pull_check = 0x8017F3B4; // module=mem_card
+Wslot_check = 0x8017F3BC; // module=mem_card
+Card_mess_make = 0x8017F430; // module=mem_card
+Save_push = 0x8017F61C; // module=mem_card
+Load_pop = 0x8017F770; // module=mem_card
+Clear_event = 0x8017F844; // module=mem_card
+Clear_event2 = 0x8017F84C; // module=mem_card
+func_8017F854 = 0x8017F854; // module=mem_card
+Card_write = 0x8017F85C; // module=mem_card
+Card_read = 0x8017FACC; // module=mem_card
+Card_search = 0x8017FC34; // module=mem_card
+Card_check = 0x8017FDBC; // module=mem_card
+Card_format_check = 0x8017FE54; // module=mem_card
+Card_format = 0x8017FEB8; // module=mem_card
+Get_card_event = 0x8017FF0C; // module=mem_card
+format = 0x8017FF80; // module=mem_card
+_card_info = 0x8017FF88; // module=mem_card
+_card_load = 0x80180020; // module=mem_card
+D_801801F0 = 0x801801F0;
+Slot_mes_claire_b = 0x801802B4;
+Slot_mes_leon_b = 0x801802DC;
+Slot_mes_claire_a = 0x80180304;
+Slot_mes_leon_a = 0x8018032C;
+Slot_mes_hunk = 0x80180354;
+Slot_mes_tofu = 0x8018037C;
+Slot_mes_space = 0x801803A4;
+Slot_mes_easy = 0x801803A8;
+D_801803AC = 0x801803AC;
+card_mes_data = 0x801803F0;
+card_mes_ofs = 0x801806DC;
+D_801806EA = 0x801806EA;
+D_801806FC = 0x801806FC;
+Input_wait_tbl = 0x8018074C;
+pMwork = 0x80180770;
+Save_area = 0x80180774;
+Mes_ctrl_tbl = 0x80180980;
+Tofu_cmd_tbl = 0x80180988;
+Hunk_cmd_tbl = 0x801809C4;
+Nodeath_cmd_tbl = 0x80180A00;
+Mugen_cmd_tbl = 0x80180A3C;
+Debug_cmd_tbl = 0x80180A78;
+Hunk_cmd_idx = 0x80180ABC;
+Tofu_cmd_idx = 0x80180AC0;
+Debug_cmd_idx = 0x80180AC4;
+Nodeath_cmd_idx = 0x80180AC8;
+Mugen_cmd_idx = 0x80180ACC;
+Card_rno = 0x80180AD0;
+Card_step = 0x80180AD4;
+Pak_result = 0x80180AD8;
+Pak_req = 0x80180ADC;
+Pak_init_arg = 0x80180AE4;
+Pak_load_arg = 0x80180AF0;
+Pak_load_note = 0x80180B38;
+D_80180D38 = 0x80180D38;
+Pak_rw_arg = 0x80180D3C;
+D_80180D74 = 0x80180D74;
+Mcard = 0x80180D78;
+Mc_bak_view = 0x80181EEC;
+Mc_bak_bg_no = 0x80181EF0;
+Card_mesg_buf = 0x80181EF4;
+Card_mq = 0x80181F94;
+Card_bak_bg_no = 0x80181FAC;
+Cursor_x_old = 0x80181FB0;
+D_80181FB4 = 0x80181FB4;
+Sram_buf = 0x80181FC0;
+D_80181FCC = 0x80181FCC;
+D_80181FEC = 0x80181FEC;
+D_801899E4 = 0x801899E4;

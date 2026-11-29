@@ -1,0 +1,87 @@
+Em123 = 0x80161CF0; // module=em23
+Em23_Init = 0x80162010; // module=em23
+Em23_Move = 0x80162270;
+Em23_ent_br = 0x80162300; // module=em23
+Em23_ent = 0x80162308; // module=em23
+Em23_walk_br = 0x8016248C; // module=em23
+Em23_walk = 0x80162710; // module=em23
+Em23_run_br = 0x8016273C; // module=em23
+Em23_run = 0x801627C0; // module=em23
+Em23_turn_br = 0x80162804; // module=em23
+Em23_turn = 0x8016280C; // module=em23
+Em23_Chit_br = 0x80162A00; // module=em23
+Em23_Chit = 0x80162A08; // module=em23
+Em23_haziki_br = 0x80162C94; // module=em23
+Em23_haziki = 0x80162C9C; // module=em23
+Em23_taiki_br = 0x80162CA4; // module=em23
+Em23_taiki = 0x80162CAC; // module=em23
+Em23_last_br = 0x80162CB4; // module=em23
+Em23_last = 0x80162CBC; // module=em23
+Em23_Bite = 0x80162D84; // module=em23
+Em23_mouse_move = 0x80162E00; // module=em23
+Pl_bite_dm = 0x80162FDC; // module=em23
+Player_stumble_ck = 0x80163138; // module=em23
+Gas_get = 0x80163210; // module=em23
+Em23_get_spd = 0x801635D0; // module=em23
+Em23_get_spd_r = 0x80163698; // module=em23
+Earthquake_move = 0x80163764; // module=em23
+Em23_damage_ck = 0x801638CC; // module=em23
+Em23_Damage = 0x801639F4; // module=em23
+Em23_dm_no = 0x80163A84; // module=em23
+Em23_explosion = 0x80163B34; // module=em23
+Em23_dm_escape = 0x80164074; // module=em23
+Em23_died = 0x801642D4; // module=em23
+Em23_dm = 0x80164588; // module=em23
+Em23_die_ck = 0x80164624; // module=em23
+Em23_Die = 0x8016462C; // module=em23
+Em23_Dead = 0x801646A0; // module=em23
+Em123_Pldm = 0x801646A8; // module=em23
+Em23_Pl_die = 0x801646DC; // module=em23
+Em23_Pl_stumble = 0x801648E8; // module=em23
+Em2a_pl_dm_f = 0x80164A1C; // module=em23
+Em2a_pl_dm_b = 0x80164B88; // module=em23
+Gas_explosion = 0x80164D08; // module=em23
+Pl_stumble_blood = 0x80164E5C; // module=em23
+Em23_Head_flying = 0x80165010; // module=em23
+Em23_Bomb_tbl_set = 0x801651D8; // module=em23
+Em23_Bomb_tbl_reset = 0x80165210; // module=em23
+Em23_add_dm = 0x8016525C; // module=em23
+S_rnd = 0x801652E4; // module=em23
+Dm_eff = 0x80165364; // module=em23
+Dm_eff_blood = 0x801654D0; // module=em23
+Dm_eff_3handgun = 0x801655F4; // module=em23
+Bite_blood = 0x801656E4; // module=em23
+Explosion_blood = 0x80165814; // module=em23
+Dm_eff_Frame = 0x80165A44; // module=em23
+Dm_eff_shotgun = 0x80165B98; // module=em23
+Em_explosion_set = 0x80165C54; // module=em23
+Dm_eff_spark = 0x80165CB8; // module=em23
+Color_chg = 0x80165DC4; // module=em23
+Set_esp_w = 0x80165E14; // module=em23
+D_80165F8C = 0x80165F8C;
+D_80165FBC = 0x80165FBC;
+Em23_life = 0x80166080;
+Em23_life_easy = 0x80166082;
+Em2a_life = 0x80166084;
+Em2a_life_easy = 0x80166098;
+Em2b_life = 0x801660AC;
+Em2b_life_easy = 0x801660AE;
+Em23_routine_0 = 0x801660B0;
+Em23_mv_br = 0x801660D0;
+Em23_mv = 0x801660F0;
+Em23_damage = 0x80166110;
+Em23_die = 0x80166124;
+Em23_pldm_tbl = 0x80166124;
+Blood_tbl = 0x80166134;
+Spark_tbl = 0x80166254;
+Dir_80166350 = 0x80166350;
+Spd_add = 0x80166354;
+Spd_z = 0x80166356;
+Spd_y = 0x80166358;
+Sp_add_y = 0x8016635A;
+Cspd_z = 0x8016635C;
+Csp_add_z = 0x8016635E;
+Cnt = 0x80166360;
+Tbl_no = 0x80166364;
+Limit = 0x80166368;
+pEsp2 = 0x8016636C;

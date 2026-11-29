@@ -1,0 +1,3184 @@
+osTvType = 0x80000300;
+osMemSize = 0x80000318;
+Idle_loop = 0x80000518;
+__osException = 0x800006C0;
+send_mesg = 0x80000CE4;
+__osEnqueueAndYield = 0x80000DD4;
+__osEnqueueThread = 0x80000F08;
+__osPopThread = 0x80000F50;
+__osDispatchThread = 0x80000F60;
+Table0_entry = 0x80001180;
+Unzip_init_heap = 0x80004550;
+Unzip_end = 0x80004594;
+Unzip_inflate = 0x800045DC;
+File_rom_addr = 0x80004930;
+File_dir_init = 0x80004954;
+Cd_init = 0x80004A20;
+Cd_system_control = 0x80004A50;
+Xa_play = 0x80004A6C;
+Xa_stop = 0x80004B5C;
+File_check = 0x80004C9C;
+File_read = 0x80004CFC;
+File_read_sabun = 0x80004EC4;
+File_read_part = 0x80004EE0;
+Cd_set_stereo_80004F98 = 0x80004F98;
+Seq_load = 0x80005E84;
+Kan_load = 0x80005EE8;
+Rbj_file_load = 0x80005F4C;
+bzero = 0x80006650;
+osContStartReadData = 0x800066F0;
+osContGetReadData = 0x80006778;
+__osPackReadData = 0x80006814;
+osContInit = 0x800068D0;
+__osContGetInitData = 0x80006A6C;
+__osPackRequestData = 0x80006B20;
+cosf = 0x80006BE0;
+osCreateMesgQueue = 0x80006D30;
+osCreateThread = 0x80006D60;
+osDestroyThread = 0x80006E30;
+osDpGetCounters = 0x80006F00;
+osDpSetStatus = 0x80006F50;
+osEPiStartDma = 0x80006F60;
+osGetCount = 0x80007000;
+osGetThreadPri = 0x80007010;
+osGetTime = 0x80007030;
+osInitialize = 0x800070C0;
+__osGetSR = 0x800072D0;
+__osDisableInt = 0x800072E0;
+__osRestoreInt = 0x80007300;
+osInvalDCache = 0x80007320;
+osInvalICache = 0x800073D0;
+osJamMesg = 0x80007450;
+__osLeoInterrupt = 0x80007590;
+__osLeoAbnormalResume = 0x80007A9C;
+__osLeoResume = 0x80007B6C;
+osEPiRawStartDma = 0x80007C20;
+osLeoDiskInit = 0x80007DF0;
+osMapTLBRdb = 0x80007EF0;
+osMotorStop = 0x80007F50;
+osMotorStart = 0x80008110;
+osMotorInit = 0x800082D0;
+__osContRamRead = 0x800087A0;
+__osPackRamReadData = 0x800089D4;
+__osContRamWrite = 0x80008B70;
+__osPackRamWriteData = 0x80008D90;
+__osContAddressCrc = 0x80008F30;
+__osContDataCrc = 0x80008F78;
+guMtxF2L = 0x80008FE0;
+guMtxL2F = 0x80009078;
+guMtxIdentF = 0x80009120;
+guMtxIdent = 0x80009170;
+guPerspectiveF = 0x800092C0;
+guPerspective = 0x80009470;
+osPfsAllocateFile = 0x80009640;
+__osPfsDeclearPage = 0x800099D0;
+__osClearPage = 0x80009B9C;
+__osSumcalc = 0x80009C30;
+__osIdCheckSum = 0x80009C68;
+__osRepairPackId = 0x80009CAC;
+__osCheckPackId = 0x80009F8C;
+__osGetId = 0x8000A0F0;
+__osCheckId = 0x8000A2D0;
+__osPfsRWInode = 0x8000A394;
+__osPfsSelectBank = 0x8000A66C;
+osPfsFileState = 0x8000A6C0;
+osPfsFreeBlocks = 0x8000A900;
+__osPfsGetStatus = 0x8000AA10;
+__osPfsRequestOneChannel = 0x8000AAF0;
+__osPfsGetOneChannelData = 0x8000AB80;
+osPfsInitPak = 0x8000AC00;
+osPfsChecker = 0x8000ADD0;
+corrupted_init = 0x8000B21C;
+corrupted = 0x8000B374;
+osPfsIsPlug = 0x8000B4E0;
+__osPfsRequestData = 0x8000B65C;
+__osPfsGetInitData = 0x8000B700;
+osPfsReadWriteFile = 0x8000B7C0;
+osPfsFindFile = 0x8000BBF0;
+osPiStartDma = 0x8000BD80;
+osPiGetCmdQueue = 0x8000BE30;
+osPiGetStatus = 0x8000BE50;
+osCreatePiManager = 0x8000BE60;
+osCartRomInit = 0x8000BFF0;
+__osDevMgrMain = 0x8000C0D0;
+osEPiRawReadIo = 0x8000C490;
+osEPiRawWriteIo = 0x8000C630;
+__osPiCreateAccessQueue = 0x8000C780;
+__osPiGetAccess = 0x8000C7D4;
+__osPiRelAccess = 0x8000C840;
+osPiRawStartDma = 0x8000C870;
+osPiRawReadIo = 0x8000C940;
+osRecvMesg = 0x8000C9E0;
+__osResetGlobalIntMask = 0x8000CB10;
+osSendMesg = 0x8000CB60;
+osSetEventMesg = 0x8000CC90;
+__osSetFpcCsr = 0x8000CCF0;
+__osSetGlobalIntMask = 0x8000CD00;
+osSetIntMask = 0x8000CD40;
+__osSetSR = 0x8000CDE0;
+osSetThreadPri = 0x8000CDF0;
+osSetTimer = 0x8000CEC0;
+__osSiCreateAccessQueue = 0x8000CF60;
+__osSiGetAccess = 0x8000CFB4;
+__osSiRelAccess = 0x8000D020;
+sinf = 0x8000D050;
+__osSiRawStartDma = 0x8000D1F0;
+__osSiDeviceBusy = 0x8000D2B0;
+__osSiRawReadIo = 0x8000D2D0;
+__osSiRawWriteIo = 0x8000D360;
+sprintf = 0x8000D3D0;
+proutSprintf = 0x8000D428;
+osSpTaskLoad = 0x8000D460;
+osSpTaskStartGo = 0x8000D66C;
+bcopy = 0x8000D6A0;
+__osSpDeviceBusy = 0x8000D9C0;
+__osSpRawStartDma = 0x8000D9E0;
+__osSpSetPc = 0x8000DAE0;
+__osSpSetStatus = 0x8000DB10;
+osSpTaskYielded = 0x8000DB20;
+__osSpGetStatus = 0x8000DB70;
+sqrtf = 0x8000DB80;
+osStartThread = 0x8000DB90;
+osStopThread = 0x8000DCB0;
+osStopTimer = 0x8000DD70;
+__osSetCompare = 0x8000DE30;
+strchr = 0x8000DE40;
+strlen = 0x8000DE78;
+memcpy = 0x8000DE9C;
+__osDequeueThread = 0x8000DED0;
+__osTimerServicesInit = 0x8000DF10;
+__osTimerInterrupt = 0x8000DF64;
+__osSetTimerIntr = 0x8000E0A0;
+__osInsertTimer = 0x8000E100;
+guS2DInitBg = 0x8000E210;
+osViBlack = 0x8000E350;
+__osViInit = 0x8000E3B0;
+osCreateViManager = 0x8000E4C0;
+viMgrMain = 0x8000E658;
+__osViGetCurrentContext = 0x8000E7F0;
+osVirtualToPhysical = 0x8000E800;
+__osProbeTLB = 0x8000E860;
+osViSetEvent = 0x8000E920;
+osViSetMode = 0x8000E980;
+osViSetSpecialFeatures = 0x8000E9D0;
+osViSetXScale = 0x8000EB40;
+osViSetYScale = 0x8000EC10;
+osViSwapBuffer = 0x8000EC60;
+__osViSwapContext = 0x8000ECB0;
+osWritebackDCache = 0x8000EFA0;
+osWritebackDCacheAll = 0x8000F020;
+_Printf = 0x8000F050;
+_Putfld = 0x8000F5C0;
+_Ldtob = 0x8000FA80;
+_Ldunscale = 0x8000FEC0;
+_Genld = 0x8000FF58;
+ldiv = 0x80010500;
+lldiv = 0x80010584;
+_Litob = 0x80010C70;
+osYieldThread = 0x80011390;
+osAiSetFrequency = 0x800113E0;
+osAiSetNextBuffer = 0x80011510;
+__osAiDeviceBusy = 0x800115B0;
+pUnzip_heap = 0x80012820;
+Cd_vol = 0x80012888;
+pPi_handle_list = 0x8001290C;
+osViModeTable = 0x80012AF0;
+D_80012B90 = 0x80012B90;
+osViModeNtscLpn2 = 0x80012C30;
+D_80013450 = 0x80013450;
+osViModeMpalLpn2 = 0x800134F0;
+rspbootTextStart = 0x80018A80; // module=rspboot
+rspbootTextEnd = 0x80018B50; // module=rspucode
+Ucode2_text = 0x8001B740; // module=rspucode
+gspF3DEX2_Rej_fifoTextStart = 0x8001F7C0; // module=rspucode
+Gfx_fb_clear = 0x800241E0;
+Gfx_zbuf_clear = 0x800243D0;
+Gfx_clear_screen = 0x80024558; // module=gfx_task
+Gfx_frame_fill = 0x80024784; // module=n64gfx
+Gfx_make_task = 0x80024D60; // module=n64gfx
+Gfx_bg_task_dl = 0x80025130; // module=n64gfx
+Gfx_clear_task_dl = 0x80025350; // module=gfx_task
+Gfx_task0_init = 0x80025474; // module=gfx_task
+Gfx_task1_init = 0x800254F4; // module=gfx_task
+Gfx_task2_init = 0x80025574; // module=gfx_task
+Gfx_bg_task2_dl = 0x80025600; // module=n64gfx
+Bg_task_init = 0x8002584C; // module=gfx_task
+Gfx_init = 0x800258D8; // module=gfx_task
+Bg_init = 0x80025A60; // module=gfx_task
+View_get = 0x80025B0C; // module=gfx_task
+View_set = 0x80025B1C; // module=gfx_task
+View_entry_save = 0x80025BA8; // module=gfx_task
+Disp_resume_req = 0x80025D60; // module=gfx_task
+View_restore = 0x80025D80; // module=gfx_task
+View_entry_restore = 0x80025DBC; // module=gfx_task
+Prof_limit_reset = 0x80025E6C; // module=gfx_task
+Gfx_fifo_set = 0x80025E90; // module=gfx_task
+Rumble_init = 0x80025EF0; // module=gfx_task
+Rumble_start = 0x80025F34; // module=gfx_task
+Bg_image_set = 0x80025F78; // module=gfx_task
+Bg_reset = 0x80026040; // module=gfx_task
+Bg_pos_set = 0x8002607C; // module=gfx_task
+Game_reset = 0x800260D0; // module=main
+Ot_usage_check = 0x8002616C; // module=main
+Init_system = 0x80026524; // module=main
+InitGeom_func = 0x800265F4; // module=main
+Init_main = 0x80026610; // module=main
+Dl_slot_build = 0x800267A4; // module=main
+Sched_cpu_idle = 0x80026820; // module=main
+Dl_slot_state_set = 0x80026834; // module=main
+Cd_set_stereo = 0x8002687C; // module=main
+Snd_volume_update = 0x800268BC; // module=main
+Bg_request = 0x80026910; // module=main
+Screen_scale_set = 0x8002691C; // module=main
+View_fit = 0x80026980; // module=main
+Zbuf_clear_set = 0x80026A88; // module=main
+Zbuf_reset_set = 0x80026A98; // module=main
+Bg_manager = 0x80026AA8; // module=n64sys
+Gfx_frame_start = 0x800270A8; // module=main
+Cut_set = 0x80027148; // module=main
+Swap_Cbuff = 0x800271D4; // module=main
+Bg_set_mode = 0x800274E4; // module=main
+Fade_set = 0x800274F8; // module=main
+Fade_adjust = 0x800275C0; // module=main
+Fade_off = 0x80027650; // module=main
+Fade_status = 0x8002767C; // module=main
+Fade_draw = 0x800276A8; // module=main
+Game_state_clr = 0x80027874; // module=main
+Card_event_set = 0x80027928; // module=main
+Screen_quad_rot = 0x80027930; // module=main
+Logo = 0x80027A80; // module=main
+main = 0x800282E8; // module=main
+Delay_loop = 0x80028308; // module=main
+func_80028328 = 0x80028328; // module=main
+jpeg_abort = 0x80028350; // module=jcomapi
+jpeg_destroy = 0x800283B0; // module=jcomapi
+jpeg_alloc_quant_table = 0x800283F0; // module=jcomapi
+jpeg_alloc_huff_table = 0x8002841C; // module=jcomapi
+jpeg_create_decompress = 0x80028450; // module=jdapi
+jpeg_destroy_decompress = 0x800284F4; // module=jdapi
+jpeg_set_marker_processor = 0x80028510; // module=jdapi
+default_decompress_parms = 0x8002857C; // module=jdapi
+jpeg_read_header = 0x80028780; // module=jdapi
+jpeg_start_decompress = 0x800288C0; // module=jdapi
+jpeg_read_scanlines = 0x80028A20; // module=jdapi
+jpeg_read_raw_data = 0x80028B1C; // module=jdapi
+jpeg_finish_decompress = 0x80028C58; // module=jdapi
+jpeg_abort_decompress = 0x80028D8C; // module=jdapi
+init_source = 0x80028DB0; // module=jdatasrc
+fill_input_buffer = 0x80028DC0; // module=jdatasrc
+skip_input_data = 0x80028E84; // module=jdatasrc
+term_source = 0x80028EFC; // module=jdatasrc
+jpeg_stdio_src = 0x80028F04; // module=jdatasrc
+start_pass_coef = 0x80028FD0; // module=jdcoefct
+decompress_onepass = 0x8002904C; // module=jdcoefct
+jinit_d_coef_controller = 0x80029298; // module=jdcoefct
+ycc_rgb_start = 0x80029360; // module=jdcolor
+ycc_rgb_convert = 0x80029368; // module=jdcolor
+null_convert = 0x80029370; // module=jdcolor
+grayscale_convert = 0x80029378; // module=jdcolor
+ycck_cmyk_convert = 0x80029380; // module=jdcolor
+null_method = 0x80029388; // module=jdcolor
+jinit_color_deconverter = 0x80029390; // module=jdcolor
+start_input_pass = 0x800293A0; // module=jddctmgr
+start_output_pass = 0x80029648; // module=jddctmgr
+jinit_inverse_dct = 0x800296E8; // module=jddctmgr
+start_pass_huff_decoder = 0x800298A0; // module=jdhuff
+fix_huff_tbl = 0x800299FC; // module=jdhuff
+fill_bit_buffer = 0x80029C20; // module=jdhuff
+slow_DECODE = 0x80029DB4; // module=jdhuff
+process_restart = 0x80029F08; // module=jdhuff
+decode_mcu = 0x80029FA8; // module=jdhuff
+jinit_huff_decoder = 0x8002A4F8; // module=jdhuff
+make_funny_pointers = 0x8002A570; // module=jdmainct
+set_wraparound_pointers = 0x8002A7B4; // module=jdmainct
+set_bottom_pointers = 0x8002A900; // module=jdmainct
+start_pass_main = 0x8002AA30; // module=jdmainct
+process_data_simple_main = 0x8002AAC8; // module=jdmainct
+process_data_context_main = 0x8002AB80; // module=jdmainct
+jinit_d_main_controller = 0x8002AD5C; // module=jdmainct
+get_soi = 0x8002AEE0; // module=jdmarker
+get_sof = 0x8002AFA4; // module=jdmarker
+get_sos = 0x8002B490; // module=jdmarker
+get_app0 = 0x8002B810; // module=jdmarker
+get_app14 = 0x8002BB40; // module=jdmarker
+get_dac = 0x8002BD80; // module=jdmarker
+get_dht = 0x8002BF74; // module=jdmarker
+get_dqt = 0x8002C3B4; // module=jdmarker
+get_dri = 0x8002C74C; // module=jdmarker
+skip_variable = 0x8002C8BC; // module=jdmarker
+next_marker = 0x8002C9C0; // module=jdmarker
+first_marker = 0x8002CB54; // module=jdmarker
+read_markers = 0x8002CC54; // module=jdmarker
+read_restart_marker = 0x8002CF20; // module=jdmarker
+jpeg_resync_to_restart = 0x8002CFDC; // module=jdmarker
+reset_marker_reader = 0x8002D164; // module=jdmarker
+jinit_marker_reader = 0x8002D188; // module=jdmarker
+use_merged_upsample = 0x8002D260; // module=jdmaster
+initial_setup = 0x8002D330; // module=jdmaster
+per_scan_setup = 0x8002D710; // module=jdmaster
+prepare_range_limit_table = 0x8002D918; // module=jdmaster
+master_selection = 0x8002DA50; // module=jdmaster
+prepare_for_pass = 0x8002DBDC; // module=jdmaster
+finish_pass_master = 0x8002DD34; // module=jdmaster
+jinit_master_decompress = 0x8002DDB4; // module=jdmaster
+start_pass_merged_upsample = 0x8002DE10; // module=jdmerge
+merged_2v_upsample = 0x8002DF14; // module=jdmerge
+merged_1v_upsample = 0x8002E044; // module=jdmerge
+h2v1_merged_upsample = 0x8002E0A8; // module=jdmerge
+h2v2_merged_upsample = 0x8002E264; // module=jdmerge
+jinit_merged_upsampler = 0x8002E4FC; // module=jdmerge
+start_pass_dpost = 0x8002E5D0; // module=jdpostct
+post_process_1pass = 0x8002E640; // module=jdpostct
+jinit_d_post_controller = 0x8002E6FC; // module=jdpostct
+start_pass_upsample = 0x8002E7C0; // module=jdpostct
+sep_upsample = 0x8002E7C8; // module=jdpostct
+fullsize_upsample = 0x8002E7D0; // module=jdpostct
+noop_upsample = 0x8002E7D8; // module=jdpostct
+int_upsample = 0x8002E7E0; // module=jdpostct
+h2v1_upsample = 0x8002E7E8; // module=jdpostct
+h2v2_upsample = 0x8002E7F0; // module=jdpostct
+h2v1_fancy_upsample = 0x8002E7F8; // module=jdpostct
+h2v2_fancy_upsample = 0x8002E800; // module=jdpostct
+jinit_upsampler = 0x8002E808; // module=jdpostct
+error_exit = 0x8002E810; // module=jerror
+output_message = 0x8002E848; // module=jerror
+emit_message = 0x8002E86C; // module=jerror
+format_message = 0x8002E874; // module=jerror
+reset_error_mgr = 0x8002E87C; // module=jerror
+jpeg_std_error = 0x8002E890; // module=jerror
+jpeg_idct_float = 0x8002E900; // module=jidctflt
+jpeg_idct_ifast = 0x8002EDD0; // module=jidctfst
+jpeg_idct_4x4 = 0x8002F320; // module=jidctred
+jpeg_idct_2x2 = 0x8002F884; // module=jidctred
+jpeg_idct_1x1 = 0x8002FBBC; // module=jidctred
+jmem_fill = 0x8002FC00; // module=jmemnobs
+jmem_alloc_work = 0x8002FC24; // module=jmemnobs
+jpeg_get_small = 0x8002FC78; // module=jmemnobs
+jpeg_free_small = 0x8002FC94; // module=jmemnobs
+jpeg_get_large = 0x8002FC9C; // module=jmemnobs
+jpeg_free_large = 0x8002FCB8; // module=jmemnobs
+jpeg_mem_available = 0x8002FCC0; // module=jmemnobs
+jpeg_open_backing_store = 0x8002FCD0; // module=jmemnobs
+jpeg_mem_init = 0x8002FCD8; // module=jmemnobs
+jpeg_mem_term = 0x8002FCEC; // module=jmemnobs
+out_of_memory = 0x8002FD00; // module=jmemmgr
+alloc_small = 0x8002FD38; // module=jmemmgr
+alloc_large = 0x8002FEF4; // module=jmemmgr
+alloc_sarray = 0x8002FFEC; // module=jmemmgr
+alloc_barray = 0x8003011C; // module=jmemmgr
+request_virt_sarray = 0x8003025C; // module=jmemmgr
+request_virt_barray = 0x80030324; // module=jmemmgr
+realize_virt_arrays = 0x800303EC; // module=jmemmgr
+do_sarray_io = 0x800306A8; // module=jmemmgr
+do_barray_io = 0x800307C8; // module=jmemmgr
+access_virt_sarray = 0x800308EC; // module=jmemmgr
+access_virt_barray = 0x80030A3C; // module=jmemmgr
+free_pool = 0x80030B8C; // module=jmemmgr
+self_destruct = 0x80030D0C; // module=jmemmgr
+jinit_memory_mgr = 0x80030D68; // module=jmemmgr
+jdiv_round_up = 0x80030EA0; // module=jutils
+jround_up = 0x80030EDC; // module=jutils
+jcopy_sample_rows = 0x80030F18; // module=jutils
+jcopy_block_row = 0x80030F78; // module=jutils
+jzero_far = 0x80030FA4; // module=jutils
+Jpeg_read_byte = 0x80030FD0; // module=jpeg_glue
+Jpeg_skip_marker = 0x80031050; // module=jpeg_glue
+Decode_wrapper = 0x800310B0; // module=jpeg_glue
+put_pixel_rows = 0x800311D0; // module=wrbmp
+start_output_bmp = 0x80031290; // module=wrbmp
+finish_output_bmp = 0x80031298; // module=wrbmp
+Output_setup = 0x8003132C; // module=wrbmp
+Jpeg_scale_ucode_text = 0x80031460; // module=ucode
+Rsp_dma_read = 0x800319B8; // module=ucode
+Rsp_dma_write = 0x800319E8; // module=ucode
+File_id_type = 0x80031A20; // module=main
+File_id_tbl_load = 0x80031AB0; // module=file_tbl
+Enemy_work_set = 0x80031AE0; // module=em_set
+Em_set = 0x80031B78; // module=em_set
+Model_vtx_alloc = 0x80031B80; // module=main
+Emd_load = 0x80031C14; // module=em_set
+Set_enemy_work = 0x80031FF0; // module=em_set
+Kill_enemy_work = 0x8003247C; // module=em_set
+Em_move_tbl_set = 0x800324A8; // module=em_set
+Em_bin_unpack = 0x800327EC; // module=em_set
+Em_bin_load = 0x8003287C; // module=em_set
+Hani_ck = 0x80032B10; // module=em_sub
+Add_speedXZ = 0x80032B5C; // module=em_sub
+Add_speedXYZ = 0x80032BD8; // module=em_sub
+Add_speedXYZsuper = 0x80032C6C; // module=em_sub
+Direction_ck = 0x80032D14; // module=em_sub
+Goto00 = 0x80032DBC; // module=em_sub
+Goto00_ck = 0x80032E74; // module=em_sub
+Goto01 = 0x80032EF4; // module=em_sub
+Goto01_ck = 0x80032F64; // module=em_sub
+Dir_pos_ck = 0x80032FAC; // module=em_sub
+L_pos_ckXZ = 0x80033024; // module=em_sub
+L_pos_ckXZM = 0x8003307C; // module=em_sub
+Cdir_ck = 0x80033144; // module=em_sub
+Cdir_ck2 = 0x80033160; // module=em_sub
+Gacha_ch = 0x800331B8; // module=em_sub
+Set_base_pos = 0x800331FC; // module=em_sub
+Null_pos_set = 0x8003331C; // module=em_sub
+get_null_pos = 0x80033404; // module=em_sub
+Spd_get = 0x800334C8; // module=em_sub
+Rnd = 0x80033604; // module=em_sub
+Em_seq_sound = 0x80033648; // module=em_sub
+Foot_set_pl = 0x80033680; // module=em_sub
+Kage_work_init = 0x800337C4; // module=em_sub
+Kage_work_set = 0x800339DC; // module=em_sub
+MulKage = 0x80033A60; // module=em_sub
+Kage_work_sort = 0x80033B7C; // module=em_sub
+Kage_work9_color_set = 0x800341DC; // module=em_sub
+Texture_Move = 0x800341EC; // module=em_sub
+Texture_Move_uv = 0x800341F4; // module=em_sub
+Rot_neck = 0x80034280; // module=em_sub
+Rot_neck_em = 0x800347B0; // module=em_sub
+Rot_neck_em_n = 0x800349D0; // module=em_sub
+Neck_Dir_ZY = 0x80034BDC; // module=em_sub
+Op_PartsSort00 = 0x80034D3C; // module=em_sub
+Parts_aim_clamp = 0x80034E0C; // module=em_sub
+Op_PartsSort05 = 0x800350E8; // module=em_sub
+Op_PartsSort06 = 0x800351E8; // module=em_sub
+Kami_rot05 = 0x800352C4; // module=em_sub
+W_rot = 0x80035874; // module=em_sub
+W_rot_x = 0x8003590C; // module=em_sub
+Rbj_load = 0x800359AC; // module=em_sub
+Rbj_set = 0x80035A7C; // module=em_sub
+Em_dead_flg_on = 0x80035B84; // module=em_sub
+Aida_Jh_init = 0x80035C08; // module=em_sub
+Aida_Jh_move = 0x80035C9C; // module=em_sub
+Kg_Jh_init = 0x80035DBC; // module=em_sub
+Kg_Jh_move = 0x80035DE8; // module=em_sub
+Mirror_Jh_init = 0x80035E34; // module=em_sub
+Mirror_draw = 0x80035E3C; // module=em_sub
+Jh_set = 0x80036008; // module=em_sub
+MulJh = 0x80036290; // module=em_sub
+Aida_Jh_sort = 0x80036694; // module=em_sub
+Jh_sort = 0x80036734; // module=em_sub
+Approach = 0x80036A30; // module=em_sub2
+Approach_one = 0x80036B2C; // module=em_sub2
+Mot_play = 0x80036B84; // module=em_sub2
+Mot_play2 = 0x80036BE4; // module=em_sub2
+Mot_play_init = 0x80036C44; // module=em_sub2
+Mot_play_sp = 0x80036C68; // module=em_sub2
+Mot_play2_sp = 0x80036D14; // module=em_sub2
+Mot_play2_spxz = 0x80036DC4; // module=em_sub2
+Em_init_super = 0x80036E70; // module=em_sub2
+Branch = 0x80036EA0; // module=em_sub2
+Ck_em_id = 0x80036ED8; // module=em_sub2
+Goto00_super = 0x80036F64; // module=em_sub2
+Goto01_super = 0x800371A4; // module=em_sub2
+Get_parts_world_dir = 0x80037310; // module=em_sub2
+Esp_init_C = 0x80037380; // module=esp
+Esp_init_R = 0x80037428; // module=esp
+Esp_data_set0 = 0x8003751C; // module=esp
+Esp_data_set1 = 0x8003765C; // module=esp
+Esp_call = 0x80037780; // module=esp
+Esp_call3D = 0x80037C50; // module=esp
+Esp_call3D2 = 0x800380F0; // module=esp
+Esp_call2 = 0x800385A4; // module=esp
+Esp_call3 = 0x80038A20; // module=esp
+Esp_kill = 0x80038E98; // module=esp
+Esp_kill2 = 0x80038F40; // module=esp
+Esp_die = 0x80038F7C; // module=esp
+Esp_all_clr = 0x80038FF0; // module=esp
+Esp_ctrl = 0x80039020; // module=esp
+Esp_ctrl2 = 0x800390B8; // module=esp
+Esp_ctrl3 = 0x800390E0; // module=esp
+Esp_ctrl4 = 0x80039184; // module=esp
+Esp_move = 0x80039228; // module=esp
+Esp_pos = 0x8003954C; // module=esp
+Esp_pos_calc = 0x80039738; // module=esp
+Blood_color_conv = 0x8003994C;
+memcpy16_rev = 0x80039A18; // module=esp
+Esp_mseq_copy = 0x80039AA0; // module=esp_r
+Esp_light_set = 0x80039B5C; // module=esp_r
+dummy = 0x80039BA0; // module=esp_r
+Esp_01 = 0x80039BA8; // module=esp_r
+Esp_02 = 0x80039C34; // module=esp_r
+Esp_03 = 0x80039D0C; // module=esp_r
+Esp_04 = 0x80039D6C; // module=esp_r
+Esp_05 = 0x80039DA4; // module=esp_r
+Esp_06 = 0x80039F08; // module=esp_r
+Esp_07 = 0x80039F34; // module=esp_r
+Esp_08 = 0x80039FC4; // module=esp_r
+Esp_09 = 0x8003A128; // module=esp_r
+Esp_0a = 0x8003A154; // module=esp_r
+Esp_0b = 0x8003A21C; // module=esp_r
+Esp_0c = 0x8003A364; // module=esp_r
+Esp_0d = 0x8003A578; // module=esp_r
+Esp_0e = 0x8003A590; // module=esp_r
+Esp_0f = 0x8003AA3C; // module=esp_r
+Esp_10 = 0x8003AD94; // module=esp_r
+Esp_11 = 0x8003AE00; // module=esp_r
+Esp_12 = 0x8003AEF8; // module=esp_r
+Esp_13 = 0x8003AF10; // module=esp_r
+Esp_14 = 0x8003B14C; // module=esp_r
+Esp_15 = 0x8003B1B8; // module=esp_r
+Esp_16 = 0x8003B238; // module=esp_r
+Esp_17 = 0x8003B2A4; // module=esp_r
+Esp_18 = 0x8003B2DC; // module=esp_r
+Esp_19 = 0x8003B5E4; // module=esp_r
+Esp_1a = 0x8003B640; // module=esp_r
+Esp_1b = 0x8003B66C; // module=esp_r
+Esp_1c = 0x8003B780; // module=esp_r
+Esp_1d = 0x8003B8C8; // module=esp_r
+Esp_1e = 0x8003BA1C; // module=esp_r
+Esp_1f = 0x8003BAC8; // module=esp_r
+Esp_20 = 0x8003BBD4; // module=esp_r
+Esp_21 = 0x8003BD84; // module=esp_r
+Esp_22 = 0x8003BE38; // module=esp_r
+Esp_23 = 0x8003BFB4; // module=esp_r
+Esp_24 = 0x8003BFC8; // module=esp_r
+Esp_25 = 0x8003C114; // module=esp_r
+Esp_26 = 0x8003C170; // module=esp_r
+Esp_27 = 0x8003C188; // module=esp_r
+Esp_28 = 0x8003C1D8; // module=esp_r
+Esp_29 = 0x8003C260; // module=esp_r
+Esp_2a = 0x8003C32C; // module=esp_r
+Esp_2b = 0x8003C3C0; // module=esp_r
+Esp_2c = 0x8003C418; // module=esp_r
+Esp_2d = 0x8003C4E8; // module=esp_r
+Esp_2e = 0x8003C568; // module=esp_r
+Esp_2f = 0x8003C61C; // module=esp_r
+Esp_30 = 0x8003C8D4; // module=esp_r
+Esp_31 = 0x8003CE08; // module=esp_r
+Esp_32 = 0x8003D144; // module=esp_r
+Esp_33 = 0x8003D178; // module=esp_r
+Esp_34 = 0x8003D200; // module=esp_r
+Esp_35 = 0x8003D2A8; // module=esp_r
+Esp_36 = 0x8003D454; // module=esp_r
+Esp_37 = 0x8003D48C; // module=esp_r
+Esp_38 = 0x8003D560; // module=esp_r
+Esp_39 = 0x8003D79C; // module=esp_r
+Esp_3a = 0x8003D920; // module=esp_r
+Esp_3b = 0x8003DA98; // module=esp_r
+Esp_3c = 0x8003DADC; // module=esp_r
+Esp_3d = 0x8003DAF4; // module=esp_r
+Esp_3e = 0x8003DBE0; // module=esp_r
+Esp_3f = 0x8003DD1C; // module=esp_r
+Esp_40 = 0x8003DD8C; // module=esp_r
+Esp_41 = 0x8003DDC4; // module=esp_r
+Esp_42 = 0x8003DEEC; // module=esp_r
+Esp_43 = 0x8003DFE4; // module=esp_r
+Esp_44 = 0x8003E0B4; // module=esp_r
+Esp_45 = 0x8003E3F4; // module=esp_r
+Esp_46 = 0x8003E6F0; // module=esp_r
+Esp_47 = 0x8003E9DC; // module=esp_r
+Esp_48 = 0x8003EB98; // module=esp_r
+Esp_49 = 0x8003ECB8; // module=esp_r
+Esp_4a = 0x8003ED0C; // module=esp_r
+Esp_4b = 0x8003EDF4; // module=esp_r
+Esp_4c = 0x8003EFBC; // module=esp_r
+Esp_4d = 0x8003F0A0; // module=esp_r
+Esp_4e = 0x8003F4FC; // module=esp_r
+Esp_4f = 0x8003F644; // module=esp_r
+Esp_50 = 0x8003F814; // module=esp_r
+Esp_51 = 0x8003F978; // module=esp_r
+Esp_52 = 0x8003FAA0; // module=esp_r
+Esp_53 = 0x80040454; // module=esp_r
+Esp_54 = 0x800404D8; // module=esp_r
+Esp_55 = 0x80040524; // module=esp_r
+Esp_56 = 0x80040584; // module=esp_r
+Esp_57 = 0x80040794; // module=esp_r
+Esp_58 = 0x80040878; // module=esp_r
+Esp_59 = 0x80040880; // module=esp_r
+Esp_5a = 0x80040888; // module=esp_r
+Esp_5b = 0x80040890; // module=esp_r
+Esp_5c = 0x80040898; // module=esp_r
+Esp_5d = 0x800408A0; // module=esp_r
+Esp_5e = 0x800408A8; // module=esp_r
+Esp_5f = 0x800408B0; // module=esp_r
+rcos = 0x800408C0; // module=libgte
+rsin = 0x80040968; // module=libgte
+catan = 0x80040A14; // module=libgte
+ratan2 = 0x80040A58; // module=libgte
+VectorNormal = 0x80040AA8; // module=libgte
+SquareRoot0 = 0x80040BB4; // module=libgte
+SquareRoot12 = 0x80040C04; // module=libgte
+OuterProduct0 = 0x80040C6C; // module=libgte
+MulMatrix2 = 0x80040CF4; // module=libgte
+ScaleMatrix = 0x80040D2C; // module=libgte
+Matrix_trans = 0x80040E08; // module=libgte
+rsinf = 0x80040E10; // module=libgte
+rcosf = 0x80040E30; // module=libgte
+RotMatrix = 0x80040E58; // module=libgte
+RotMatrixYXZ = 0x80041018; // module=libgte
+SortGT3_neo = 0x800411B8; // module=libgte
+RotMatrixX = 0x80041320; // module=libgte
+RotMatrixY = 0x80041454; // module=libgte
+RotMatrixZ = 0x80041588; // module=libgte
+TransposeMatrix = 0x800416BC; // module=libgte
+Matrix_ortho_x = 0x80041708; // module=libgte
+MatrixNormal = 0x80041A28; // module=libgte
+MatrixNormal_0 = 0x80041D50; // module=libgte
+Matrix_norm_xz = 0x80041D6C; // module=libgte
+VecF_len = 0x80041F6C; // module=libgte
+func_80041FBC = 0x80041FBC; // module=libgte
+func_80041FC4 = 0x80041FC4; // module=libgte
+func_80041FD0 = 0x80041FD0; // module=libgte
+MulMatrix = 0x80041FE0; // module=gte_asm
+ApplyMatrixLV = 0x800421B4; // module=gte_asm
+MulMatrix0 = 0x8004226C; // module=gte_asm
+SetColorMatrix = 0x80042454; // module=gte_asm
+MatrixCopy3 = 0x800424BC; // module=gte_asm
+CompM = 0x800424EC; // module=gte_asm
+ApplyMatrixSV = 0x8004276C; // module=gte_asm
+ApplyMatrix = 0x80042824; // module=gte_asm
+SetGeomScreen = 0x800428E0; // module=libgte
+InitGeom = 0x80042A24; // module=gte_init
+Viewport_init = 0x80042A90; // module=gte_init
+Model_flush = 0x80042AD8; // module=gte_init
+Gfx_3d_start = 0x80042AF4; // module=libgte
+SetRotMatrix = 0x80042D60; // module=gte_regs
+SetTransMatrix = 0x80042DAC; // module=gte_regs
+RotTransPers1 = 0x80042DE0; // module=libgte
+gte_ldv3 = 0x80042F9C; // module=libgte
+gte_stsv = 0x80043374; // module=gte_regs
+View_dist_get = 0x80043398; // module=gte_regs
+gte_stsxy = 0x8004341C; // module=gte_regs
+gte_stlvnl = 0x8004343C; // module=gte_regs
+gte_stsxy3 = 0x80043460; // module=gte_regs
+gte_stotz = 0x800434B8; // module=gte_regs
+RotTransPers3 = 0x800434C8; // module=gte_regs
+RotTransPers4 = 0x80043560; // module=gte_regs
+Gfx_sprite_reset = 0x80043620; // module=n64gfx
+Gfx_esp_list = 0x80043648; // module=n64gfx
+Gfx_sprite_list = 0x80043868; // module=n64gfx
+Gfx_sprite8_list = 0x800438D4; // module=n64gfx
+Gfx_sprite8 = 0x80043930; // module=n64gfx
+Gfx_sprite = 0x80043988; // module=n64gfx
+Gfx_poly_ft4_rect = 0x80044548; // module=n64gfx
+Gfx_poly_ft4 = 0x80044FDC; // module=n64gfx
+Gfx_poly_gt4 = 0x80046208; // module=n64gfx
+Gfx_2d_start = 0x80046EC4; // module=n64gfx
+Gfx_fill_box = 0x80046F98; // module=n64gfx
+Gfx_tile = 0x80047298; // module=n64gfx
+setUVWH = 0x80047824; // module=n64gfx
+setUVWH_sprt = 0x80047854; // module=n64gfx
+setRGB0 = 0x8004786C; // module=n64gfx
+setRGB0_ft4 = 0x8004787C; // module=n64gfx
+setRGB0_line = 0x8004788C; // module=n64gfx
+setRGB1 = 0x8004789C; // module=n64gfx
+setUV0 = 0x800478AC; // module=n64gfx
+setXY0 = 0x800478B8; // module=n64gfx
+setXYWH = 0x800478C4; // module=n64gfx
+setXY4 = 0x800478DC; // module=n64gfx
+setUV4 = 0x80047914; // module=n64gfx
+setUV4_8 = 0x8004794C; // module=n64gfx
+setUV4_packed = 0x80047984; // module=n64gfx
+setWH = 0x800479BC; // module=n64gfx
+Tex_load_buf = 0x800479C8; // module=n64gfx
+setSemiTrans = 0x80047B04;
+SetSemiTrans = 0x80047B20; // module=n64gfx
+setSemiTrans_ft4 = 0x80047B3C; // module=n64gfx
+setSemiTrans_line = 0x80047B58; // module=n64gfx
+LoadImage = 0x80047B74; // module=n64gfx
+LoadImage_swap = 0x80047BF8; // module=n64gfx
+MoveImage = 0x80047CC8; // module=n64gfx
+Fm_atan2_tab = 0x80047D70; // module=fmath
+Fm_sqrt = 0x80047FE4; // module=fmath
+Fm_rsqrt = 0x80048060; // module=fm_scalar
+Fm_log = 0x80048108; // module=fm_scalar
+Fm_exp = 0x800481BC; // module=fm_scalar
+Fm_atan_far = 0x80048294; // module=fm_scalar
+Fm_atan = 0x800482E0; // module=fmath
+Fm_atan_coarse = 0x80048390; // module=fm_scalar
+Fm_atan2 = 0x8004842C; // module=fm_scalar
+Fm_atan2_coarse = 0x800484DC; // module=fm_scalar
+MtxF_mul = 0x80048590; // module=fmath
+MtxF_mul_to = 0x8004878C; // module=fmath
+MtxF_invert_ortho = 0x80048994; // module=fmath
+MtxF3_mul = 0x80048A40; // module=fmath
+MtxF_invert = 0x80048BAC; // module=fmath
+MtxF3_set_rot_axis = 0x80048D90; // module=fmath
+MtxF3_rot_x = 0x800490EC; // module=fmath
+MtxF3_rot_y = 0x800491CC; // module=fmath
+MtxF3_rot_z = 0x800492B4; // module=fmath
+MtxF3_rot_axis = 0x80049394; // module=fmath
+MtxF3_set_rot_x = 0x800493D4; // module=fmath
+MtxF3_set_rot_y = 0x8004944C; // module=fmath
+MtxF3_set_rot_z = 0x800494C4; // module=fmath
+MtxF_rot_x = 0x8004953C; // module=fmath
+MtxF_rot_y = 0x80049674; // module=fmath
+MtxF_rot_z = 0x800497B4; // module=fmath
+MtxF_rot_axis = 0x800498EC; // module=fmath
+MtxF3_set_rot_euler = 0x80049938; // module=fmath
+MtxF_apply = 0x80049A84; // module=fmath
+MtxF3_apply = 0x80049B18; // module=fmath
+MtxF_to_mtx_shift = 0x80049B94; // module=fmath
+MtxF_to_mtx = 0x80049DD0; // module=fmath
+func_80049F90 = 0x80049F90; // module=md_sub
+PresetObjectGT4_neo = 0x80049F98; // module=md_sub
+mapModelingData = 0x80049FA0; // module=md_sub
+MulLMatrix = 0x80049FF8; // module=md_sub
+Mirror_weapon_cp = 0x8004A0A0; // module=md_sub
+Parts_work_copy = 0x8004A0A8; // module=md_sub
+Mirror_view = 0x8004A23C; // module=md_sub
+Mirror_in_view = 0x8004A328; // module=md_sub
+Mirror_trans = 0x8004A3E0; // module=md_sub
+Mirror_parts_hide = 0x8004A490; // module=md_sub
+Mirror_matrix_set = 0x8004A554; // module=md_sub
+Late_set = 0x8004A5B4; // module=md_sub
+Bomb_Parts_Sort = 0x8004A5BC; // module=md_sub
+Print8 = 0x8004A7A0; // module=mojidisp
+Print14 = 0x8004A7C8; // module=mojidisp
+Print_main = 0x8004A7F4; // module=mojidisp
+Mess_set = 0x8004AC04; // module=mojidisp
+Moji_trans_main = 0x8004AFBC; // module=mojidisp
+Mess_disp = 0x8004B0A8; // module=mojidisp
+Branch_disp = 0x8004B728; // module=mojidisp
+name_ptr_set = 0x8004BAD8; // module=mojidisp
+mess_trans = 0x8004BBF4; // module=mojidisp
+Name_disp = 0x8004BF6C; // module=mojidisp
+Mess_print = 0x8004C21C; // module=mojidisp
+moji_trans_main = 0x8004C4A0; // module=mojidisp
+Mess_sprite_set = 0x8004C564; // module=mojidisp
+moji_trans_14 = 0x8004C70C; // module=mojidisp
+Moji_buff_init = 0x8004C910; // module=mojidisp
+Moji_init = 0x8004C94C; // module=mojidisp
+Moji_mode_init = 0x8004C9D4; // module=mojidisp
+func_8004CA10 = 0x8004CA10; // module=monitor
+Init_scheduler = 0x8004CA18; // module=monitor
+Scheduler = 0x8004CA84; // module=monitor
+Rom_read = 0x8004CBF4; // module=monitor
+Ld_task_run = 0x8004CC5C; // module=monitor
+Task_lexecute = 0x8004CCA8; // module=monitor
+Task_lchain = 0x8004CD08; // module=monitor
+Task_execute = 0x8004CD54; // module=monitor
+Task_sleep = 0x8004CD88; // module=monitor
+Task_exit = 0x8004CDD4; // module=monitor
+Task_kill = 0x8004CE14; // module=monitor
+Task_chain = 0x8004CE40; // module=monitor
+Task_suspend = 0x8004CE90; // module=monitor
+Task_signal = 0x8004CEC4; // module=monitor
+Task_status = 0x8004CEF8; // module=monitor
+Pad_buf_new = 0x8004CF30; // module=n64pad
+Pad_ring_init = 0x8004CFCC; // module=n64pad
+Pad_buf_update = 0x8004D030; // module=monitor
+Pad_cont_get = 0x8004D138; // module=n64pad
+Pad_buf_reset = 0x8004D178; // module=n64pad
+Pad_rec_init = 0x8004D184; // module=n64pad
+Idle_thread = 0x8004D190; // module=idle
+Idle_take_arg = 0x8004D320; // module=idle
+Idle_start = 0x8004D344; // module=idle
+Oba_ck_hit = 0x8004D3A0; // module=oba
+Em_hit_ck_cylinder = 0x8004D79C; // module=oba
+Oba_ck_only = 0x8004D918; // module=oba
+Oba_set_ofs = 0x8004DA40; // module=oba
+Oba_ck_em = 0x8004DB5C; // module=oba
+Oba_ck_em2 = 0x8004DBF8; // module=oba
+Sca_ck_em = 0x8004DCB8; // module=oba
+Oma_ck_oba = 0x8004DD50; // module=oma
+Oma_ck_om = 0x8004E100; // module=oma
+Oma_ck_front = 0x8004E2CC; // module=oma
+Oma_pl_updown_ck = 0x8004E438; // module=oma
+Oma_Spl_updown_ck = 0x8004E774; // module=oma
+Oma_front_ck = 0x8004EB74; // module=oma
+Oma_on_check = 0x8004ECCC; // module=oma
+Oma_pull = 0x8004ED84; // module=oma
+Oma_pull_hosei_x = 0x8004F47C; // module=oma
+Oma_pull_hosei_z = 0x8004F4E4; // module=oma
+Oma_get_on_om = 0x8004F54C; // module=oma
+Oma_ob_pull2 = 0x8004F634; // module=oma
+Omd_in_check = 0x8004F774; // module=oma
+Oma_obj_ck_all = 0x8004F814; // module=oma
+Oma_hit_ck_all = 0x8004F8CC; // module=oma
+Om_Jump_ck = 0x8004F9BC; // module=oma
+Om_init = 0x8004F9F0; // module=om
+Col_chg_init = 0x8004FC34; // module=om
+Tex_chg_init = 0x8004FC3C; // module=om
+Tex_ctr = 0x8004FC44; // module=om
+Col_chg = 0x8004FD1C; // module=om
+Tex_chg = 0x8004FEA4; // module=om
+Om_move = 0x8004FEAC; // module=om
+Om_trans = 0x80050364; // module=om
+Om_move_box = 0x80050964; // module=om
+Om_set_fall_dir = 0x80050E1C; // module=om
+Oma_set_ofs = 0x80050EB8; // module=om
+Om_explosion_set = 0x80050F38; // module=om
+Om_list_clr = 0x800510C4; // module=om
+Om_list_add = 0x800510D0; // module=om
+Om_list_exec = 0x80051104; // module=om
+func_80051130 = 0x80051130; // module=om
+Pad_read = 0x80051140; // module=pad
+Pad_set = 0x8005280C; // module=pad
+Pad_rep_set = 0x80052BBC; // module=pad
+Rumble_pulse = 0x80052BD0; // module=pad
+Rumble_set = 0x80052C6C; // module=pad
+Rumble_ramp = 0x80052D10; // module=pad
+Rumble_clear = 0x80052DF4; // module=pad
+Rumble_step = 0x80052E58; // module=pad
+Rumble_find_free = 0x80052EEC; // module=pad
+Rumble_count = 0x80052F10; // module=pad
+Windows = 0x80052F40; // module=pc_sys
+Keyboard_Input = 0x80052FFC; // module=pc_sys
+Keyboard_set = 0x80053260; // module=pc_sys
+Keyboard = 0x800532B4; // module=pc_sys
+Wframe_in_out = 0x8005360C; // module=pc_sys
+Wframe_set = 0x800537A4; // module=pc_sys
+Wframe_move = 0x80053844; // module=pc_sys
+Get_moji_code = 0x80053994; // module=pc_sys
+Cprint = 0x800539A0; // module=pc_sys
+Console_put = 0x80053C4C; // module=pc_sys
+Console_roll_up = 0x80053C78; // module=pc_sys
+Console_clr = 0x80053D38; // module=pc_sys
+Console_trans = 0x80053D7C; // module=pc_sys
+Sprite_Trans = 0x80053EB8; // module=pc_sys
+Set_sp_work = 0x80054084; // module=pc_sys
+Dr_mode_set = 0x800540D4; // module=pc_sys
+Computer200 = 0x800540F0; // module=pc_event
+Computer613 = 0x8005497C; // module=pc_event
+Computer_init = 0x80054F98; // module=pc_event
+Computer_exit = 0x800550EC; // module=pc_event
+Pl_view_dir_set = 0x800551E0; // module=player
+Pl_stick_turn = 0x80055234; // module=player
+Player_set = 0x80055574; // module=player
+Pl_before = 0x800558FC; // module=player
+Pl_after = 0x800559A8; // module=player
+Player_move = 0x800559B0; // module=player
+Pl_init = 0x80055C14; // module=player
+Pl_move = 0x80055FA4; // module=player
+pl_mv00_pad = 0x80056028; // module=player
+pl_mv00 = 0x800562D8; // module=player
+pl_mv01_pad = 0x80056380; // module=player
+pl_mv01 = 0x800566EC; // module=player
+pl_mv02_pad = 0x80056918; // module=player
+pl_mv02 = 0x80056C88; // module=player
+pl_mv03_pad = 0x80056F70; // module=player
+pl_mv03 = 0x80057220; // module=player
+Lim_dir_ck = 0x80057554; // module=player
+Pl_neck = 0x80057718; // module=player
+pl_mv04_pad = 0x8005791C; // module=player
+pl_mv04 = 0x80057C54; // module=player
+pl_mv06_pad = 0x80057E14; // module=player
+pl_mv06 = 0x80057E1C; // module=player
+pl_mv07_pad = 0x80057F6C; // module=player
+pl_mv07 = 0x80057F74; // module=player
+pl_mv08_pad = 0x800584D4; // module=player
+pl_mv08 = 0x800584DC; // module=player
+pl_mv09_pad = 0x80058850; // module=player
+pl_mv09 = 0x80058858; // module=player
+pl_mv0a_pad = 0x80058CE0; // module=player
+pl_mv0a = 0x80058E18; // module=player
+pl_mv0b_pad = 0x80059094; // module=player
+pl_mv0b = 0x8005909C; // module=player
+Pl_damage = 0x8005925C; // module=player
+pl_dm00 = 0x800592B8; // module=player
+pl_dm01 = 0x800593D0; // module=player
+pl_dm02 = 0x80059530; // module=player
+pl_dm03 = 0x80059868; // module=player
+Pl_die = 0x80059B04; // module=player
+pl_die00 = 0x80059B60; // module=player
+Pl_Em_damage = 0x80059C7C; // module=player
+Pl_Em_die = 0x80059CEC; // module=player
+Pl_dead = 0x80059D5C; // module=player
+Pl_life_down = 0x80059E00; // module=player
+Pl_life_up = 0x80059ED8; // module=player
+Pl_gun_flare = 0x80059F1C; // module=pl_wep
+Pl_weapon_ch = 0x8005A3D0; // module=pl_wep
+Non_init = 0x8005A768; // module=pl_wep
+Plw02_init = 0x8005A770; // module=pl_wep
+Plw09_init = 0x8005A804; // module=pl_wep
+Plw0c_init = 0x8005A868; // module=pl_wep
+Plw0f_init = 0x8005A9CC; // module=pl_wep
+Plw12_init = 0x8005AA30; // module=pl_wep
+Weapon_cls = 0x8005AAF8; // module=pl_wep
+init_Weapon_at = 0x8005AB10; // module=pl_wep
+Weapon_at_ck = 0x8005AB48; // module=pl_wep
+Set_MinMax = 0x8005B4D8; // module=pl_wep
+Attack_r_ck0 = 0x8005B69C; // module=pl_wep
+Attack_r_ck1 = 0x8005B930; // module=pl_wep
+Em_ck = 0x8005BC04; // module=pl_wep
+Hand_ck = 0x8005BDF4; // module=pl_wep
+Mag_set = 0x8005BEA0; // module=pl_wep
+Mag_down = 0x8005C03C; // module=pl_wep
+G_rot_st = 0x8005C264; // module=pl_wep
+G_rot = 0x8005C27C; // module=pl_wep
+Gat_lp_st = 0x8005C308; // module=pl_wep
+Gat_rot = 0x8005C32C; // module=pl_wep
+Pl_water = 0x8005C3E8; // module=pl_wep
+pl_mv05_pad = 0x8005C570; // module=pl_wep
+pl_mv05_w0 = 0x8005C578; // module=pl_wep
+pl_mv05_w0_t2 = 0x8005C5AC; // module=pl_wep
+pl_mv05_w0_t6 = 0x8005CAD8; // module=pl_wep
+pl_mv05_w1 = 0x8005CB0C; // module=pl_wep
+pl_mv05_w1_t0 = 0x8005CB40; // module=pl_wep
+pl_mv05_w1_t1 = 0x8005CF60; // module=pl_wep
+pl_mv05_w1_t2 = 0x8005D2CC; // module=pl_wep
+Pl_weapon_rumble = 0x8005D700; // module=pl_wep2
+pl_mv05 = 0x8005D7A0; // module=pl_wep2
+pl_w01_t2_init = 0x8005D874; // module=pl_wep2
+pl_w02_t2_init = 0x8005D87C; // module=pl_wep2
+pl_w03_t2_init = 0x8005D8A0; // module=pl_wep2
+pl_w04_t2_init = 0x8005D8C4; // module=pl_wep2
+pl_w05_t2_init = 0x8005D8CC; // module=pl_wep2
+pl_w06_t2_init = 0x8005D8F0; // module=pl_wep2
+pl_w07_t2_init = 0x8005D914; // module=pl_wep2
+pl_w08_t2_init = 0x8005D938; // module=pl_wep2
+pl_w09_t2_init = 0x8005D95C; // module=pl_wep2
+pl_w0a_t2_init = 0x8005D980; // module=pl_wep2
+pl_w0b_t2_init = 0x8005D9A4; // module=pl_wep2
+pl_w0c_t2_init = 0x8005D9C8; // module=pl_wep2
+pl_w0d_t2_init = 0x8005DA58; // module=pl_wep2
+pl_w0e_t2_init = 0x8005DA7C; // module=pl_wep2
+pl_w0f_t2_init = 0x8005DA84; // module=pl_wep2
+pl_w10_t2_init = 0x8005DA8C; // module=pl_wep2
+pl_w11_t2_init = 0x8005DA94; // module=pl_wep2
+pl_w12_t2_init = 0x8005DAB8; // module=pl_wep2
+pl_w01_t2_move = 0x8005DAC0; // module=pl_wep2
+pl_w02_t2_move = 0x8005DB08; // module=pl_wep2
+pl_w03_t2_move = 0x8005DC24; // module=pl_wep2
+pl_w04_t2_move = 0x8005DD40; // module=pl_wep2
+pl_w05_t2_move = 0x8005DE80; // module=pl_wep2
+pl_w06_t2_move = 0x8005DF98; // module=pl_wep2
+pl_w07_t2_move = 0x8005E0F8; // module=pl_wep2
+pl_w08_t2_move = 0x8005E2D8; // module=pl_wep2
+pl_w0b_t2_move = 0x8005E530; // module=pl_wep2
+pl_w09_t2_move = 0x8005E8D0; // module=pl_wep2
+pl_w0a_t2_move = 0x8005EA10; // module=pl_wep2
+pl_w0c_t2_move = 0x8005EB50; // module=pl_wep2
+pl_w0d_t2_move = 0x8005EB98; // module=pl_wep2
+pl_w0e_t2_move = 0x8005ECB4; // module=pl_wep2
+pl_w0f_t2_move = 0x8005ECBC; // module=pl_wep2
+pl_w10_t2_move = 0x8005EE20; // module=pl_wep2
+pl_w11_t2_move = 0x8005EF08; // module=pl_wep2
+pl_w12_t2_move = 0x8005EFC4; // module=pl_wep2
+pl_mv05_w1_t3 = 0x8005F1D0; // module=pl_wep2
+pl_mv05_w2_t4 = 0x8005F39C; // module=pl_wep2
+pl_mv05_w1_t5 = 0x8005F4CC; // module=pl_wep2
+pl_mv05_sub = 0x8005F5A0; // module=pl_wep2
+pl_bow_init = 0x8005F808; // module=pl_wep2
+pl_bow_clr = 0x8005FA54; // module=pl_wep2
+Bow_Lim_dir_ck = 0x8005FB54; // module=pl_wep2
+pl_bow = 0x8005FCE0; // module=pl_wep2
+Goto_pro = 0x8006087C; // module=pl_wep2
+Bow_3D = 0x800608C8; // module=pl_wep2
+Rot_3D = 0x80060958; // module=pl_wep2
+Pos_em_at_ck = 0x800609E0; // module=pl_wep2
+Pos_pl_at_ck = 0x80060F78; // module=pl_wep2
+Bow_goto_parts_no = 0x8006114C; // module=pl_wep2
+pl_mv05_w2 = 0x80061274; // module=pl_wep2
+pl_mv05_w2_t1 = 0x800612A8; // module=pl_wep2
+pl_mv05_w2_t2 = 0x800615C8; // module=pl_wep2
+pl_mv05_w1_t4 = 0x80061BAC; // module=pl_wep2
+pl_mv05_w3 = 0x80061C98; // module=pl_wep2
+pl_mv05_w3_t2 = 0x80061CCC; // module=pl_wep2
+pl_mv05_w4 = 0x80062150; // module=pl_wep2
+pl_mv05_w4_t2 = 0x80062184; // module=pl_wep2
+pl_mv05_w5 = 0x80062520; // module=pl_wep2
+pl_mv05_w5_t2 = 0x80062554; // module=pl_wep2
+Psp_trans = 0x80062930; // module=psp
+Zbuf_encode = 0x80062B80; // module=psp
+Zbuf_depth = 0x80062C70; // module=psp
+Cut_sprite_set = 0x80062CFC; // module=psp
+Sprite_block_repack = 0x800632D8; // module=psp
+Set_room = 0x800635B0; // module=room
+Set_stage = 0x80064FF0; // module=room
+Replace_rdt = 0x80065034; // module=room
+Em_init_move = 0x80065220; // module=room
+Root_ck = 0x800653D0; // module=root_ck
+Rnd_area = 0x80065628; // module=root_ck
+Guide_check = 0x8006568C; // module=root_ck
+kara_rootck2 = 0x80065730; // module=root_ck
+Sa_pos_set = 0x80065F50; // module=sabun
+Sa_morph_blend = 0x80066048; // module=sabun
+Sa_dat_set = 0x800661E4; // module=sabun
+Sa_parts_allmv = 0x80066288; // module=sabun
+Sa_parts_offset_allmv = 0x80066554; // module=sabun
+Sa_parts_vtx_morph = 0x800666EC; // module=sabun
+Sca_get_area = 0x800667B0; // module=sca
+Sca_ck_hit = 0x800667D4; // module=sca
+Sca_ck_hit_om = 0x80066C40; // module=sca
+Sca_hit_box2 = 0x80066E28; // module=sca
+Sca_hit_box = 0x80066EC8; // module=sca
+Sca_hosei_box = 0x80067028; // module=sca
+Sca_hit_naname_a = 0x80067198; // module=sca
+Sca_ck_naname_a = 0x80067578; // module=sca
+Sca_hit_naname_b = 0x800675F4; // module=sca
+Sca_ck_naname_b = 0x800679F0; // module=sca
+Sca_hit_naname_c = 0x80067A70; // module=sca
+Sca_ck_naname_c = 0x80067E6C; // module=sca
+Sca_hit_naname_d = 0x80067EE0; // module=sca
+Sca_ck_naname_d = 0x800682DC; // module=sca
+Sca_hit_hishi = 0x80068358; // module=sca
+Sca_ck_hishi = 0x80068E4C; // module=sca
+Sca_hit_circle = 0x80069090; // module=sca
+Sca_ck_circle = 0x800691C0; // module=sca
+Sca_hit_koban_x = 0x80069228; // module=sca
+Sca_ck_koban_x = 0x80069338; // module=sca
+Sca_hit_koban_z = 0x8006944C; // module=sca
+Sca_ck_koban_z = 0x8006956C; // module=sca
+Sca_hit_slope = 0x80069680; // module=sca
+Sca_hit_stairs = 0x80069854; // module=sca
+Sca_hit_curve = 0x80069AA8; // module=sca
+Sca_get_slope_high = 0x80069C60; // module=sca
+Sca_get_stairs_high = 0x80069DAC; // module=sca
+Sca_get_curve_high = 0x80069EBC; // module=sca
+Sca_get_ground = 0x80069F1C; // module=sca
+Sca_get_dir = 0x8006A42C; // module=sca
+Sca_get_dir_super = 0x8006A4D0; // module=sca
+Sca_get_dir_super_tmp = 0x8006A6C8; // module=sca
+Get_axis = 0x8006A75C; // module=sca
+Get_axis2 = 0x8006A7EC; // module=sca
+Sca_get_pos = 0x8006A880; // module=sca
+Sca_get_pos_super = 0x8006A8F4; // module=sca
+Sca_get_pos_super_tmp = 0x8006AA50; // module=sca
+Sca_ck_line = 0x8006AB40; // module=sca
+Sca_get_high = 0x8006B220; // module=sca
+Sca_get_low = 0x8006B264; // module=sca
+Sca_search = 0x8006B28C; // module=sca
+Perf_slot_get = 0x8006B330; // module=n64sys
+Time_diff = 0x8006B364; // module=n64sys
+Prof_limit_set = 0x8006B374; // module=n64sys
+Prof_init = 0x8006B380; // module=n64sys
+Prof_slot = 0x8006B3DC; // module=n64sys
+Sched_task_start = 0x8006B6B4; // module=n64sys
+Thread_pri_set = 0x8006B8A0; // module=n64sys
+Sub_thread_func_set = 0x8006B9BC; // module=n64sys
+Sub_thread_func_clr = 0x8006B9C8; // module=n64sys
+Audio_task_request = 0x8006B9D4; // module=n64sys
+Audio_done_wait = 0x8006B9F0; // module=n64sys
+Vi_swap_on_set = 0x8006BA18; // module=n64sys
+Sub_thread_step = 0x8006BA24; // module=n64sys
+Sub_thread_main = 0x8006BAF4; // module=n64sys
+VSync = 0x8006BB0C; // module=n64sys
+DrawSync = 0x8006BBBC; // module=n64sys
+Vsync_wait = 0x8006BBE4; // module=n64sys
+Dl1_done_wait = 0x8006BC40; // module=n64sys
+Gfx_done_wait = 0x8006BCCC; // module=n64sys
+Dl3_done_wait = 0x8006BD38; // module=n64sys
+Sched_init = 0x8006BDA4; // module=n64sys
+Vi_features_set = 0x8006BE10; // module=n64sys
+func_8006BEA0 = 0x8006BEA0; // module=n64sys
+Sys_halt = 0x8006BEB4; // module=n64sys
+Vi_mode_set = 0x8006BEBC; // module=n64sys
+Vi_swap_request = 0x8006BF48; // module=n64sys
+Swap_retrace_check = 0x8006BFC4; // module=n64sys
+Rsp_task_request = 0x8006C044; // module=n64sys
+Sub_thread_mode_set = 0x8006C070; // module=n64sys
+Main_thread = 0x8006C0D4; // module=n64sys
+Sys_init = 0x8006CB94; // module=n64sys
+func_8006CC50 = 0x8006CC50; // module=n64sys
+Vi_mode_shift_x = 0x8006CC58; // module=n64sys
+Vi_mode_shift_y = 0x8006CCCC; // module=n64sys
+Vi_mode_shift = 0x8006CDA8; // module=n64sys
+Vi_screen_set = 0x8006CDF0; // module=n64sys
+Sce_test_init = 0x8006D0B0; // module=sce0
+func_8006D0F8 = 0x8006D0F8; // module=sce0
+func_8006D100 = 0x8006D100; // module=sce0
+Em_kind_search = 0x8006D108; // module=sce0
+Sce_se_set = 0x8006D120; // module=sce0
+Sce_rnd_set = 0x8006D284; // module=sce0
+Sce_model_init = 0x8006D2C8; // module=sce0
+Sce_work_clr = 0x8006D334; // module=sce0
+Sce_work_clr_at = 0x8006D384; // module=sce0
+Sce_work_clr_set = 0x8006D458; // module=sce0
+Sce_aot_init = 0x8006D5A8; // module=sce0
+Event_init = 0x8006D5DC; // module=sce0
+Event_exec = 0x8006D628; // module=sce0
+Sce_col_chg_init = 0x8006D718; // module=sce0
+Sce_mirror_init = 0x8006D7A4; // module=sce0
+Sce_kirakira_set = 0x8006D7AC; // module=sce0
+Sce_bow_gas_fade = 0x8006D890; // module=sce0
+Sce_scheduler_set = 0x8006D8F0; // module=sce0
+Sce_scheduler = 0x8006D998; // module=sce0
+Sce_scheduler_main = 0x8006DA14; // module=sce0
+Break_point = 0x8006DB00; // module=sce1
+Nop = 0x8006DB14; // module=sce1
+Evt_end = 0x8006DB28; // module=sce1
+Evt_next = 0x8006DB84; // module=sce1
+Evt_chain = 0x8006DB98; // module=sce1
+Evt_exec = 0x8006DBC0; // module=sce1
+Evt_kill = 0x8006DBF4; // module=sce1
+Ifel_ck = 0x8006DC34; // module=sce1
+Else_ck = 0x8006DC74; // module=sce1
+Endif = 0x8006DCAC; // module=sce1
+Sleep = 0x8006DCE0; // module=sce1
+Sleeping = 0x8006DD28; // module=sce1
+Wsleep = 0x8006DD7C; // module=sce1
+Wsleeping = 0x8006DDA4; // module=sce1
+For = 0x8006DE20; // module=sce1
+For2 = 0x8006DEBC; // module=sce1
+Next = 0x8006DF78; // module=sce1
+While = 0x8006DFE4; // module=sce1
+Ewhile = 0x8006E09C; // module=sce1
+Do = 0x8006E0D4; // module=sce1
+Edwhile = 0x8006E138; // module=sce1
+While_main = 0x8006E1BC; // module=sce1
+Switch = 0x8006E270; // module=sce1
+Case = 0x8006E338; // module=sce1
+Default = 0x8006E34C; // module=sce1
+Eswitch = 0x8006E360; // module=sce1
+Goto = 0x8006E388; // module=sce1
+Gosub = 0x8006E3D4; // module=sce1
+Return = 0x8006E43C; // module=sce1
+Break = 0x8006E48C; // module=sce1
+Work_copy = 0x8006E4D4; // module=sce1
+Rbj_reset = 0x8006E534; // module=sce1
+Ck = 0x8006E574; // module=sce1
+Set = 0x8006E5D0; // module=sce1
+Cmp = 0x8006E68C; // module=sce1
+Save = 0x8006E730; // module=sce1
+Copy = 0x8006E760; // module=sce1
+Calc = 0x8006E79C; // module=sce1
+Calc2 = 0x8006E7E4; // module=sce1
+Calc_branch = 0x8006E838; // module=sce1
+Sce_rnd = 0x8006EAE0; // module=sce1
+Cut_chg = 0x8006EB08; // module=sce1
+Cut_old = 0x8006EB80; // module=sce1
+Cut_chg_main = 0x8006EBEC; // module=sce1
+Cut_auto = 0x8006EC58; // module=sce1
+Cut_replace = 0x8006ECC0; // module=sce1
+Cut_be_set = 0x8006EDB0; // module=sce1
+Message_on = 0x8006EE24; // module=sce1
+Aot_set = 0x8006EE90; // module=sce1
+Aot_set_4p = 0x8006EEF4; // module=sce1
+Door_aot_set = 0x8006EF68; // module=sce1
+Door_aot_set_4p = 0x8006EFCC; // module=sce1
+Item_aot_set = 0x8006F040; // module=sce1
+Item_aot_set_4p = 0x8006F1B0; // module=sce1
+Aot_reset = 0x8006F32C; // module=sce1
+Aot_on = 0x8006F3B4; // module=sce1
+Obj_model_set = 0x8006F448; // module=sce1
+Super_set = 0x8006F740; // module=sce1
+Super_on = 0x8006F8B0; // module=sce1
+Super_reset = 0x8006FAF4; // module=sce1
+Work_set = 0x8006FB48; // module=sce1
+Parts_set = 0x8006FC5C; // module=sce1
+Speed_set = 0x8006FD30; // module=sce1
+Add_speed = 0x8006FD58; // module=sce1
+Add_aspeed = 0x8006FDD0; // module=sce1
+Pos_set = 0x8006FE44; // module=sce1
+Dir_set = 0x8006FE74; // module=sce1
+Member_set = 0x8006FEA4; // module=sce1
+Member_set2 = 0x8006FEEC; // module=sce1
+Member_set_branch = 0x8006FF48; // module=sce1
+Member_copy = 0x800700D0; // module=sce1
+Member_cmp = 0x80070120; // module=sce1
+Load_member_branch = 0x800701D8; // module=sce1
+Member_calc = 0x8007040C; // module=sce1
+Member_calc2 = 0x80070474; // module=sce1
+Load_member_addr_branch = 0x800704E0; // module=sce1
+Dir_ck = 0x800706CC; // module=sce1
+Item_rnd_set = 0x80070708; // module=sce1
+Se_on = 0x80071180; // module=sce2
+Sca_id_set = 0x800712E8; // module=sce2
+Sce_espr_on = 0x80071340; // module=sce2
+Sce_espr_on2 = 0x800713E0; // module=sce2
+Sce_espr3d_on = 0x8007148C; // module=sce2
+Sce_espr3d_on2 = 0x8007154C; // module=sce2
+Sce_espr_kill = 0x80071618; // module=sce2
+Sce_espr_kill2 = 0x80071670; // module=sce2
+Sce_espr_kill_mat = 0x800716B0; // module=sce2
+Sce_espr_control = 0x80071744; // module=sce2
+Get_matrix = 0x800717A0; // module=sce2
+Plc_motion = 0x80071950; // module=sce2
+Plc_dest = 0x8007199C; // module=sce2
+Plc_gun = 0x80071B04; // module=sce2
+Plc_gun_eff = 0x80071B3C; // module=sce2
+Plc_neck = 0x80071B94; // module=sce2
+Plc_ret = 0x80071CA0; // module=sce2
+Plc_stop = 0x80071CE8; // module=sce2
+Plc_flg = 0x80071D28; // module=sce2
+Plc_rot = 0x80071D9C; // module=sce2
+Plc_cnt = 0x80071DF0; // module=sce2
+Sce_em_set = 0x80071E14; // module=sce2
+Sce_key_ck = 0x800722CC; // module=sce2
+Sce_trg_ck = 0x80072314; // module=sce2
+Sce_bgm_control = 0x8007235C; // module=sce2
+Sce_bgmtbl_set = 0x800723CC; // module=sce2
+Sce_fade_set = 0x8007241C; // module=sce2
+Sce_fade_adjust = 0x800724FC; // module=sce2
+Xa_on = 0x80072548; // module=sce2
+Xa_vol = 0x800725AC; // module=sce2
+Se_vol = 0x800725DC; // module=sce2
+Sce_shake_on = 0x80072670; // module=sce2
+Sce_line_start = 0x8007272C; // module=sce2
+Sce_line_main = 0x80072740; // module=sce2
+Sce_line_end = 0x80072754; // module=sce2
+Mizu_div_set = 0x80072768; // module=sce2
+Keep_Item_ck = 0x8007277C; // module=sce2
+Sce_item_num_ck = 0x800727B0; // module=sce2
+Sce_Item_lost = 0x80072878; // module=sce2
+Sce_item_take = 0x800728EC; // module=sce2
+Weapon_chg = 0x80072978; // module=sce2
+Sce_item_get = 0x80072A24; // module=sce2
+Kage_set = 0x80072ACC; // module=sce2
+Light_pos_set = 0x80072C3C; // module=sce2
+Light_kido_set = 0x80072D04; // module=sce2
+Light_color_set = 0x80072D64; // module=sce2
+Light_pos_set2 = 0x80072DDC; // module=sce2
+Light_kido_set2 = 0x80072E9C; // module=sce2
+Light_color_set2 = 0x80072EF4; // module=sce2
+Sce_scr_move = 0x80072F64; // module=sce2
+Flr_set = 0x80072F94; // module=sce2
+Movie_on = 0x80073018; // module=sce2
+Splc_ret = 0x80073058; // module=sce2
+Splc_sce = 0x80073100; // module=sce2
+Sce_partner_life_set = 0x80073170; // module=sce2
+Mirror_set = 0x800731BC; // module=sce2
+Sce_parts_bomb = 0x80073224; // module=sce2
+Sce_parts_down = 0x800732D8; // module=sce2
+Col_chg_set = 0x8007337C; // module=sce2
+Sce_pl_heal = 0x80073410; // module=sce2
+Sce_status_set = 0x80073448; // module=sce2
+Sce_em_line_ck = 0x800734B0; // module=sce2
+Sce_poison_ck = 0x80073564; // module=sce2
+Sce_poison_cure = 0x80073590; // module=sce2
+Sce_rumble_pulse = 0x800735CC; // module=sce2
+Sce_rumble_set = 0x80073610;
+Sce_rumble_ramp = 0x80073658; // module=sce2
+Sce_at_check = 0x800736B0; // module=sce_at
+Nothing = 0x80073AC4; // module=sce_at
+Sce_Door = 0x80073AF4; // module=sce_at
+Key_lost = 0x80073CF8; // module=sce_at
+Sce_Item = 0x80073E38; // module=sce_at
+Sce_Normal = 0x80073F20; // module=sce_at
+Sce_Message = 0x80073F28; // module=sce_at
+Sce_Event = 0x80073F64; // module=sce_at
+Sce_Flg_chg = 0x80073FB4; // module=sce_at
+Sce_Water = 0x80074024; // module=sce_at
+Sce_Move = 0x8007404C; // module=sce_at
+Sce_Save = 0x800740B4; // module=sce_at
+Save_entrance = 0x80074110; // module=sce_at
+Sce_Itembox = 0x80074230; // module=sce_at
+Item_box_entrance = 0x80074274; // module=sce_at
+Sce_Damage = 0x80074464; // module=sce_at
+Sce_Status = 0x800745C8; // module=sce_at
+Sce_Hikidashi = 0x80074610; // module=sce_at
+Hikidashi_entrance = 0x80074860; // module=sce_at
+Sce_Windows = 0x80074BAC; // module=sce_at
+Sce_at = 0x80074BE8; // module=sce_at
+Water_ck = 0x80074D64; // module=sce_at
+Floor_check = 0x80074E84; // module=sce_at
+Scr_effect = 0x80074F70; // module=line_scr
+Scr_quake = 0x80074FBC; // module=snd
+Snd_master_vol_apply = 0x800750B0; // module=snd
+Snd_song_load = 0x80075140; // module=snd
+Pl_set_packet = 0x800752DC;
+SsVabClose = 0x800755C0; // module=snd
+Cd_read_s = 0x80075608;
+Snd_listener_set = 0x80075878; // module=snd
+Snd_sys_init = 0x800759D8; // module=snd
+Snd_sys_reset = 0x80075C78; // module=snd
+Snd_sys_init2 = 0x80075C9C; // module=snd
+Snd_sys_Allvoff = 0x80075DA0; // module=snd
+Snd_work_init = 0x80075DBC; // module=snd
+Snd_se_voice_clr = 0x80075EF8; // module=snd
+Snd_seq_slot_init = 0x80075F54; // module=snd
+Snd_sys_init_sub2 = 0x80075FC0; // module=snd
+Snd_sys_start = 0x80076044; // module=snd
+Snd_set_mono = 0x8007604C; // module=snd
+Snd_sys_core_set = 0x8007608C; // module=snd
+Snd_sys_arms_set = 0x800761AC; // module=snd
+Snd_vo_tbl_set = 0x800762B0; // module=snd
+Snd_sys_room_set = 0x80076314; // module=snd
+Snd_sys_enem_set = 0x80076480; // module=snd
+Snd_sys_pset = 0x8007659C; // module=snd
+Snd_bank_load = 0x800765A4; // module=snd
+Snd_bgm_set = 0x800765E0; // module=snd
+Snd_bgm_room_set = 0x80076A08; // module=snd
+Snd_bgm_play_ck = 0x80076B70; // module=snd
+Snd_room_bgm_start = 0x80076C84; // module=snd
+Snd_room_bgm_start2 = 0x80076FD0; // module=snd
+Snd_bgm_vol_set = 0x80077430; // module=snd
+Snd_bgm_ctrl = 0x800774F4; // module=snd
+Snd_bgm_ctr = 0x800777D8; // module=snd
+Snd_bgm_tbl_set = 0x80077A80; // module=snd
+Snd_se_stad = 0x80077ADC; // module=snd
+Snd_se_enem = 0x80077D18; // module=snd
+Snd_se_walk = 0x80077F30; // module=snd
+Snd_se_call = 0x8007849C; // module=snd
+Snd_se_pri_ck = 0x800787DC; // module=snd
+Snd_se_dir_ck = 0x80078824; // module=snd
+Snd_bgm_pause = 0x800788AC; // module=snd
+Snd_door_bank_load = 0x8007898C; // module=snd
+Snd_id_in_list1 = 0x80078AB8; // module=snd
+Snd_id_in_list2 = 0x80078AF8; // module=snd
+SsUtAllKeyOff = 0x80078B40; // module=snd_seq
+SsSeqClose = 0x80078B5C; // module=snd_seq
+SsSeqPlay = 0x80078C48; // module=snd
+Snd_seq_fadeout = 0x80078EE4; // module=snd_seq
+SsSeqReplay = 0x80078FC0; // module=snd_seq
+SsSeqStop = 0x800790A4; // module=snd_seq
+SsSeqPause = 0x80079194; // module=snd_seq
+Snd_seq_vol_apply = 0x80079260; // module=snd_seq
+SsSeqSetVol = 0x80079344; // module=snd_seq
+Snd_master_vol_set = 0x800793A4; // module=snd_seq
+SsIsEos = 0x80079418; // module=snd_seq
+Spl = 0x80079470; // module=spl
+Spl_mv40 = 0x80079560; // module=spl
+Spl_mv42 = 0x800795AC; // module=spl
+Spl_mv41 = 0x800795C8; // module=spl
+Spl_mv44 = 0x80079664; // module=spl
+Spl_mv45 = 0x800796C4; // module=spl
+Spl_mv47 = 0x80079704; // module=spl
+Spl_mv49 = 0x80079720; // module=spl
+Spl_mv48 = 0x8007973C; // module=spl
+Spl_mv4a = 0x80079758; // module=spl
+Spl_mv4b = 0x80079774; // module=spl
+Spl_mv50 = 0x8007977C; // module=spl
+Spl_mv51 = 0x800797F4; // module=spl
+Spl_mv00 = 0x80079810; // module=spl
+Spl_Init = 0x80079818; // module=spl
+Spl_in40 = 0x80079CB0; // module=spl
+Spl_in42 = 0x80079E9C; // module=spl
+Spl_in41 = 0x80079F14; // module=spl
+Spl_in44 = 0x8007A0F8; // module=spl
+Spl_in45 = 0x8007A250; // module=spl
+Spl_in47 = 0x8007A360; // module=spl
+Spl_in48 = 0x8007A3D8; // module=spl
+Spl_in4a = 0x8007A3E0; // module=spl
+Spl_in4b = 0x8007A510; // module=spl
+Spl_in50 = 0x8007A544; // module=spl
+Spl_in5a = 0x8007A54C; // module=spl
+Spl_in51 = 0x8007A5EC; // module=spl
+Spl_in00 = 0x8007A6A8; // module=spl
+Spl_Damage = 0x8007A6B0; // module=spl
+Spl_Die = 0x8007A6E4; // module=spl
+Spl_Dead = 0x8007A718; // module=spl
+Spl_dead00 = 0x8007A74C; // module=spl
+Spl_set = 0x8007A754; // module=spl
+Spl_chenge00 = 0x8007A7E4; // module=spl
+Spl_kizu00 = 0x8007A8E0; // module=spl
+Spl_chenge02 = 0x8007A8E8; // module=spl
+Spl_chenge04 = 0x8007A904; // module=spl
+Spl_chenge05 = 0x8007AA2C; // module=spl
+Spl_chenge06 = 0x8007AAA8; // module=spl
+Spl_chenge07 = 0x8007AB24; // module=spl
+Spl_chenge08 = 0x8007AC14; // module=spl
+Spl_chenge09 = 0x8007ACC0; // module=spl
+Spl_chenge10 = 0x8007AD14; // module=spl
+Spl_chenge03 = 0x8007AD68; // module=spl
+Spl_Sp_Move = 0x8007AD70; // module=spl
+Spl_sp40_00 = 0x8007ADB4; // module=spl
+Spl_sp44_00 = 0x8007B514; // module=spl
+Spl_Root_ck_sys = 0x8007BA00; // module=spl_auto
+Spl_Auto = 0x8007BC10; // module=spl_auto
+Aida = 0x8007BC94; // module=spl_auto
+Aida_move = 0x8007BC9C; // module=spl_auto
+Aida_Move_type00 = 0x8007BD9C; // module=spl_auto
+Aida_Move_type01 = 0x8007BE18; // module=spl_auto
+Aida_Move_type02 = 0x8007BE94; // module=spl_auto
+Aida_Move_type03 = 0x8007BF10; // module=spl_auto
+Aida_Move_type04 = 0x8007BF8C; // module=spl_auto
+Aida_Move_type05 = 0x8007C008; // module=spl_auto
+Aida_Move_type06 = 0x8007C084; // module=spl_auto
+Aida_Move_type07 = 0x8007C100; // module=spl_auto
+Aida_Move_type08 = 0x8007C17C; // module=spl_auto
+Aida_Move_type09 = 0x8007C1F8; // module=spl_auto
+Aida_Move_type0a = 0x8007C274; // module=spl_auto
+Aida_em10_at00_pl = 0x8007C2F0; // module=spl_auto
+Aida_em10_at00_spl = 0x8007C3E0; // module=spl_auto
+Aida_em25_at00_pl = 0x8007C4A8; // module=spl_auto
+Aida_em25_at00_spl = 0x8007C5B4; // module=spl_auto
+Aida_em26_at00_pl = 0x8007C714; // module=spl_auto
+Aida_em26_at00_spl = 0x8007C71C; // module=spl_auto
+Aida_mv00_br = 0x8007C724; // module=spl_auto
+Aida_mv00_br_1 = 0x8007C9B4; // module=spl_auto
+Aida_mv00 = 0x8007CAEC; // module=spl_auto
+Aida_em10_at01 = 0x8007CB74; // module=spl_auto
+Aida_em25_at01 = 0x8007CC24; // module=spl_auto
+Aida_em26_at01 = 0x8007CCE4; // module=spl_auto
+Aida_mv01_br = 0x8007CCEC; // module=spl_auto
+Aida_mv01_br_1 = 0x8007CF98; // module=spl_auto
+Aida_mv01 = 0x8007D154; // module=spl_auto
+Aida_mv02_br = 0x8007D300; // module=spl_auto
+Aida_mv02_br_1 = 0x8007D4B0; // module=spl_auto
+Aida_mv02 = 0x8007D608; // module=spl_auto
+Aida_mv03_br = 0x8007D748; // module=spl_auto
+Aida_mv03 = 0x8007D814; // module=spl_auto
+Aida_mv04_br = 0x8007D970; // module=spl_auto
+Aida_mv04 = 0x8007D9E0; // module=spl_auto
+Aida_mv05_br = 0x8007DAB0; // module=spl_auto
+Aida_mv05 = 0x8007DAE4; // module=spl_auto
+Aida_mv05_w1 = 0x8007DB38; // module=spl_auto
+Aida_mv05_w1_t0_br = 0x8007DB6C; // module=spl_auto
+Aida_mv05_w1_t0 = 0x8007DB74; // module=spl_auto
+Em_parent_routine_set = 0x8007DC7C; // module=spl_auto
+Aida_mv05_w1_t1_br = 0x8007DD40; // module=spl_auto
+Aida_mv05_w1_t1 = 0x8007DDC0; // module=spl_auto
+Aida_mv05_w1_t2_br = 0x8007DE78; // module=spl_auto
+Aida_mv05_w1_t2 = 0x8007DE80; // module=spl_auto
+Aida_mv05_w1_t3_br = 0x8007E098; // module=spl_auto
+Aida_mv05_w1_t3 = 0x8007E0A0; // module=spl_auto
+Aida_mv05_w1_t4_br = 0x8007E10C; // module=spl_auto
+Aida_mv05_w1_t4 = 0x8007E114; // module=spl_auto
+Aida_mv05_w1_t5_br = 0x8007E168; // module=spl_auto
+Aida_mv05_w1_t5 = 0x8007E170; // module=spl_auto
+Aida_mv06_br = 0x8007E200; // module=spl_auto
+Aida_mv06 = 0x8007E208; // module=spl_auto
+Aida_mv07_br = 0x8007E2C0; // module=spl_auto
+Aida_mv07 = 0x8007E2C8; // module=spl_auto
+Aida_mv08_br = 0x8007E588; // module=spl_auto
+Aida_mv08 = 0x8007E590; // module=spl_auto
+Aida_mv09_br = 0x8007E924; // module=spl_auto
+Aida_mv09 = 0x8007E92C; // module=spl_auto
+Aida_mv0a_br = 0x8007ECC8; // module=spl_auto
+Aida_mv0a = 0x8007ECD0; // module=spl_auto
+Aida_mv0b_br = 0x8007ECD8; // module=spl_auto
+Aida_mv0b_br_1 = 0x8007ED40; // module=spl_auto
+Aida_mv0b = 0x8007EDC0; // module=spl_auto
+Aida_mv0c_br = 0x8007EDC8; // module=spl_auto
+Aida_mv0c_br_1 = 0x8007EED0; // module=spl_auto
+Aida_mv0d_br = 0x8007EF94; // module=spl_auto
+Sherry_move = 0x8007EFE8; // module=spl_auto
+Sherry_Move_type00 = 0x8007F0E8; // module=spl_auto
+Sherry_Move_type01 = 0x8007F180; // module=spl_auto
+Sherry_Move_type02 = 0x8007F218; // module=spl_auto
+Sherry_Move_type03 = 0x8007F2B0; // module=spl_auto
+Sherry_Move_type04 = 0x8007F348; // module=spl_auto
+Sherry_Move_type05 = 0x8007F3E0; // module=spl_auto
+Sherry_Move_type06 = 0x8007F478; // module=spl_auto
+Sherry_Move_type07 = 0x8007F510; // module=spl_auto
+Sherry_Move_type08 = 0x8007F5A8; // module=spl_auto
+Sherry_Move_type09 = 0x8007F640; // module=spl_auto
+Sherry_Move_type0a = 0x8007F6D8; // module=spl_auto
+Sherry_mv00_br = 0x8007F770; // module=spl_auto
+Sherry_mv00 = 0x8007F958; // module=spl_auto
+Sherry_mv01_br = 0x8007FB80; // module=spl_auto
+Sherry_mv02_br = 0x8007FE1C; // module=spl_auto
+Sherry_mv06_br = 0x800800A8; // module=spl_auto
+Sherry_mv06 = 0x800800B0; // module=spl_auto
+Sherry_mv0b_br = 0x80080168; // module=spl_auto
+Sherry_mv0c_br = 0x800801D0; // module=spl_auto
+Spl_dm00 = 0x800802AC; // module=spl_auto
+Spl_dm01 = 0x8008039C; // module=spl_auto
+Spl_die00 = 0x800804D4; // module=spl_auto
+Aida_before = 0x800805D8; // module=spl_auto
+Aida_after = 0x800805F4; // module=spl_auto
+Spl_soba_pos_set = 0x800805FC; // module=spl_auto
+Spl_enemy_ck = 0x800807CC; // module=spl_auto
+Spl_em_pos_ck = 0x80080AF4; // module=spl_auto
+Spl_em_cdir_ck = 0x80080C68; // module=spl_auto
+Spl_pllock_get = 0x80080D64; // module=spl_auto
+Spl_life_down = 0x80080E00; // module=spl_auto
+Spl_Scenario = 0x80080EF0; // module=spl_sce
+Spl_sce00 = 0x80081018; // module=spl_sce
+Spl_sce01 = 0x8008103C; // module=spl_sce
+Spl_sce02 = 0x80081058; // module=spl_sce
+Spl_sce03 = 0x8008107C; // module=spl_sce
+Spl_sce04 = 0x800810A0; // module=spl_sce
+Spl_sce05 = 0x800811F4; // module=spl_sce
+Spl_sce06 = 0x80081378; // module=spl_sce
+Spl_sce07 = 0x800813F0; // module=spl_sce
+Spl_sce08 = 0x800814CC; // module=spl_sce
+Spl_sce09 = 0x800815E4; // module=spl_sce
+Spl_sce0a = 0x800816AC; // module=spl_sce
+Spl_sce0b = 0x800816D0; // module=spl_sce
+Spl_sce0c = 0x800816EC; // module=spl_sce
+Spl_sce0d = 0x80081710; // module=spl_sce
+Spl_sce0e = 0x80081734; // module=spl_sce
+Spl_sce0f = 0x8008173C; // module=spl_sce
+Spl_sce10 = 0x80081744; // module=spl_sce
+Spl_sce11 = 0x8008174C; // module=spl_sce
+Spl_sce12 = 0x80081754; // module=spl_sce
+Spl_sce13 = 0x800818C8; // module=spl_sce
+Spl_sce14 = 0x800818D0; // module=spl_sce
+Spl_sce15 = 0x800818D8; // module=spl_sce
+Spl_sce16 = 0x800819A0; // module=spl_sce
+Spl_sce17 = 0x800819A8; // module=spl_sce
+Spl_sce18 = 0x800819B0; // module=spl_sce
+Spl_sce20 = 0x800819B8; // module=spl_sce
+Spl_sce_mv00 = 0x80081BF0; // module=spl_sce
+Spl_sce_mv01 = 0x80081D1C; // module=spl_sce
+Spl_sce_mv02 = 0x80081DE8; // module=spl_sce
+Spl_sce_mv03 = 0x80081F4C; // module=spl_sce
+Spl_sce_mv04 = 0x80082010; // module=spl_sce
+memset = 0x80082200; // module=string
+strncpy = 0x80082224; // module=string
+memcpy_end = 0x8008225C; // module=string
+strdup = 0x80082290; // module=string
+strcmp = 0x80082308; // module=string
+str_len = 0x80082388; // module=string
+strcpy = 0x800823B0; // module=string
+SetDispMask = 0x800823E0; // module=sub
+Memcpy = 0x80082474; // module=sub
+Memclr = 0x80082498; // module=sub
+Mapping_tim_dummy = 0x800824B0; // module=sub
+Mapping_tim = 0x800824B8; // module=sub
+Model_copy = 0x80082674; // module=sub
+func_80082894 = 0x80082894; // module=sub
+func_8008289C = 0x8008289C; // module=sub
+func_800828A4 = 0x800828A4; // module=sub
+Set_view = 0x800828AC; // module=sub
+View_points_get = 0x80082D10; // module=sub
+Set_view_mirror = 0x80082D4C; // module=sub
+Light_block_set = 0x80083200; // module=sub
+Set_light = 0x80083748; // module=sub
+Set_Light_data = 0x80083750; // module=sub
+Flg_on = 0x80083758; // module=sub
+Flg_off = 0x80083780; // module=sub
+Flg_ck = 0x800837AC; // module=sub
+Rot_vector = 0x800837D0; // module=sub
+Rot_vector_super = 0x8008383C; // module=sub
+Rot_add_matrix = 0x800838C0; // module=sub
+Set_front_pos = 0x80083A4C; // module=sub
+SetSpadStack = 0x80083AC4; // module=sub
+ResetSpadStack = 0x80083ACC; // module=sub
+SetSpadStack2 = 0x80083AD4; // module=sub
+ResetSpadStack2 = 0x80083ADC; // module=sub
+func_80083AE4 = 0x80083AE4; // module=sub
+func_80083AEC = 0x80083AEC; // module=sub
+func_80083AF4 = 0x80083AF4; // module=sub
+Cut_check = 0x80083AFC; // module=cut_ck
+Cut_change = 0x80083C14; // module=cut_ck
+Ccut_serach = 0x80083CEC; // module=cut_ck
+Hit_ck_point4 = 0x80083D2C; // module=cut_ck
+Hit_ck_box = 0x80083E14; // module=cut_ck
+DistF_sq_xz = 0x80083E60; // module=cut_ck
+DistF_seg_sq_xz = 0x80083E80; // module=cut_ck
+Cut_view_level = 0x80083F88; // module=main
+Room_bg_request = 0x80084420; // module=cut_ck
+Swap16 = 0x800844CC; // module=swap
+Swap32 = 0x800844E4; // module=swap
+Prim_trans = 0x80084510; // module=trans
+Trans_pointer_set = 0x8008456C; // module=trans
+Eff_sprt_trans = 0x8008457C; // module=trans
+Esp_trans_main = 0x80084A84; // module=trans
+Esp_trans_3d = 0x80084E04; // module=trans
+Trans_work_init = 0x800850A4; // module=trans
+Tex_slot_init = 0x800850E0; // module=model
+Tex_slot_alloc = 0x80085164; // module=model
+Tex_slot_add = 0x8008522C; // module=model
+Tex_slot_free = 0x80085300; // module=model
+Tex_slot_free_range = 0x80085398; // module=model
+SortGT4_neo = 0x8008548C; // module=model
+Model_draw_add = 0x800855D8; // module=model
+Model_draw_clear = 0x800856A4; // module=model
+Model_draw_flush = 0x800856F0; // module=model
+PresetObjectGT3_neo = 0x800874D4; // module=model
+Emd_tex_load = 0x8008769C; // module=model
+Mapping_tmd = 0x80087868; // module=sub
+Om_tex_tbl_set = 0x800878FC; // module=model
+Tex_tbl_set = 0x8008794C; // module=model
+Pak_request = 0x800879A0; // module=pak
+Pak_cont_read = 0x800879D0; // module=pak
+Rumble_motor_init = 0x80087A28; // module=pak
+Rumble_job_step = 0x80087AF0; // module=pak
+Rumble_job_start = 0x80087C60; // module=pak
+Rumble_motor_reset = 0x80087CF8; // module=pak
+Pak_init = 0x80087D90; // module=pak
+Pak_file_state = 0x80087E30; // module=pak
+Pak_file_rw = 0x80087F24; // module=pak
+Pak_thread = 0x800880D0; // module=pak
+Rumble_req = 0x80088254; // module=pak
+Rumble_init_req = 0x800882D4; // module=pak
+Rumble_reset_req = 0x80088334; // module=pak
+Rom_addr = 0x80088370; // module=mem
+Mem_alloc = 0x80088388; // module=mem
+Mem_free = 0x80088498;
+Mem_heap_init = 0x80088548; // module=mem
+Snd_heap_init = 0x8008857C; // module=snd_heap
+Dma_list_next = 0x800885C0; // module=dma
+Dma_thread = 0x80088668; // module=dma
+Dma_list_start = 0x80088724; // module=dma
+ClearImage = 0x80088764; // module=dma
+Vram_clr = 0x800888EC; // module=dma
+Dma_init = 0x80088910; // module=dma
+Joint_trans2 = 0x80088990; // module=joint
+ko_joint_trans2 = 0x80088B5C; // module=joint
+ko_joint_trans3 = 0x80088E34; // module=joint
+PartsWork_set = 0x80088EEC; // module=joint
+PartsWork_link = 0x80088F1C; // module=joint
+Init_Parts_work = 0x80089230; // module=joint
+PartsWork_relink = 0x8008940C; // module=joint
+Mem_ck_Parts_work = 0x800896C0; // module=joint
+Joint_pos_trans = 0x80089730; // module=joint
+Parts_down = 0x800897D4; // module=joint
+Parts_bomb = 0x80089A98; // module=joint
+Parts_ryu = 0x80089B7C; // module=joint
+HMatrix = 0x80089C3C; // module=joint
+Joint_move = 0x80089D54; // module=joint
+J_seq = 0x80089DC8; // module=joint
+Joint_move_p = 0x8008A348; // module=joint
+Joint_move2 = 0x8008A994; // module=joint
+J_seq2 = 0x8008AA08; // module=joint
+Joint_seq_step = 0x8008AEEC; // module=joint
+Heap_set_align = 0x8008AF50; // module=heap
+Heap_get_align = 0x8008AF5C; // module=heap
+Heap_init = 0x8008AF6C; // module=heap
+Heap_alloc = 0x8008AF80; // module=heap
+Heap_remain = 0x8008B028; // module=heap
+Heap_release = 0x8008B040; // module=heap
+Heap_alloc_lock = 0x8008B048; // module=heap
+func_8008B09C = 0x8008B09C; // module=heap
+Heap_free_lock = 0x8008B0A4; // module=heap
+malloc = 0x8008B0EC; // module=heap
+free = 0x8008B108; // module=heap
+func_8008B124 = 0x8008B124; // module=heap
+Status_init_m = 0x8008B130; // module=status
+Status_init = 0x8008B2E4; // module=status
+St_reset = 0x8008B548; // module=status
+Status = 0x8008B794; // module=status
+St_exit = 0x8008BB10; // module=status
+St_fade_out_set = 0x8008BDA0; // module=status
+St_fade_out_wait = 0x8008BDD4; // module=status
+St_chenge_pl = 0x8008BE28; // module=status
+pl_tim_load = 0x8008C054; // module=status
+St_file_add = 0x8008C05C; // module=status
+St_room_set = 0x8008C194; // module=status
+St_disp_name = 0x8008C25C; // module=status
+Set_iwork = 0x8008C314; // module=status
+Set_iwork_num = 0x8008C33C; // module=status
+Check_pl_life = 0x8008C3A0; // module=status
+Check_item_space = 0x8008C408; // module=status
+Check_item_mix = 0x8008C414; // module=status
+Search_item = 0x8008C4B8; // module=status
+Search_item_id = 0x8008C51C; // module=status
+Sort_item = 0x8008C568; // module=status
+Shift_item = 0x8008C6C8; // module=status
+Set_item = 0x8008C8A8; // module=status
+Pix_trans = 0x8008C970; // module=status
+Pix_trans_pl = 0x8008CA0C; // module=status
+Pix_move = 0x8008CB48; // module=status
+Pix_clear = 0x8008CC1C; // module=status
+St_pltex_operation = 0x8008CCBC; // module=status
+Tama_ck_i = 0x8008CCE4; // module=status
+Tama_decrease_i = 0x8008CEA0; // module=status
+Tama_reload_ck = 0x8008D00C; // module=status
+Tama_reload = 0x8008D090; // module=status
+Check_cursol_distance = 0x8008D160; // module=status
+Item_img_load = 0x8008D2E4; // module=st_sub00
+St_init00 = 0x8008D370; // module=st_sub00
+St_main00 = 0x8008D634; // module=st_sub00
+St_tex_free = 0x8008D6B4; // module=st_sub00
+St_menu0_select = 0x8008D6FC; // module=st_sub00
+St_menu0_item = 0x8008D8A4; // module=st_sub00
+St_com_use_equip = 0x8008DEF4; // module=st_sub00
+St_com_mix = 0x8008E278; // module=st_sub00
+St_com_inspect = 0x8008F0A8; // module=st_sub00
+St_menu0_file = 0x8008F458; // module=st_sub00
+file_moji_load = 0x80090530; // module=st_sub00
+move_file_tag = 0x80090584; // module=st_sub00
+St_menu0_map = 0x80090704; // module=st_sub00
+St_init_map_door = 0x80090B3C; // module=st_sub00
+St_map_door_disp = 0x80090CA0; // module=st_sub00
+St_init_disp_map = 0x80090E10; // module=st_sub00
+St_disp_map = 0x8009109C; // module=st_sub00
+Check_map_no = 0x80091738; // module=st_sub00
+Check_room_no = 0x80091A70; // module=st_sub00
+St_menu1_map = 0x80091C34; // module=st_sub00
+St_init03 = 0x80091EB4; // module=st_sub00
+St_main03 = 0x80091FCC; // module=st_sub00
+St_disp_map_view = 0x8009202C; // module=st_sub00
+St_init_map_view = 0x800924BC; // module=st_sub00
+St_map_view_exit = 0x80092608; // module=st_sub00
+St_main_map_view = 0x80092650; // module=st_sub00
+St_init01 = 0x800926A0; // module=st_sub01
+St_main01 = 0x800928EC; // module=st_sub01
+St_select_menu_m = 0x80092994; // module=st_sub01
+St_select_item_m = 0x80092A18; // module=st_sub01
+Exchange_item = 0x8009325C; // module=st_sub01
+St_init_itembox = 0x80093BE0; // module=st_sub01
+St_disp_itembox = 0x80093DDC; // module=st_sub01
+File_page_load = 0x800946F0; // module=st_sub02
+St_init02 = 0x800948AC; // module=st_sub02
+St_main02 = 0x80094B68; // module=st_sub02
+St_get_check = 0x80094C08; // module=st_sub02
+St_get_item = 0x80094DBC; // module=st_sub02
+St_disp_file2 = 0x80095280; // module=st_sub02
+St_get_file = 0x8009562C; // module=st_sub02
+St_init_disp_num = 0x80095B90; // module=st_sub04
+St_disp_num = 0x80095C34; // module=st_sub04
+print_num = 0x80095FB0; // module=st_sub04
+St_init_disp_cursol0 = 0x800961DC; // module=st_sub04
+St_disp_cursol0 = 0x800962FC; // module=st_sub04
+St_init_disp_cursol1 = 0x800964C0; // module=st_sub04
+St_disp_cursol1 = 0x800965E4; // module=st_sub04
+St_init_disp_face = 0x80096794; // module=st_sub04
+St_disp_face = 0x800969A4; // module=st_sub04
+St_init_disp_message = 0x80096C8C; // module=st_sub04
+St_disp_message = 0x80096D90; // module=st_sub04
+St_init_disp_frame = 0x80096E74; // module=st_sub04
+St_disp_frame = 0x80096F68; // module=st_sub04
+St_init_disp_menu0 = 0x80097068; // module=st_sub04
+St_disp_menu0 = 0x80097174; // module=st_sub04
+St_init_disp_menu1 = 0x80097364; // module=st_sub04
+St_disp_menu1 = 0x80097578; // module=st_sub04
+St_init_disp_itemlist = 0x80097764; // module=st_sub04
+St_disp_itemlist = 0x800978A4; // module=st_sub04
+St_init_disp_equip = 0x80097B68; // module=st_sub04
+St_disp_equip = 0x80097C4C; // module=st_sub04
+St_init_disp_wall = 0x80097F14; // module=st_sub04
+St_disp_wall = 0x80097FD0; // module=st_sub04
+St_init_disp_ECG = 0x80098088; // module=st_sub04
+St_disp_ECG = 0x800981D8; // module=st_sub04
+St_init_disp_itp = 0x800986A4; // module=st_sub04
+St_disp_itp = 0x800988A4; // module=st_sub04
+St_init_disp_filesel = 0x80098A04; // module=st_sub04
+St_disp_filesel = 0x80098B08; // module=st_sub04
+St_init_disp_file = 0x80098C08; // module=st_sub04
+St_disp_file = 0x80098F08; // module=st_sub04
+ST_Om_trans = 0x80098F10; // module=st_sub04
+model_disp = 0x800990D4; // module=st_sub04
+func_800995E0 = 0x800995E0; // module=game
+Game_loop = 0x800995FC; // module=game
+Pollhost_wait = 0x8009ACEC; // module=game
+Set_door = 0x8009AD3C; // module=game
+Gun_light_set = 0x8009AF70; // module=game
+Gun_light_reset = 0x8009B138; // module=game
+Rnd_option_keep = 0x8009B1BC; // module=game
+func_8009B21C = 0x8009B21C; // module=game
+Movie_fade_ck = 0x8009B224; // module=game
+Door_main = 0x8009B250; // module=door
+Door_init = 0x8009B27C; // module=door
+Door_move = 0x8009B670; // module=door
+Door_scheduler_main = 0x8009B880; // module=door
+Door_exit = 0x8009B978; // module=door
+Door_Trans = 0x8009BA38; // module=door
+Door_model_init = 0x8009BB70; // module=door
+Door_model_set = 0x8009BD84; // module=door
+Bs_tbl_clear = 0x8009BE80; // module=sram
+Sram_word_get = 0x8009BEA0; // module=sram
+Sram_word_set = 0x8009BEC8; // module=sram
+Sram_open = 0x8009BF04; // module=sram
+Sram_check = 0x8009C0C4; // module=sram
+Sram_handle_init = 0x8009C1E0; // module=sram
+Checksum16 = 0x8009C28C; // module=spl
+Movie_task = 0x8009C370; // module=spl
+Movie_item_update = 0x8009C594; // module=movie
+Movie_setup = 0x8009C660; // module=spl
+Movie_exit = 0x8009CCE4;
+Movie_fade_in = 0x8009CE40; // module=movie
+Movie_fade_out = 0x8009CED8; // module=movie
+Movie_fade_none = 0x8009D010; // module=movie
+Movie_script0 = 0x8009D018; // module=movie
+Movie_script1 = 0x8009D878; // module=movie
+Movie_script2 = 0x8009DE50; // module=movie
+Movie_draw = 0x8009E584; // module=spl
+Movie_item_set = 0x8009E8D4; // module=movie
+Fade_adjust2 = 0x8009E93C; // module=movie
+Rsp_area_setup = 0x8009E9B0; // module=n64rsp
+Rsp_dl_start = 0x8009EC1C; // module=rsp_fb
+Rsp_fb_copy_task_set = 0x8009EC98; // module=n64rsp
+Fb_copy_start = 0x8009EEE0; // module=rsp_fb
+Jpeg_scale_task = 0x8009EF50; // module=n64rsp
+Init_movie_work = 0x8009F320; // module=n64rsp
+Movie_end = 0x8009F47C; // module=n64rsp
+Movie_disp_init = 0x8009F5B0; // module=n64rsp
+Rsp_display_state = 0x8009F60C; // module=n64rsp
+Rsp_task_done = 0x8009F834; // module=n64rsp
+seqStartPlay = 0x8009F8B0; // module=seq
+HandleEvent = 0x8009FEB8; // module=seq
+HandlePatternTime = 0x800A02F8; // module=seq
+HandleNotes = 0x800A0404; // module=seq
+HandlePitchWheel = 0x800A0518; // module=seq
+HandleModWheel = 0x800A06C8; // module=seq
+HandleTracks = 0x800A0880; // module=seq
+HandleTempoTrack = 0x800A0BB8; // module=seq
+seqPause = 0x800A0D1C; // module=seq
+seqStop = 0x800A0F1C; // module=seq
+sndSeqSpeed = 0x800A1134; // module=seq
+seqContinue = 0x800A1234; // module=seq
+seqMute = 0x800A12F8; // module=seq
+seqVolume = 0x800A13C4; // module=seq
+seqCrossFade = 0x800A15D0; // module=seq
+seqHandle = 0x800A1BE8; // module=seq
+seqInit = 0x800A1ECC; // module=seq
+sndSeqStop = 0x800A1F40; // module=seq
+sndSeqPause = 0x800A1F84; // module=seq
+sndSeqContinue = 0x800A1FC8; // module=seq
+sndSeqMute = 0x800A200C; // module=seq
+sndSeqGetLoopCnt = 0x800A2070; // module=seq
+sndSeqLoop = 0x800A2108; // module=seq
+sndSeqGetValid = 0x800A21A8; // module=seq
+sndSeqVolume = 0x800A2218; // module=seq
+sndSeqGetVolGroup = 0x800A228C; // module=seq
+sndSeqAssignVolGroup2Track = 0x800A231C; // module=seq
+sndSeqCrossFade = 0x800A23CC; // module=seq
+sndSeqCrossFadeDone = 0x800A2424; // module=seq
+seqKillAllInstances = 0x800A2444; // module=seq
+seqSpeed = 0x800A2490; // module=seq
+Snd_thread = 0x800A2560; // module=hardware
+Snd_reverb_set = 0x800A2774; // module=hardware
+Voice_tbl_init = 0x800A2950; // module=hardware
+snd_frame_setup = 0x800A2BD0; // module=hardware
+snd_audio_task_start = 0x800A2E40; // module=hardware
+snd_env_step = 0x800A2F08; // module=hardware
+Voice_pos_step = 0x800A3094; // module=hardware
+snd_buf_init = 0x800A3264; // module=hardware
+snd_buf_get = 0x800A3374; // module=hardware
+Sample_cache_init = 0x800A34B8; // module=hardware
+Sample_cache_alloc = 0x800A35C8; // module=hardware
+Sample_cache_find = 0x800A3660; // module=hardware
+Voice_frame = 0x800A3BF4; // module=hardware
+Snd_drv_subframe = 0x800A4560; // module=hardware
+Voice_pos_save = 0x800A485C; // module=hardware
+Snd_drv_frame = 0x800A48E4; // module=hardware
+Snd_drv_setup = 0x800A4DC4; // module=hardware
+Snd_drv_init_thread = 0x800A5018; // module=hardware
+snd_drv_exit = 0x800A5180; // module=hardware
+snd_drv_stop = 0x800A5358; // module=hardware
+hwInitSamplePlayback = 0x800A54EC; // module=hardware
+hwDisableIrq = 0x800A5678; // module=hardware
+hwEnableIrq = 0x800A56C0; // module=hardware
+Snd_drv_lock = 0x800A5700; // module=hardware
+Snd_drv_unlock = 0x800A5728; // module=hardware
+drv_yield = 0x800A5750; // module=hardware
+drv_mesg_init = 0x800A5794; // module=hardware
+Snd_drv_init = 0x800A57DC; // module=hardware
+hwIsActive = 0x800A5890; // module=hardware
+hwGlobalActivity = 0x800A58BC; // module=hardware
+hwRelease = 0x800A58C4; // module=hardware
+voice_set_env = 0x800A591C; // module=hardware
+voice_init_play = 0x800A597C; // module=hardware
+voice_hold_off = 0x800A59D0; // module=hardware
+func_800A59F8 = 0x800A59F8; // module=hardware
+voice_set_vol = 0x800A5A00; // module=hardware
+voice_set_mix = 0x800A5A60; // module=hardware
+hwBreak = 0x800A5ACC; // module=hardware
+voice_key_off = 0x800A5B14; // module=hardware
+hwOff = 0x800A5B7C; // module=hardware
+Snd_reverb_update = 0x800A5BA4; // module=hardware
+Snd_reverb_free = 0x800A5BC0; // module=hardware
+voice_play_pos = 0x800A5C08; // module=hardware
+stream_flush = 0x800A5C34; // module=hardware
+stream_wrap_fill = 0x800A5C50; // module=hardware
+hwTransAddr = 0x800A5C98; // module=hardware
+hwInitSampleMem = 0x800A5CDC; // module=hardware
+hwSaveSample = 0x800A5CE4; // module=hardware
+hwRemoveSample = 0x800A5CEC; // module=hardware
+hwFrameDone = 0x800A5CF4; // module=hardware
+Snd_drv_halt = 0x800A5CFC; // module=hardware
+hwFrq2Pitch = 0x800A5D10; // module=hw_pitch
+func_800A5D90 = 0x800A5D90; // module=hw_pitch
+salCalcVolume = 0x800A5DA0; // module=synth_ac
+sndGetPitch = 0x800A60F4; // module=synth_ac
+sndPitchUpOne = 0x800A61FC; // module=synth_ac
+Snd_dtrunc = 0x800A6258; // module=synth_ac
+do_voice_portamento = 0x800A62C0; // module=synth
+StartLayer = 0x800A64C8; // module=synth
+synthStartSound = 0x800A6820;
+HandleVoices = 0x800A6C04; // module=synth
+fx_set_pan = 0x800A76A4; // module=synth
+fx_set_ctrl_83 = 0x800A777C; // module=synth
+fx_set_ctrl14_84 = 0x800A7854; // module=synth
+fx_set_ctrl14_80 = 0x800A7970; // module=synth
+fx_set_volume = 0x800A7A8C; // module=synth
+synthVolume = 0x800A7B64; // module=synth
+group_volume_set = 0x800A7E30; // module=synth
+synthInit = 0x800A80C8; // module=synth
+synthSendKeyOff = 0x800A8248; // module=synth
+synthSetBpm = 0x800A82D8; // module=synth
+synthSetMusicVolumeType = 0x800A832C; // module=synth
+synthIsFadeOutActive = 0x800A8364; // module=synth
+synthFXStart = 0x800A83B4; // module=synth
+synthHandle = 0x800A8470; // module=synth
+synthGetTicksPerSecond = 0x800A84E8; // module=synth
+synthInitPortamento = 0x800A851C; // module=synth
+synthGetVolume = 0x800A8594; // module=synth
+synthGuardSet = 0x800A860C; // module=synth
+check_portamento = 0x800A861C; // module=synth
+sndPushGroup = 0x800A86A0;
+sndPopGroup = 0x800A8A04; // module=s_data
+func_800A8BC0 = 0x800A8BC0; // module=s_data
+sndSeqPlay = 0x800A8BC8; // module=s_data
+dataInitStack = 0x800A8CE8; // module=s_data
+seqPlaySong = 0x800A8CF4; // module=s_data
+InsertCurves = 0x800A8E40; // module=s_data
+InsertKeymaps = 0x800A8EF0; // module=s_data
+InsertLayers = 0x800A8FA0; // module=s_data
+InsertSamples = 0x800A9054; // module=s_data
+InsertFXTab = 0x800A90D0; // module=s_data
+RemoveFXTab = 0x800A90F4; // module=s_data
+stream_refill = 0x800A9110; // module=s_data
+sndStreamAlloc = 0x800A924C; // module=s_data
+sndStreamAllocLength = 0x800A9420; // module=s_data
+sndStreamFree = 0x800A942C; // module=s_data
+sndStreamMixParameter = 0x800A949C; // module=s_data
+streamInit = 0x800A9540; // module=s_data
+stream_slots_update = 0x800A9578; // module=s_data
+CalcEmitter = 0x800A9600; // module=snd3d
+AddEmitter = 0x800A9A98; // module=snd3d
+AddRunningEmitter = 0x800A9CE4; // module=snd3d
+AddStartingEmitter = 0x800A9E58; // module=snd3d
+StartContinousEmitters = 0x800AA008; // module=snd3d
+s3dHandle = 0x800AA1AC; // module=snd3d
+sndAddListener = 0x800AA4F8; // module=snd3d
+sndUpdateListener = 0x800AA6B8; // module=snd3d
+sndRemoveListener = 0x800AA83C; // module=snd3d
+sndCheckEmitter = 0x800AA8B8; // module=snd3d
+sndEmitterVoiceID = 0x800AA8DC; // module=snd3d
+sndAddEmitter = 0x800AA940; // module=snd3d
+sndAddEmitterEx = 0x800AAB44; // module=snd3d
+sndRemoveEmitter = 0x800AAD40; // module=snd3d
+sndUpdateEmitter = 0x800AADDC; // module=snd3d
+s3dKillAllEmitter = 0x800AAEA8; // module=snd3d
+s3dInit = 0x800AAF70; // module=snd3d
+s3dExit = 0x800AAF84; // module=snd3d
+salInvertMatrix = 0x800AAF90; // module=snd_service
+vec_transform = 0x800AB1A0; // module=snd_service
+vec_normalize = 0x800AB24C; // module=snd_service
+vec_cross = 0x800AB2CC; // module=snd_service
+sndSin = 0x800AB330; // module=snd_service
+sndRand = 0x800AB3CC; // module=snd_service
+salMalloc = 0x800AB3F4; // module=snd_service
+salFree = 0x800AB418; // module=snd_service
+sndBSearch = 0x800AB43C; // module=snd_service
+sndConvertMs = 0x800AB504; // module=snd_service
+sndConvertTicks = 0x800AB514; // module=snd_service
+sndConvert2Ms = 0x800AB574; // module=snd_service
+sndInit = 0x800AB580; // module=snd_init
+sndQuit = 0x800AB658; // module=snd_init
+sndInitDirect = 0x800AB694; // module=snd_init
+sndQuitDirect = 0x800AB76C; // module=snd_init
+sndIsInstalled = 0x800AB7A8; // module=snd_init
+sndGetPlayBackInfo = 0x800AB7B8; // module=snd_init
+func_800AB7D8 = 0x800AB7D8; // module=snd_init
+inpSetMidiCtrl14 = 0x800AB7E0; // module=snd_init
+inpResetMidiCtrl = 0x800ABAD4; // module=snd_init
+inpGetMidiCtrl = 0x800AC0C8; // module=snd_init
+GetInputValue = 0x800AC394; // module=snd_init
+inpSetMidiCtrl = 0x800AC614; // module=snd_init
+midi_ctrl_set2 = 0x800AC69C; // module=snd_init
+midi_ctrl_get2 = 0x800AC6E4; // module=snd_init
+inpSetMidiPortState = 0x800AC734; // module=snd_init
+inpGetMidiPortState = 0x800AC77C; // module=snd_init
+ctrl_defaults_init = 0x800AC7CC; // module=snd_init
+inpGetVolume = 0x800AC888; // module=snd_init
+inpGetPanning = 0x800AC8A8; // module=snd_init
+inpGetSurPanning = 0x800AC8C8; // module=snd_init
+inpGetPitchBend = 0x800AC8E8; // module=snd_init
+inpGetDoppler = 0x800AC908; // module=snd_init
+inpGetModulation = 0x800AC928; // module=snd_init
+inpGetPedal = 0x800AC948; // module=snd_init
+inpGetPortamento = 0x800AC968; // module=snd_init
+inpGetReverb = 0x800AC988; // module=snd_init
+ctrl_map_code = 0x800AC9A8; // module=snd_init
+varGet = 0x800ACA08; // module=snd_init
+varSet = 0x800ACAE4; // module=snd_init
+dataInsertKeymap = 0x800ACBC0; // module=synthdata
+dataRemoveKeymap = 0x800ACD1C; // module=synthdata
+dataInsertLayer = 0x800ACE1C; // module=synthdata
+dataRemoveLayer = 0x800ACFA8; // module=synthdata
+dataInsertCurve = 0x800AD0C0; // module=synthdata
+dataRemoveCurve = 0x800AD230; // module=synthdata
+dataInsertSDir = 0x800AD330; // module=synthdata
+dataRemoveSDir = 0x800AD458; // module=synthdata
+dataInsertMacro = 0x800AD62C; // module=synthdata
+dataRemoveMacro = 0x800AD818; // module=synthdata
+dataGetMacro = 0x800AD998; // module=synthdata
+dataGetSample = 0x800ADA34; // module=synthdata
+dataInsertFX = 0x800ADB48; // module=synthdata
+dataRemoveFX = 0x800ADC44; // module=synthdata
+dataAddSampleReference = 0x800ADD28; // module=synthdata
+dataRemoveSampleReference = 0x800ADE04; // module=synthdata
+dataGetCurve = 0x800ADEF4; // module=synthdata
+dataGetKeymap = 0x800ADF54; // module=synthdata
+dataGetLayer = 0x800ADFB4; // module=synthdata
+dataGetFX = 0x800AE034; // module=synthdata
+dataInit = 0x800AE0D4; // module=synthdata
+maccmp = 0x800AE144; // module=synthdata
+smpcmp = 0x800AE154; // module=synthdata
+curvecmp = 0x800AE164; // module=synthdata
+layercmp = 0x800AE174; // module=synthdata
+fxcmp = 0x800AE184; // module=synthdata
+vidRemoveVoiceReferences = 0x800AE1A0; // module=synthvoice
+vidMakeNew = 0x800AE300; // module=synthvoice
+voiceRemovePriority = 0x800AE3D0; // module=synthvoice
+voiceSetPriority = 0x800AE4D8; // module=synthvoice
+voiceAllocate = 0x800AE6B4; // module=synthvoice
+voiceFree = 0x800AEBFC; // module=synthvoice
+voice_lists_init = 0x800AECCC; // module=synthvoice
+voiceBlock = 0x800AEDC0; // module=synthvoice
+fx_stop = 0x800AEE80; // module=synthvoice
+synthKillAllVoices = 0x800AEFB4; // module=synthvoice
+vidInit = 0x800AF080; // module=synthvoice
+vidGetInternalId = 0x800AF0D4;
+voiceUnblock = 0x800AF130; // module=synthvoice
+mcmdWait = 0x800AF1B0; // module=synthmacros
+mcmdLoop = 0x800AF34C; // module=synthmacros
+mcmdPlayMacro = 0x800AF484; // module=synthmacros
+mcmdAddKey = 0x800AF5C4; // module=synthmacros
+mcmdStartSample = 0x800AF700; // module=synthmacros
+mcmdVibrato = 0x800AF888; // module=synthmacros
+mcmdSetPitch = 0x800AF9CC; // module=synthmacros
+DoEnvelopeCalculation = 0x800AFBFC;
+mcmdRandomKey = 0x800AFD80;
+mcmdVarCalculation = 0x800AFFDC;
+mcmdIfVarCompare = 0x800B0254;
+macHandle = 0x800B03CC; // module=synthmacros
+macStart = 0x800B185C; // module=synthmacros
+voiceInitLastStarted = 0x800B1A98; // module=synthmacros
+key_slot_free = 0x800B1B08; // module=synthmacros
+voiceSetLastStarted = 0x800B1B84; // module=synthmacros
+voiceIsLastStarted = 0x800B1BEC; // module=synthmacros
+sndFXModulation = 0x800B1C70; // module=synthmacros
+sndFXReverb = 0x800B1DB8; // module=synthmacros
+sndFXPedal = 0x800B1EBC; // module=synthmacros
+sndSetHooks = 0x800B1FC0; // module=synthmacros
+snd_halt = 0x800B2010; // module=synthmacros
+sndVolume = 0x800B202C; // module=synthmacros
+sndMasterVolume = 0x800B2098; // module=synthmacros
+sndOutputMode = 0x800B2138; // module=synthmacros
+snd_group_volume = 0x800B2144; // module=synthmacros
+sndSilence = 0x800B21A8; // module=synthmacros
+sndIsIdle = 0x800B21F0; // module=synthmacros
+sndFXStart = 0x800B2298; // module=synthmacros
+sndFXCheck = 0x800B230C; // module=synthmacros
+sndFXKeyOff = 0x800B2344; // module=synthmacros
+sndFXPanning = 0x800B2398; // module=synthmacros
+sndFXSurroundPanning = 0x800B23FC; // module=synthmacros
+sndFXPitchBend = 0x800B2460; // module=synthmacros
+sndFXDoppler = 0x800B24C4; // module=synthmacros
+sndFXVolume = 0x800B2528; // module=synthmacros
+sndFXAssignVolGroup2FXId = 0x800B258C; // module=synthmacros
+sndReadFlag = 0x800B2618; // module=synthmacros
+sndWriteFlag = 0x800B2638; // module=synthmacros
+snd_reverb_update = 0x800B2694; // module=synthmacros
+Snd_reverb_release = 0x800B26BC; // module=synthmacros
+Snd_ucode_text = 0x800B2700; // module=snd_ucode
+Stream_new_handle = 0x800B3640; // module=snd_stream
+voice_start = 0x800B3704; // module=snd_stream
+Stream_stop_ch = 0x800B398C; // module=snd_stream
+voice_parameters = 0x800B3A68; // module=snd_stream
+Snd_stream_update = 0x800B3B9C; // module=snd_stream
+voice_get_time = 0x800B3DDC; // module=snd_stream
+voice_set_directory = 0x800B3F54; // module=snd_stream
+voice_init = 0x800B40C4; // module=snd_stream
+voice_exit = 0x800B4210; // module=snd_stream
+voice_stop = 0x800B431C; // module=snd_stream
+voice_checkactive = 0x800B43A0; // module=snd_stream
+voice_sync_idle = 0x800B4438; // module=snd_stream
+Stream_refill = 0x800B4478; // module=snd_stream
+Stream_dma_cb = 0x800B44F4; // module=snd_stream
+Stream_dma_hook = 0x800B4540; // module=stream_dma
+Stream_dma_read = 0x800B467C; // module=stream_dma
+Stream_dma_init = 0x800B47B8; // module=stream_dma
+Stream_dma_reset = 0x800B480C; // module=stream_dma
+Stream_dma_req = 0x800B4818; // module=stream_dma
+Stream_rd_init = 0x800B4930; // module=stream_rd
+Stream_rd_step = 0x800B4A04; // module=stream_rd
+Stream_rd_take = 0x800B4D30; // module=stream_rd
+Stream_rd_start = 0x800B4D90; // module=stream_rd
+Stream_rd_stop = 0x800B4DAC; // module=stream_rd
+Gsm_Short_Term_Synthesis_Filter = 0x800B4DC0; // module=gsm
+Gsm_Decoder = 0x800B4FD8; // module=gsm
+gsm_decode = 0x800B50AC; // module=gsm
+Mort_decode_frame = 0x800B53F4; // module=gsm
+Gsm_RPE_Decoding = 0x800B62C0; // module=gsm_asm
+gsm_xmaxc_expmant = 0x800B63AC; // module=gsm_asm
+Gsm_Long_Term_Synthesis_Filtering = 0x800B63B4; // module=gsm_asm
+gsm_QLB = 0x800B6468; // module=gsm_asm
+Short_term_synthesis_filtering = 0x800B6470; // module=gsm_asm
+Short_term_synthesis_sections = 0x800B6634; // module=gsm_asm
+LARp_interpolate = 0x800B6788; // module=gsm_asm
+Coefficients_0_12 = 0x800B682C; // module=gsm_asm
+Coefficients_13_26 = 0x800B6844; // module=gsm_asm
+Coefficients_27_39 = 0x800B6854; // module=gsm_asm
+LARp_to_rp = 0x800B686C; // module=gsm_asm
+Str_FixedList_SubMenuFxn_800B68C0 = 0x800B68C0;
+Str_FixedList_Vptr_800B68E8 = 0x800B68E8;
+Str_FixedList_Cptr_800B6908 = 0x800B6908;
+Str_DevMenuUI_Working_800B6928 = 0x800B6928;
+Str_DevMenuUI_Selecting_800B6944 = 0x800B6944;
+Str_TM_RT_800B6960 = 0x800B6960;
+Str_XBUS = 0x800B6A78;
+Str_FIFO = 0x800B6A80;
+D_800B6A90 = 0x800B6A90;
+D_800B6B30 = 0x800B6B30;
+D_800B6B34 = 0x800B6B34;
+aanscales = 0x800B6B40;
+aanscalefactor = 0x800B6BC0;
+jpeg_zigzag_order = 0x800B6C00;
+extend_test = 0x800B6D00;
+extend_offset = 0x800B6D40;
+ZAG = 0x800B6D80;
+jpeg_message_table = 0x800B7E58;
+first_pool_slop = 0x800B8040;
+extra_pool_slop = 0x800B8048;
+cdjpeg_message_table = 0x800B85A8;
+D_800B8688 = 0x800B8688;
+Str_TM_RT_800B8660 = 0x800B8660;
+Str_TM_RT_800B8690 = 0x800B8690;
+D_800B86AC = 0x800B86AC;
+Str_TM_RT_800B8830 = 0x800B8830;
+D_800B8938 = 0x800B8938;
+Str_TM_RT_800B8A20 = 0x800B8A20;
+Str_FixedList_SubMenuFxn_800B8B00 = 0x800B8B00;
+Str_FixedList_Vptr_800B8B28 = 0x800B8B28;
+Str_FixedList_Cptr_800B8B48 = 0x800B8B48;
+Str_DevMenuUI_Working_800B8B68 = 0x800B8B68;
+Str_DevMenuUI_Selecting_800B8B84 = 0x800B8B84;
+Oma_pull_Sv = 0x800B8BA0;
+D_800B8BA8 = 0x800B8BA8;
+Str_TM_RT_800B8BB0 = 0x800B8BB0;
+Str_TM_RT_800B8F30 = 0x800B8F30;
+Str_TM_RT_800B9060 = 0x800B9060;
+Gun_at_mot_init = 0x800B90AC;
+Str_FixedList_SubMenuFxn_800B9160 = 0x800B9160;
+Str_FixedList_Vptr_800B9188 = 0x800B9188;
+Str_FixedList_Cptr_800B91A8 = 0x800B91A8;
+Str_DevMenuUI_Working_800B91C8 = 0x800B91C8;
+Str_DevMenuUI_Selecting_800B91E4 = 0x800B91E4;
+Str_TM_RT_800B9240 = 0x800B9240;
+Str_DRAW3DA = 0x800B9340;
+Str_DRAW3DB = 0x800B9348;
+Str_HUD = 0x800B9350;
+Str_BG = 0x800B9354;
+Str_AUDIO_A = 0x800B9358;
+Str_AUDIO_B = 0x800B9360;
+Str_DMOVE_YIELDING = 0x800B9368;
+Str_NDMOVE = 0x800B9388;
+Str_TASK0 = 0x800B9390;
+Str_TASK1 = 0x800B9398;
+Str_IDLE = 0x800B93A0;
+Str_AMP_TASK = 0x800B93A8;
+Str_NOT_STARTED = 0x800B93C8;
+Str_IN_PROGRESS_CPU = 0x800B93D4;
+Str_WAITING_TO_SWAP = 0x800B93E4;
+Str_WAITING_FOR_SWAP = 0x800B93F4;
+Str_WAITING_FOR_RSP = 0x800B9408;
+Str_WAITING_FOR_TASK = 0x800B9418;
+Str_IN_PROGRESS_RSP = 0x800B942C;
+Str_IN_PROGRESS_RDP = 0x800B943C;
+Str_COMPLETE = 0x800B944C;
+Str_DMOVE_WARNING = 0x800B9458;
+Str_RSP_DONE = 0x800B9468;
+Str_RDP_DONE = 0x800B9474;
+Str_RETRACE = 0x800B9480;
+Str_INPUT_RECEIVED = 0x800B9488;
+Str_RCP_AUDIO_CRITICAL = 0x800B9498;
+Str_AUDIO_SWAP = 0x800B94AC;
+Str_CPU = 0x800B94B8;
+Str_RSP = 0x800B94BC;
+Str_RDP = 0x800B94C0;
+D_800B94C4 = 0x800B94C4;
+D_800B9A2C = 0x800B9A2C;
+D_800B9A38 = 0x800B9A38;
+D_800B9A68 = 0x800B9A68;
+D_800B9A74 = 0x800B9A74;
+Str_TM_RT_800B9A80 = 0x800B9A80;
+Str_TM_RT_800B9BC0 = 0x800B9BC0;
+Str_TM_RT = 0x800B9DB0;
+Str_T64 = 0x800B9DCC;
+Str_FixedList_SubMenuFxn_800B9DF0 = 0x800B9DF0;
+Str_FixedList_Vptr_800B9E18 = 0x800B9E18;
+Str_FixedList_Cptr_800B9E38 = 0x800B9E38;
+Str_DevMenuUI_Working_800B9E58 = 0x800B9E58;
+Str_DevMenuUI_Selecting_800B9E74 = 0x800B9E74;
+Str_TM_RT_800B9E90 = 0x800B9E90;
+Str_ITPS = 0x800B9ECC;
+D_800B9ED4 = 0x800B9ED4;
+Str_TM_RT_800B9EE0 = 0x800B9EE0;
+Str_MIX_ITP = 0x800B9F60;
+Str_TM_RT_800BA180 = 0x800BA180;
+Str_FixedList_SubMenuFxn_800BA19C = 0x800BA19C;
+Str_FixedList_Vptr_800BA1C4 = 0x800BA1C4;
+Str_FixedList_Cptr_800BA1E4 = 0x800BA1E4;
+Str_DevMenuUI_Working_800BA204 = 0x800BA204;
+Str_DevMenuUI_Selecting_800BA220 = 0x800BA220;
+Str_FixedList_SubMenuFxn_800BA250 = 0x800BA250;
+Str_FixedList_Vptr_800BA278 = 0x800BA278;
+Str_FixedList_Cptr_800BA298 = 0x800BA298;
+Str_DevMenuUI_Working_800BA2B8 = 0x800BA2B8;
+Str_DevMenuUI_Selecting_800BA2D4 = 0x800BA2D4;
+D_800BA314 = 0x800BA314;
+D_800BA3AC = 0x800BA3AC;
+Str_TM_RT_800BA3D0 = 0x800BA3D0;
+Ucode2_data = 0x800BB680;
+Main_thread_stack = 0x800BD4A0;
+Sched_thread_stack = 0x800BDCA0;
+Sub_thread_stack = 0x800BFCA0;
+Task_thread0_stack = 0x800C04A0;
+Task_thread1_stack = 0x800C24A0;
+Idle_thread_stack = 0x800C34A0;
+Pak_thread_stack = 0x800C36A0;
+Dma_thread_stack = 0x800C3EA0;
+pFifo_buf = 0x800C4EA0;
+Fifo_size = 0x800C4EA4;
+Dbg_info_flg = 0x800C4EAC;
+Bg_height = 0x800C4EB4;
+Bg_obj = 0x800C4EB8;
+Bg_scale_obj = 0x800C4F08;
+Bg_redraw_flg = 0x800C4F60;
+Dbg_retrace_flg = 0x800C4F64;
+Vi_aa_flg = 0x800C4F70;
+Vi_interlace_flg = 0x800C4F74;
+View_tbl = 0x800C4F80;
+Pad_channel = 0x800C52C8;
+Sram_use_flg = 0x800C52D0;
+Sram_fresh_flg = 0x800C52D4;
+pRoom_buf = 0x800C52D8;
+pWork_buf = 0x800C52DC;
+Rsp_dram_stack = 0x800C52E0;
+View_no_bak = 0x800C56E0;
+pFifo_buf_end = 0x800C56E4;
+pBg_image = 0x800C56E8;
+pGfx_task0 = 0x800C56EC;
+pGfx_task1 = 0x800C56F0;
+Fb_cur = 0x800C56F4;
+Task_dl = 0x800C56F8;
+Gfx_task1_dl = 0x800C6058;
+Gfx_task2_dl = 0x800C6378;
+Bg_task_dl = 0x800C69B8;
+pSnd_heap = 0x800C7638;
+pBg_task = 0x800C763C;
+View_cur_no = 0x800C7640;
+pGfx_task2 = 0x800C7648;
+View_bak_w = 0x800C764C;
+View_bak_h = 0x800C7650;
+View_bak_l = 0x800C7654;
+View_bak_r = 0x800C7658;
+View_bak_t = 0x800C765C;
+View_bak_b = 0x800C7660;
+View_bak_hs = 0x800C7664;
+View_bak_he = 0x800C7668;
+View_bak_vs = 0x800C766C;
+View_bak_ve = 0x800C7670;
+Prof_limit_default = 0x800C7674;
+Rumble_pak_msg = 0x800C7678;
+Rumble_init_arg = 0x800C7680;
+Rumble_start_job = 0x800C768C;
+G = 0x800C76B0;
+Ot1_buf = 0x800D0FE0;
+Ot2_buf = 0x800DE460;
+D_800DF6B0 = 0x800DF6B0;
+D_800E8930 = 0x800E8930;
+D_800E8B30 = 0x800E8B30;
+D_800E8D00 = 0x800E8D00;
+GsIDMATRIX = 0x800E9028;
+Ident_rot = 0x800E9048;
+LIGHTMATRIX = 0x800E905C;
+COLORMATRIX = 0x800E907C;
+Curtain = 0x800E909C;
+Heap_free = 0x800E90E4;
+Dl_max_used = 0x800E90E8;
+Dl1_max_used = 0x800E90EC;
+Dl2_max_used = 0x800E90F0;
+Rumble_flg = 0x800E90F4;
+Rumble_reset_flg = 0x800E90F8;
+Rumble_init_timer = 0x800E90FC;
+Bg_req_no = 0x800E9108;
+View_req_no = 0x800E910C;
+Zbuf_clear_req = 0x800E9110;
+Bg_decode_ok = 0x800E9114;
+Zbuf_clear_ok = 0x800E9118;
+Bg_buf0_no = 0x800E911C;
+Bg_buf1_no = 0x800E9120;
+Bg_buf0_view = 0x800E9124;
+Bg_buf1_view = 0x800E9128;
+Bg_buf_sel = 0x800E912C;
+Zbuf_reset_req = 0x800E9130;
+GsWSMATRIX = 0x800E9134;
+GsMWSMATRIX = 0x800E9154;
+Main = 0x800E9174;
+D_800E9183 = 0x800E9183;
+D_800E9184 = 0x800E9184;
+D_800E9194 = 0x800E9194;
+Main_bg_cur_no = 0x800E924C;
+View_no = 0x800E9250;
+Fb_shown_addr = 0x800E9254;
+Merged_tab_built = 0x800E9260;
+Merged_Cr_r_tab = 0x800E9264;
+Merged_Cb_b_tab = 0x800E9664;
+Merged_Cr_g_tab = 0x800E9A64;
+Merged_Cb_g_tab = 0x800E9E64;
+Jmem_used = 0x800EA270;
+Bmp_scale_on = 0x800EA280;
+File_id_tbl = 0x800EA290;
+Sabun_em_tbl = 0x800EB1D8;
+Sabun_file_tbl = 0x800EB1E8;
+pEm_bin_blk_tbl = 0x800EB264;
+Me_tex_no = 0x800EB290;
+pParts_aim_tbl = 0x800EB2E0;
+Aida_jh0_head = 0x800EB414;
+Aida_jh1_head = 0x800EB4A8;
+Aida_jh2_head = 0x800EB53C;
+Aida_jh4_head = 0x800EB604;
+Aida_jh5_head = 0x800EB684;
+Kg_jh0_head = 0x800EB78C;
+Mirror_jh_head = 0x800EB8E8;
+Kage_tex = 0x800EB960;
+Esp_tblj = 0x800EB9B0;
+Esp_file_tbl = 0x800EBB30;
+pESP = 0x800EBB94;
+Espid = 0x800EBB98;
+pEspdt = 0x800EBBA8;
+pEspmv = 0x800EBCA8;
+Esp = 0x800EBDA8;
+rcos_tbl = 0x800EEC30;
+Mtx_scale_shift = 0x800EFC40;
+Persp_z_scale = 0x800EFC54;
+Persp_z_ofs = 0x800EFC58;
+Gfx_last_rgbc = 0x800EFD94;
+Gfx_last_tex = 0x800EFD9C;
+Gfx_last_tlut = 0x800EFDA0;
+Gfx_tex_on = 0x800EFDA4;
+Gfx_quad_vtx = 0x800EFDA8;
+Gfx_2d_init_dl = 0x800EFDF0;
+Gfx_2d_mode_dl = 0x800EFE68;
+D_800EFFA0 = 0x800EFFA0;
+Fm_sqrt_lo_tab = 0x800F0000;
+Fm_sqrt_hi_tab = 0x800F0100;
+Fm_rsqrt_tab = 0x800F0200;
+Fm_log_tab = 0x800F0300;
+Fm_exp_tab = 0x800F1328;
+Fm_atan_tab = 0x800F57EC;
+fsin_tbl = 0x800F5E30;
+Rand_seed = 0x800F9E30;
+Bomb_tbl = 0x800F9E40;
+Prop_tbl = 0x800F9EC0;
+Branch_tbl = 0x800F9F70;
+Branch_u_tbl = 0x800F9F9C;
+mess_u_data = 0x800F9FC8;
+mess_u_ofs = 0x800FA364;
+mess_tbl_data = 0x800FA394;
+mess_tbl_ofs = 0x800FA66C;
+namelist_data = 0x800FA69C;
+namelist_ofs = 0x800FAB98;
+namelist_u_data = 0x800FACB0;
+namelist_u_ofs = 0x800FB3F8;
+mess_sub_data = 0x800FB530;
+mess_sub_ofs = 0x800FC818;
+mess_sub_u_data = 0x800FC900;
+mess_sub_u_ofs = 0x800FDFA0;
+branch_data = 0x800FE124;
+branch_ofs = 0x800FE200;
+Moji_count = 0x800FE278;
+Sprt_count = 0x800FE27C;
+Sprt8_count = 0x800FE280;
+Branch_disp_flg = 0x800FE284;
+Moji = 0x800FE288;
+Font_tex = 0x8010B2BC;
+Ld_task_tbl = 0x8010B2E0;
+Monitor = 0x8010B328;
+pPad_cont = 0x8010B6C0;
+Pad_ring = 0x8010B6D0;
+pFrame_buf = 0x8010B6E0;
+pFrame_buf2 = 0x8010B6E4;
+pBg_buf0 = 0x8010B6E8;
+pBg_buf1 = 0x8010B6EC;
+Heap_top = 0x8010B6F0;
+Heap_bottom = 0x8010B6F4;
+pZbuf = 0x8010B6F8;
+Cfb_draw = 0x8010B6FC;
+Idle_os_thread = 0x8010B700;
+Up_add_tbl = 0x8010BA00;
+Down_add_tbl = 0x8010BA28;
+Up_add_Spl_tbl = 0x8010BA78;
+Down_add_Spl_tbl = 0x8010BAB8;
+Om_room_tbl = 0x8010BB00;
+Om_list_num = 0x8010BC30;
+Cc_work = 0x8010BC34;
+Om_fall_dir_x = 0x8010BF80;
+Om_fall_dir_z = 0x8010BF84;
+Om_fall_old_dir_x = 0x8010BF88;
+Om_fall_old_dir_z = 0x8010BF8C;
+pOm_list = 0x8010BF90;
+pRumble_on = 0x8010BFA0;
+pRumble_pow = 0x8010BFA4;
+Pad_menu_flg = 0x8010BFA8;
+Key_type = 0x8010BFAC;
+Dpad_enable = 0x8010BFCC;
+Stp_bak = 0x8010BFD0;
+Key_wait = 0x8010BFD4;
+Rumble_on = 0x8010BFD8;
+Rumble_pow = 0x8010C124;
+Stick_trg = 0x8010C274;
+Stick_key = 0x8010C278;
+Init_work_tbl = 0x8010C280;
+pCom_work = 0x8010D940;
+Com_img = 0x8010D944;
+Pc200_mes_data = 0x8010D960;
+Pc200_mes_ofs = 0x8010DA00;
+Pc200_Kend = 0x8010DA14;
+Pc200_Mend = 0x8010DA18;
+Pc200_Key_type = 0x8010DA1C;
+Pc613_Kend = 0x8010DA20;
+Pc613_Mend = 0x8010DA24;
+Pc613_Key_type = 0x8010DA28;
+Pld_seq_no = 0x8010DB80;
+Pld_kan_no = 0x8010DBA0;
+Pld_no = 0x8010DBC0;
+Pld_tmd_no = 0x8010DBE0;
+Pl_neck_timer = 0x8010DC00;
+Poison_glow = 0x8010DC01;
+Stick_turn_div = 0x8010DC02;
+Stick_turn_th_p = 0x8010DC03;
+Stick_turn_th_m = 0x8010DC04;
+Stick_th_p = 0x8010DC05;
+Stick_th_m = 0x8010DC06;
+Stick2_th_p = 0x8010DC07;
+Stick2_th_m = 0x8010DC08;
+Stick_run_th = 0x8010DC09;
+Stick_dir = 0x8010DC0C;
+Pl_routine_0 = 0x8010DC10;
+No_death = 0x8010DC34;
+Pl_mv_pad = 0x8010DC38;
+Pl_mv = 0x8010DC68;
+Pl_taiki_mot = 0x8010DC98;
+Pl_walk_mot = 0x8010DCA0;
+Pl_run_mot = 0x8010DCA8;
+Pl_backwalk_mot = 0x8010DCAC;
+Pl_rot_mot = 0x8010DCB0;
+Pl_kage_pos = 0x8010DCB8;
+Pl_dm = 0x8010DCE8;
+Pl_die_t = 0x8010DD00;
+Pl_flare_type = 0x8010DD04;
+Pl_flare_tbl = 0x8010DD18;
+gpPl_tmd_ptr = 0x8010DD58;
+gpPl_tmd2_ptr = 0x8010DD5C;
+gpPl_pac_ptr = 0x8010DD60;
+gpPl_pac2_ptr = 0x8010DD64;
+Pl_turn_spd = 0x8010DD68;
+View_dir = 0x8010DD6C;
+Stick_len = 0x8010DD70;
+Em34_damage_tbl0 = 0x8010F6D0;
+Em34_damage_tbl1 = 0x8010F838;
+Pl_weapon_tbl = 0x80110388;
+pEnemy_damage_tbl = 0x80110538;
+pEnemy_damage_tbl = 0x80110538;
+Plw_no = 0x80110CD0;
+Plw_tmd_no = 0x80110D10;
+Plw_seq_no = 0x80110D50;
+Plw_kan_no = 0x80110D90;
+Pl_weapon_init = 0x80110DD0;
+Pl_emd_overflow = 0x80110E20;
+Pl_weapon_kyan = 0x80110E24;
+W_at_ck = 0x80110E60;
+Ghand_len = 0x80110E7C;
+Mw_ck = 0x80110F04;
+Pl_wep_mag_type = 0x80110F14;
+Pl_mag = 0x80110F2C;
+G_rot_data_z = 0x80110F44;
+Pl_weapon_rumble_tbl = 0x80110F6C;
+Pl_wep_proc_tbl = 0x80110FD8;
+Gun_jtg_bit = 0x80111024;
+pl_mv05_t2_init = 0x8011102C;
+pl_mv05_t2_spr = 0x80111078;
+pl_mv05_w0_tbl = 0x801110C4;
+pl_mv05_w1_tbl = 0x801110E0;
+pl_mv05_w2_tbl = 0x80111100;
+pl_mv05_w3_tbl = 0x80111118;
+pl_mv05_w4_tbl = 0x80111130;
+pl_mv05_w5_tbl = 0x80111148;
+Wep_parts_num = 0x80111160;
+Zbuf_depth_scale = 0x8011119C;
+Esp_core_list = 0x801111D0;
+Dbg_cnt = 0x8011253C;
+Dbg_cnt_no = 0x80112555;
+Ceiling = 0x80112708;
+Ground_in_flg = 0x8011270C;
+Ground_in_pos = 0x80112710;
+Ceiling_in_pos = 0x80112714;
+pStairs = 0x80112718;
+Rsp_task = 0x80112778;
+Rsp_task_state = 0x8011277C;
+Sched_task_dp = 0x8011277D;
+Sched_task_cur = 0x8011277E;
+Sched_task_yield = 0x8011277F;
+Sched_task_cpu = 0x80112780;
+Sched_audio_cpu = 0x80112781;
+Sub_thread_hold = 0x80112784;
+Sub_thread_pend = 0x80112788;
+Rumble_queue_sel = 0x801127A8;
+Audio_crit_delay = 0x801127AC;
+Audio_pri_delay = 0x801127B0;
+Rumble_tick = 0x801127B4;
+Vi_swap_on = 0x801127B8;
+Sub_thread_on = 0x801127C8;
+Sub_thread_pri_hi = 0x801127CC;
+Audio_pri_timer_on = 0x801127D0;
+Audio_crit_timer_on = 0x801127D4;
+Sub_thread_func = 0x801127D8;
+Vi_count = 0x801127E0;
+Dl0_done_cnt = 0x801127E4;
+Dl1_done_cnt = 0x801127E8;
+Dl2_done_cnt = 0x801127EC;
+Dl3_done_cnt = 0x801127F0;
+Vi_features = 0x801127F4;
+Screen_scale_x = 0x801127F8;
+Screen_scale_y = 0x801127FC;
+Vi_mode_idx = 0x80112800;
+Dp_counters = 0x80112858;
+Sched_task = 0x80112868;
+Sched_state = 0x80112968;
+Rumble_power = 0x80112974;
+Vi_mode_cur = 0x80112978;
+Vi_mode_req = 0x801129C8;
+Rumble_tick_flg = 0x80112A18;
+Retrace_cnt = 0x80112A1C;
+Audio_task_ptr = 0x80112A20;
+Sub_thread_mq = 0x80112A24;
+Main_os_thread = 0x80112A40;
+Sched_thread = 0x80112BF0;
+Sub_thread = 0x80112DA0;
+Task_thread0 = 0x80112F50;
+Task_thread1 = 0x80113100;
+Pak_os_thread = 0x801132B0;
+Cont_pad = 0x80113460;
+Cont_read_req = 0x80113478;
+Cont_read_info = 0x80113480;
+Perf_slots = 0x80113488;
+Prof_limit = 0x801137D0;
+Audio_task_pending = 0x801137D4;
+Screen_w = 0x801137D8;
+Screen_h = 0x801137DC;
+Screen_ofs_l = 0x801137E0;
+Screen_ofs_t = 0x801137E4;
+Screen_ofs_r = 0x801137E8;
+Screen_ofs_b = 0x801137EC;
+Fb_width = 0x801137F0;
+Fb_height = 0x801137F4;
+Sce_jmp_tbl = 0x80113898;
+Sce = 0x80113AD0;
+Flg_addr = 0x80115090;
+Calc_swap_flg = 0x80115120;
+Rnd_pl_id = 0x80115124;
+Subpl_walk_80115130 = 0x80115130;
+Subpl_back_80115170 = 0x80115170;
+Subpl_dir_801151B0 = 0x801151B0;
+Subpl_ato_801151F0 = 0x801151F0;
+Subpl_run_80115230 = 0x80115230;
+Col_chg_cnt = 0x80115280;
+pSce_em = 0x80115284;
+Sce_at_jump_tbl = 0x80115290;
+pCAot = 0x801152CC;
+Old_Fatari = 0x801152D0;
+Old_Uatari = 0x801152D4;
+Vo_id_a0 = 0x80115440;
+Die_arms_se_id = 0x80115DD8;
+Arms_vbd = 0x80115DF0;
+Arms_se_id_tbl = 0x80115E18;
+Arms_edh = 0x80115E64;
+Core_vbd = 0x80115F60;
+Core_se_id_tbl = 0x80115F88;
+Core_edh = 0x80115FD8;
+Door_edh = 0x80116000;
+Door_se_id = 0x80116070;
+Door_vbd = 0x8011614C;
+nroom = 0x80117118;
+Room_bgm_pkt = 0x80119794;
+Room_bgm_sub_pkt = 0x80119A50;
+Room_bgm_sub = 0x80119D04;
+Bgm_on = 0x80119D84;
+Lis_pos = 0x80119D88;
+Lis_dst = 0x80119D94;
+Lis_dir = 0x80119DA0;
+Lis_up = 0x80119DAC;
+Reverb_attr = 0x80119DB8;
+Snd_vo_tbl = 0x80119E20;
+D_80119E28 = 0x80119E28;
+Snd_id_list1 = 0x80119E50;
+Snd_id_list2 = 0x80119E5C;
+Fade_rtn = 0x80119E70;
+Bgm_fade_vol = 0x80119E71;
+Fade_mode = 0x80119E72;
+Volume_Se = 0x80119E73;
+Volume_Bgm = 0x80119E74;
+MainVbSize = 0x80119E78;
+Master_vol = 0x80119E7C;
+Rev_vol = 0x80119E80;
+RevD_vol = 0x80119E84;
+Cd_vol_lr = 0x80119E88;
+Bgm_cur = 0x80119E9C;
+pRoom_bgm = 0x80119EA0;
+Bgm_pkt_loaded = 0x80119EA8;
+pSnd_bank_buf = 0x80119ECC;
+D_80119EDC = 0x80119EDC;
+Seq_ctr = 0x80119EE4;
+Se_pri = 0x80119EFC;
+Se_voice = 0x80119F2C;
+Room_reverb = 0x8011A28E;
+Volume_Vo = 0x8011A28F;
+RoomVbSize = 0x8011A290;
+pSe_id_tbl = 0x8011A294;
+Se_vid = 0x8011A2B0;
+D_8011A370 = 0x8011A370;
+D_8011A374 = 0x8011A374;
+Snd_door_ready = 0x8011A378;
+Seq_slot = 0x8011A37C;
+pSnd_proj = 0x8011A700;
+pSnd_samp = 0x8011A704;
+pSnd_sdir = 0x8011A708;
+pSnd_pool = 0x8011A70C;
+pSnd_data = 0x8011A714;
+pVo_id = 0x8011A718;
+Em4a_zobiparts_tbl_8011A860 = 0x8011A860;
+Spl_routine_0 = 0x8011A870;
+Spl_mv = 0x8011A894;
+Spl_in = 0x8011A904;
+Spl_dm = 0x8011A974;
+Spl_die = 0x8011A984;
+Spl_dead = 0x8011A988;
+Spl_sp = 0x8011AAE0;
+Spl_r_pos = 0x8011AF30;
+Aida_Move_type = 0x8011AF48;
+Aida_St_pos = 0x8011AF74;
+Spl_pos_ck_timer = 0x8011AF7F;
+Aida_mv_br_type00 = 0x8011AF80;
+Aida_mv_type00 = 0x8011AFB8;
+Aida_mv_br_type01 = 0x8011AFF0;
+Aida_mv_br_type02 = 0x8011B028;
+Aida_mv_br_type03 = 0x8011B060;
+Aida_mv_br_type04 = 0x8011B098;
+Aida_mv_br_type05 = 0x8011B0D0;
+Aida_mv_br_type06 = 0x8011B108;
+Aida_mv_br_type07 = 0x8011B140;
+Aida_mv_br_type08 = 0x8011B178;
+Aida_mv_br_type09 = 0x8011B1B0;
+Aida_mv_br_type0a = 0x8011B1E8;
+E_A_at_tbl = 0x8011B220;
+Aida_em_at00_pl = 0x8011B250;
+Aida_em_at00_spl = 0x8011B25C;
+Aida_em_at01 = 0x8011B268;
+Aida_mv05_w1_br_tbl = 0x8011B274;
+Aida_mv05_w1_tbl = 0x8011B28C;
+Aida_em_at05 = 0x8011B2A4;
+Sherry_Move_type = 0x8011B2AC;
+Sherry_St_pos = 0x8011B2D8;
+Sherry_mv_br_type00 = 0x8011B2E4;
+Sherry_mv_br_type01 = 0x8011B31C;
+Sherry_mv_br_type02 = 0x8011B354;
+Sherry_mv_br_type03 = 0x8011B38C;
+Sherry_mv_br_type04 = 0x8011B3C4;
+Sherry_mv_br_type05 = 0x8011B3FC;
+Sherry_mv_br_type06 = 0x8011B434;
+Sherry_mv_br_type07 = 0x8011B46C;
+Sherry_mv_br_type08 = 0x8011B4A4;
+Sherry_mv_br_type09 = 0x8011B4DC;
+Sherry_mv_br_type0a = 0x8011B514;
+pSpl_near_em = 0x8011B54C;
+Em_dir = 0x8011B558;
+Em_l = 0x8011B560;
+Subpl_walk = 0x8011B570;
+Subpl_back = 0x8011B5B0;
+Subpl_ato = 0x8011B630;
+Subpl_run = 0x8011B670;
+Spl_sce = 0x8011B6C0;
+Room_bg_tbl = 0x8011C3B0;
+View_dist = 0x8011C854;
+Esp_ft4_buf = 0x8011C924;
+Model_draw_flg = 0x80124830;
+D_80124834 = 0x80124834;
+Tex_blend = 0x80124838;
+Model_mode = 0x8012483C;
+Tex_slots = 0x80124858;
+Draw_node = 0x8012507C;
+Emd_file_tbl = 0x80126C80;
+Emd_tex_tbl = 0x801275C0;
+Emd_set_tbl_a = 0x801287B0;
+Emd_set_tbl_b = 0x80128A10;
+Emd_set_tbl_a_pl14 = 0x80128C70;
+Emd_set_tbl_bonus = 0x80128ED0;
+Room_rbj_ptr_a = 0x80129DC8;
+Room_rbj_ptr_b = 0x80129DCC;
+Rnd_item_tbl = 0x80129E44;
+Rnd_seed_tbl = 0x80129E50;
+Cont_pattern = 0x80129E90;
+Pak_pfs = 0x80129E94;
+Rumble_status = 0x8012A034;
+Rumble_init_ret = 0x8012A03C;
+Rumble_msg = 0x8012A040;
+Rumble_job = 0x8012A060;
+Rumble_init_job = 0x8012A0C0;
+Snd_hooks = 0x8012BAC0;
+pMem_head = 0x8012BAE0;
+Dma_split_flg = 0x8012BAF0;
+Dma_split_size = 0x8012BAF4;
+Dma_req_cnt = 0x8012BAF8;
+Dma_req_max = 0x8012BAFC;
+Dma_os_thread = 0x8012BB00;
+Dma_list = 0x8012BCB0;
+Pi_mgr_mq = 0x8012BCC0;
+Pi_mgr_msgs = 0x8012BCD8;
+Dma_done_mq = 0x8012BCF8;
+Dma_done_msgs = 0x8012BD10;
+Dma_ret_mq = 0x8012BD30;
+Dma_ret_msgs = 0x8012BD48;
+J_seq_old_pos = 0x8012BD70;
+Heap_align = 0x8012BD80;
+Heap_ptr = 0x8012BD84;
+init_item_tbl_8012BD90 = 0x8012BD90;
+Status_proc_tbl = 0x8012BE14;
+st_light = 0x8012BE50;
+init_item_tbl_8012BE78 = 0x8012BE78;
+Mugen_cheat = 0x8012BEBC;
+Item_img_file = 0x8012BEC0;
+St = 0x8012BF98;
+bk_cut = 0x8012F528;
+bk_light = 0x8012F52C;
+Status_img = 0x8012F530;
+Ibox_img = 0x8012F54C;
+Ibox_sub_img = 0x8012F568;
+Status_parts_img = 0x8012F584;
+Map_img = 0x8012F5A0;
+File_img = 0x8012F5BC;
+Item_img_id = 0x8012F5E0;
+Map_img_id = 0x8012F8EC;
+Status_menu0_proc_tbl = 0x8012F914;
+map_up_floor = 0x8012F970;
+map_down_floor = 0x8012F988;
+Map_door_tbl = 0x8012F9A0;
+Map_char_tbl = 0x8012FA10;
+Status_direct_map_proc_tbl = 0x8012FA18;
+Status_map_view_proc_tbl = 0x8012FA2C;
+Item_img = 0x8012FA38;
+Map_door_img = 0x8012FA54;
+St_itembox_proc_tbl = 0x8012FA90;
+Ibox_char_tbl = 0x8012FAA0;
+f4_tbl = 0x8012FB04;
+Ibox_pos_tbl = 0x8012FB0C;
+Move_x = 0x8012FB70;
+Move_sw = 0x8012FB72;
+Chris_diary_pages = 0x8012FB80;
+Internal_report_pages = 0x8012FB8C;
+Memo_to_leon_pages = 0x8012FB98;
+Police_memo_pages = 0x8012FB9C;
+Operation_report_pages = 0x8012FBA4;
+Mail_to_chief_pages = 0x8012FBB8;
+Secretary_diary_a_pages = 0x8012FBCC;
+Secretary_diary_b_pages = 0x8012FBDC;
+Operation_report2_pages = 0x8012FBE8;
+User_registration_pages = 0x8012FBF4;
+Film_a_pages = 0x8012FBF8;
+Film_b_pages = 0x8012FBFC;
+Film_c_pages = 0x8012FC04;
+Patrol_report_pages = 0x8012FC08;
+Watchman_diary_pages = 0x8012FC10;
+Chief_diary_pages = 0x8012FC24;
+Sewer_manager_diary_pages = 0x8012FC34;
+Sewer_manager_fax_pages = 0x8012FC48;
+Recruit_pages = 0x8012FC54;
+Synthesis_pages = 0x8012FC58;
+Lab_security_manual_pages = 0x8012FC68;
+P_epsilon_report_pages = 0x8012FC74;
+Rookie_hints_a_pages = 0x8012FC80;
+Rookie_hints_b_pages = 0x8012FCA0;
+File_page_tbl = 0x8012FCC0;
+Jill_report_pages = 0x8012FD24;
+Ma121_progress_report_pages = 0x8012FD2C;
+Operation_instructions_pages = 0x8012FD34;
+Robert_note_pages = 0x8012FD3C;
+Dario_note_pages = 0x8012FD44;
+Mercenary_log_pages = 0x8012FD50;
+David_letter_pages = 0x8012FD5C;
+Jill_note_pages = 0x8012FD68;
+Rebecca_report_pages = 0x8012FD70;
+Brad_note_pages = 0x8012FD7C;
+Umbrella_memo_pages = 0x8012FD84;
+Journalist_note_pages = 0x8012FD8C;
+Mother_virus_report_pages = 0x8012FD94;
+Chris_report_pages = 0x8012FD9C;
+Want_ad_pages = 0x8012FDB0;
+Pamphlet_pages = 0x8012FDBC;
+File_page_tbl2 = 0x8012FDC4;
+File2_flg = 0x8012FE04;
+St_getitem_proc_tbl = 0x8012FE08;
+move_tbl = 0x8012FE1C;
+add_8012FE48 = 0x8012FE48;
+f_x = 0x8012FE54;
+f_y = 0x8012FE56;
+xx = 0x8012FE58;
+yy = 0x8012FE5A;
+add_y = 0x8012FE5C;
+timer = 0x8012FE64;
+Item_data_tbl = 0x8012FFA8;
+File_data = 0x801302D0;
+File_data2 = 0x80130334;
+Map_stage3_0 = 0x80130724;
+Map_stage3_0_claire = 0x801307D4;
+Map_info = 0x80130CB4;
+Ecg_normal_tbl = 0x80130D54;
+Ecg_caution0_tbl = 0x80130DF4;
+Ecg_caution1_tbl = 0x80130E94;
+Ecg_danger_tbl = 0x80130F34;
+Ecg_poison_tbl = 0x80130FD4;
+File_tex_no = 0x80131080;
+N_pos = 0x801310B4;
+Cursol0_char_tbl = 0x801310FC;
+Cursol0_pos_tbl = 0x80131108;
+Cursol1_char_tbl = 0x8013112C;
+Cursol1_pos_tbl = 0x80131138;
+Face_char_tbl = 0x8013115C;
+Face_subchar_tbl = 0x80131190;
+Face_pos_tbl = 0x801311B8;
+Face_subpos_tbl = 0x801311EC;
+Message_char_tbl = 0x80131214;
+Message_pos_tbl = 0x80131258;
+Frame_char_tbl = 0x8013129C;
+Frame_pos_tbl = 0x801312E0;
+Menu0_char_tbl = 0x80131324;
+Menu0_pos_tbl = 0x80131344;
+Menu1_char_tbl = 0x80131364;
+Menu1_pos_tbl = 0x80131388;
+Itemlist_char_tbl = 0x801313AC;
+Itemlist_pos_tbl = 0x801313C8;
+Equip_char_tbl = 0x801313E4;
+Equip_pos_tbl = 0x80131400;
+Ecg_col_tbl = 0x8013141C;
+Ecg_line_tbl = 0x8013143C;
+ECG_char_tbl = 0x80131450;
+Itemget_char = 0x80131458;
+Itemget_pos_tbl = 0x80131478;
+Rnd_option_bak = 0x801314C5;
+Door_anim_flg = 0x801314C8;
+Disp_resume_flg = 0x801314CC;
+Geom = 0x80131550;
+Game = 0x80131780;
+D_801317C8 = 0x801317C8;
+Pak_use_flg = 0x80131F10;
+Door_mes_data = 0x80131F20;
+Door_mes_ofs = 0x80131F5C;
+D_COLORMATRIX = 0x80131F84;
+Door_type_force = 0x80131FA4;
+Door_scd_file = 0x80131FA8;
+Door_mdl_file = 0x80132018;
+Door_tmd_tbl = 0x80132088;
+pDoor_buf = 0x801320FC;
+Door_tex_top = 0x80132100;
+Door_tex_end = 0x80132104;
+Door_sched_on = 0x8013210C;
+Door_busy = 0x80132110;
+pDwork = 0x80132118;
+Sram_mq = 0x80132140;
+Sram_msg = 0x80132158;
+Sram_handle = 0x8013215C;
+Movie_fade_tbl = 0x801321D0;
+Movie_script_tbl = 0x801321E0;
+Movie_black_img = 0x80132628;
+Movie_img0 = 0x80132644;
+Movie_img1 = 0x80132660;
+Movie_img2 = 0x8013267C;
+Movie_img3 = 0x80132698;
+Movie_img4 = 0x801326B4;
+Movie_spr_img1 = 0x801326D0;
+Movie_spr_img = 0x80132708;
+Movie_fade_flg = 0x80132728;
+Movie_skip_ok = 0x80132729;
+Movie_fade_st = 0x8013272A;
+Movie_fade_no = 0x8013272B;
+Movie_skip_st = 0x8013272C;
+Movie_step = 0x8013272E;
+Movie_item_num = 0x80132738;
+Movie_frame = 0x8013273A;
+Movie_state = 0x8013273C;
+Movie_state_bak = 0x8013273E;
+Movie_item_mask = 0x80132740;
+Movie_skip_cnt = 0x80132744;
+pMovie_item = 0x80132748;
+Rsp_area_param = 0x80134298;
+Fb_copy_param = 0x80134318;
+Fb_center_ofs = 0x80134420;
+Rsp_area_task = 0x80134428;
+Fb_copy_task = 0x80134468;
+Movie_playing = 0x801344B0;
+Movie_disp_state = 0x801344C0;
+Rsp_disp_state = 0x801344C4;
+Rsp_state = 0x801344C8;
+Rsp_wait_cnt = 0x801344CC;
+Dl_ready = 0x801344D0;
+Disp_frame = 0x801344D4;
+Movie_wait_cnt = 0x801344D8;
+Retrace_mq = 0x801344DC;
+Rsp_run_state = 0x801344F4;
+frames = 0x801344F8;
+Fb_draw = 0x801344FC;
+Retrace_msg = 0x80134500;
+Movie_tbl = 0x80134510;
+Sample_cache_blocks = 0x80135CA0;
+hwIrqLevel = 0x80135CAC;
+Snd_dcache_create = 0x80135CB0;
+D_80135CD4 = 0x80135CD4;
+toneup_tab = 0x80135D00;
+tonedown_tab = 0x80135F00;
+musyx_vol_tab = 0x80136100;
+pan_tab = 0x80136304;
+sndActive = 0x80136310;
+synthGuard = 0x80136311;
+last_rnd = 0x80136320;
+sndSintab = 0x80136324;
+Snd_ucode_data = 0x80136B50;
+Stream_up = 0x80136D80;
+Stream_tbl_alloc = 0x80136D81;
+Kage_vtx = 0x80137A10;
+Kage_tex_buf = 0x801386A0;
+gte_matrix = 0x80139A50;
+Gte_v0 = 0x80139A70;
+Gte_otz = 0x80139A78;
+Gte_sxy = 0x80139A80;
+Gte_sxy1 = 0x80139A88;
+Gte_sxy2 = 0x80139A90;
+Gfx_2d_mtx = 0x80139AA0;
+Sched_back_msg = 0x80139B20;
+Sched_back_mq = 0x80139B30;
+Hit_flg_80139B90 = 0x80139B90;
+nOb1 = 0x80139B94;
+nOb2 = 0x80139B98;
+nOb = 0x80139BA0;
+Pos_spd = 0x80139BC0;
+Pos_spd_add = 0x80139BC2;
+Om_Dir_spd = 0x80139BC4;
+Dir_spd_add = 0x80139BC6;
+Fall_spd = 0x80139BC8;
+Dir_sum = 0x80139BCA;
+Om_Ground = 0x80139BCC;
+Om_Add_dir = 0x80139BD0;
+In_water_flg = 0x80139BD8;
+Pc200_Id_card_work = 0x80139BE0;
+Pc200_pM1 = 0x80139BE4;
+Pc200_pM2 = 0x80139BE8;
+Pc613_M1 = 0x80139BEE;
+Pc613_M2 = 0x80139BEF;
+Hit_flg_80139E40 = 0x80139E40;
+Gnd_y = 0x80139E42;
+Tmp_Scd = 0x80139E50;
+Sched_flg = 0x80139E60;
+Audio_crit_timer = 0x80139E70;
+Audio_pri_timer = 0x80139E90;
+Rumble_tick_timer = 0x80139EF0;
+Sys_mq = 0x80139F10;
+Swap_mq = 0x80139F30;
+Vsync_mq = 0x80139F50;
+Dl0_done_mq = 0x80139F70;
+Dl1_done_mq = 0x80139F90;
+Dl2_done_mq = 0x80139FB0;
+Audio_done_mq = 0x80139FD0;
+Sys_msgs = 0x80139FF0;
+Swap_msg = 0x8013A040;
+Vsync_msg = 0x8013A044;
+Dl0_done_msg = 0x8013A048;
+Dl1_done_msg = 0x8013A04C;
+Dl2_done_msg = 0x8013A050;
+Sub_thread_msgs = 0x8013A060;
+Audio_done_msgs = 0x8013A0B0;
+Dl3_done_mq = 0x8013A100;
+Dl3_done_msg = 0x8013A118;
+Key_work_8013A120 = 0x8013A120;
+At_Dir_spd = 0x8013A124;
+At_Spd_add = 0x8013A126;
+At_pOwork = 0x8013A128;
+pItem_dat = 0x8013A130;
+Snd_push_tbl = 0x8013A140;
+Snd_push_cnt = 0x8013A168;
+Snd_listener = 0x8013A170;
+Pak_mq = 0x8013A230;
+Si_mq = 0x8013A2F0;
+Rumble_timer = 0x8013A320;
+Cont_status = 0x8013A340;
+Dma_list_mb = 0x8013A350;
+bk_view = 0x8013A370;
+shot = 0x8013A380;
+bk_sub_thread = 0x8013A388;
+pGet_item_pix = 0x8013A390;
+File_line = 0x8013A3A0;
+Print_num_buf = 0x8013A3E0;
+pDoor = 0x8013A430;
+Movie_view_bak = 0x8013A440;
+seqNote = 0x8013A480;
+noteFree = 0x8013BC80;
+seqInstance = 0x8013BC90;
+curSeqId = 0x80143C50;
+curFadeOutState = 0x80143C54;
+cseq = 0x80143C58;
+seq_next_id = 0x80143C5C;
+Audio_task = 0x80143C60;
+Snd_os_thread = 0x80143CA0;
+pSnd_thread_stack = 0x80143E50;
+Snd_thread_mq = 0x80143E60;
+Snd_thread_msg = 0x80143E80;
+Snd_ai_msg = 0x80143E90;
+Snd_buf = 0x80143EA0;
+salAIBufferIndex = 0x80143F00;
+Snd_out_rate = 0x80143F04;
+Snd_halted = 0x80143F08;
+Snd_buf_num = 0x80143F0A;
+Hw_voice = 0x80143F0C;
+Hw_voice_mem = 0x80143F10;
+salNumVoices = 0x80143F14;
+salFrame = 0x80143F16;
+Snd_frame_samples = 0x80143F20;
+D_80143F24 = 0x80143F24;
+Snd_dma_mq = 0x80143F30;
+Snd_dma_msg = 0x80143F48;
+Audio_task_busy = 0x80143F4C;
+Audio_task_run = 0x80143F4D;
+Snd_frame_max = 0x80143F4E;
+Snd_frame = 0x80143F50;
+pSnd_frame_no = 0x80143F54;
+Snd_frame_buf = 0x80143F58;
+Snd_frame_cnt = 0x80143F60;
+Snd_state = 0x80143F64;
+Hw_reverb = 0x80143F68;
+Hw_reverb_buf = 0x80143F70;
+Snd_buf_nodes = 0x80143F78;
+Snd_buf_data = 0x80143F7C;
+pSnd_buf_cache = 0x80143F84;
+pSnd_buf_free = 0x80143F88;
+Sample_cache_buf = 0x80143F8C;
+Sample_cache_nodes = 0x80143F90;
+Sample_cache_head = 0x80143F94;
+Sample_cache_tail = 0x80143F98;
+Sample_cache_free = 0x80143F9C;
+Snd_buf_wait = 0x80143FA2;
+Snd_drv_mq = 0x80143FB0;
+Snd_drv_msg = 0x80143FC8;
+Snd_dma_cnt = 0x80143FCC;
+Snd_dma_ptr = 0x80143FD0;
+pStream_read_func = 0x80143FD4;
+pStream_frame_func = 0x80143FD8;
+Snd_dma_line = 0x80143FDC;
+Snd_25fps = 0x80143FE8;
+Snd_dma = 0x80143FEC;
+salHooks = 0x80143FF0;
+synthTicksPerSecond = 0x80144010;
+synthMaxSFX = 0x80144440;
+D_80144444 = 0x80144444;
+synthVoice = 0x80144448;
+synthDeltaTime = 0x80147848;
+synthPbInfo = 0x80147850;
+synthVoiceNum = 0x80147A58;
+synthMaxMusic = 0x80147A59;
+synthTrackVolume = 0x80147A60;
+synthMasterFader = 0x80147AA0;
+synthNumSamples = 0x80147FA0;
+synthMixFrq = 0x80147FA4;
+Voice_check_busy = 0x80147FA8;
+synthIsMono = 0x80147FA9;
+synthGlobalVariable = 0x80147FB0;
+gsSp = 0x80147FD0;
+gs = 0x80147FE0;
+streamInfo = 0x801481E0;
+One_shot_emitter = 0x801484E0;
+startGroup = 0x80148530;
+startGroupNum = 0x801486B0;
+startListNum = 0x801486C0;
+startListNumnum = 0x80148A40;
+runList = 0x80148A50;
+runListNum = 0x80148BD0;
+s3dEmitterRoot = 0x80148BD4;
+s3dListenerRoot = 0x80148BD8;
+midi_lastNote = 0x80148BE0;
+fx_lastNote = 0x80148C60;
+midi_ctrl = 0x80148C80;
+fx_ctrl = 0x8014CF80;
+midi_portstate = 0x8014E040;
+fx_portstate = 0x8014E0C0;
+macBase = 0x8014E0E0;
+macMain = 0x8014E0E4;
+macKey = 0x8014E0E8;
+macResult = 0x8014E0F0;
+smpKey = 0x8014E100;
+smpResult = 0x8014E11C;
+smpHeader = 0x8014E120;
+curveKey = 0x8014E128;
+curveResult = 0x8014E130;
+keymapKey = 0x8014E138;
+keymapResult = 0x8014E140;
+layerKey = 0x8014E150;
+layerResult = 0x8014E15C;
+fxKey = 0x8014E160;
+dataSmpSDirNum = 0x8014E16C;
+dataSmpSDirs = 0x8014E170;
+dataCurveNum = 0x8014E1D0;
+dataCurveTab = 0x8014E1E0;
+dataKeymapNum = 0x801521E0;
+dataKeymapTab = 0x801521F0;
+dataLayerNum = 0x801529F0;
+dataLayerTab = 0x80152A00;
+dataMacTotal = 0x80153600;
+dataMacMainTab = 0x80153610;
+dataMacSubTabmem = 0x80153E10;
+dataFXGroupNum = 0x80157E10;
+dataFXGroups = 0x80157E20;
+vidCurrentId = 0x80158220;
+vidListTab = 0x80158230;
+vidRoot = 0x80158430;
+vidFree = 0x80158434;
+voicePrioSortRootList = 0x80158438;
+voiceMusicRunning = 0x80158838;
+voiceListInsert = 0x80158839;
+voicePrioSortRootListRoot = 0x8015883A;
+voiceFxRunning = 0x8015883C;
+voicePrioSortVoices = 0x80158840;
+voiceList = 0x801588C0;
+voicePrioSortVoicesRoot = 0x80158940;
+voiceListRoot = 0x80158A40;
+synth_last_fxstarted = 0x80158A80;
+synth_last_started = 0x80158AA0;
+Stream = 0x80158B20;
+Stream_handle = 0x8015AF70;
+Stream_file = 0x8015AF74;
+Stream_rom = 0x8015AF78;
+pStream_tbl = 0x8015AF7C;
+Stream_cnt = 0x8015AF80;
+Stream_buf = 0x8015AF88;
+Stream_flg = 0x8015AF90;
+Stream_lock = 0x8015AFA0;
+Stream_lock_mesg = 0x8015AFB8;
+Stream_dma_cnt = 0x8015AFC0;
+Stream_dma = 0x8015AFD0;
+Stream_reads_done = 0x8015B000;
+Stream_dma_mq = 0x8015B010;
+Stream_dma_mesg = 0x8015B028;
+Title_game_init = 0x8015FDE0;
+Kage_rgb_tbl = 0x80160870;
+File2_keep_flg = 0x80160C18;
+Em110 = 0x80161CF0;
+Em120 = 0x80161CF0;
+Em121 = 0x80161CF0;
+Em123 = 0x80161CF0;
+Em125 = 0x80161CF0;
+Em126 = 0x80161CF0;
+Em127 = 0x80161CF0;
+Em128 = 0x80161CF0;
+Em129 = 0x80161CF0;
+Em12c = 0x80161CF0;
+Em12d = 0x80161CF0;
+Em12e = 0x80161CF0;
+Em12f = 0x80161CF0;
+Em130 = 0x80161CF0;
+Em131 = 0x80161CF0;
+Em133 = 0x80161CF0;
+Em134 = 0x80161CF0;
+Em136 = 0x80161CF0;
+Em137 = 0x80161CF0;
+Em138 = 0x80161CF0;
+Em13a = 0x80161CF0;
+Em13b = 0x80161CF0;
+Em13e = 0x80161CF0;
+Em13f = 0x80161CF0;
+Em12a = 0x80162C1C;
+Em12b = 0x80163264;
+Em124 = 0x80164608;
+Em122 = 0x80164694;
+Em210 = 0x8016E880;
+Em220 = 0x8016E880;
+Em221 = 0x8016E880;
+Em223 = 0x8016E880;
+Em225 = 0x8016E880;
+Em226 = 0x8016E880;
+Em227 = 0x8016E880;
+Em228 = 0x8016E880;
+Em229 = 0x8016E880;
+Em22c = 0x8016E880;
+Em22d = 0x8016E880;
+Em22e = 0x8016E880;
+Em22f = 0x8016E880;
+Em230 = 0x8016E880;
+Em231 = 0x8016E880;
+Em233 = 0x8016E880;
+Em234 = 0x8016E880;
+Em236 = 0x8016E880;
+Em237 = 0x8016E880;
+Em238 = 0x8016E880;
+Em23a = 0x8016E880;
+Em23b = 0x8016E880;
+Em23e = 0x8016E880;
+Em23f = 0x8016E880;
+Em22a = 0x8016F7AC;
+Em22b = 0x8016FDF4;
+Em224 = 0x80171198;
+Em222 = 0x80171224;
+Config = 0x8017B4A4;
+Movie_pad_count = 0x80180C10;
+Fb_addr = 0x80184B30;
+Fb_shown = 0x80184B38;
+Dl_segment = 0x80184B3C;
+Movie_stop = 0x8018547C;
+Cfb_area = 0x801899F0;
+func_84001008 = 0x84001008;
+func_84001064 = 0x84001064;

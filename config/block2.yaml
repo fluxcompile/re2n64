@@ -1,0 +1,6 @@
+# Table0 block 2, loaded at 0x8015B030
+sha1: 2fb5a3f1818795c8876521999bd7bccfda87d812
+files:
+  - [0x0, c, title]
+  - [0x53E0, .rodata, title]
+  - [0x5490, .data, title]

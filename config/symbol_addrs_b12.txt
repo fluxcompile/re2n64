@@ -1,0 +1,83 @@
+Em121 = 0x80161CF0; // module=em21
+Em21_kage_set = 0x80161E14; // module=em21
+Em21_Init = 0x80161EA0; // module=em21
+Em21_Move = 0x80162098; // module=em21
+Em21_br_wait_i = 0x80162254; // module=em21
+Em21_mv_wait_i = 0x80162340; // module=em21
+Em21_br_go_wait_i = 0x80162720; // module=em21
+Em21_mv_go_wait_i = 0x80162728; // module=em21
+Em21_br_take_off_i = 0x801627B4; // module=em21
+Em21_mv_take_off_i = 0x801627BC; // module=em21
+Em21_br_glide_i = 0x80162A48; // module=em21
+Em21_mv_glide_i = 0x80162A50; // module=em21
+Em21_br_flight_i = 0x80162C40; // module=em21
+Em21_mv_flight_i = 0x80162D54; // module=em21
+Em21_br_up_i = 0x80162E84; // module=em21
+Em21_mv_up_i = 0x80162F48; // module=em21
+Em21_br_down_i = 0x8016302C; // module=em21
+Em21_mv_down_i = 0x801630F0; // module=em21
+Em21_br_landing_i = 0x801631D4; // module=em21
+Em21_mv_landing_i = 0x801631DC; // module=em21
+Em21_br_quick_turn_i = 0x801634EC; // module=em21
+Em21_mv_quick_turn_i = 0x80163508; // module=em21
+Em21_br_jump_i = 0x8016367C; // module=em21
+Em21_mv_jump_i = 0x80163684; // module=em21
+Em21_br_fall_i = 0x80163738; // module=em21
+Em21_mv_fall_i = 0x80163740; // module=em21
+Em21_br_crash_f_i = 0x801638E0; // module=em21
+Em21_mv_crash_f_i = 0x8016394C; // module=em21
+Em21_br_crash_i = 0x80163B44; // module=em21
+Em21_mv_crash_i = 0x80163B60; // module=em21
+Em21_br_peck_f_i = 0x80163D90; // module=em21
+Em21_mv_peck_f_i = 0x80163E08; // module=em21
+Em21_br_peck_i = 0x80164038; // module=em21
+Em21_mv_peck_i = 0x80164054; // module=em21
+Em21_Damage = 0x80164490; // module=em21
+Em21_dm00 = 0x80164504; // module=em21
+Em21_dm01 = 0x80164890; // module=em21
+Em21_parts_bobm_set = 0x80164AF0; // module=em21
+Em21_parts_fall_set = 0x80164B50; // module=em21
+Em21_dm02 = 0x80164BFC; // module=em21
+Em21_dm03 = 0x80164EC8; // module=em21
+Em21_Die = 0x80165120; // module=em21
+Em21_Scenario = 0x80165128; // module=em21
+Em21_sce_wait = 0x8016519C; // module=em21
+Em21_sce_rush = 0x80165284; // module=em21
+Em21_sce_crash = 0x8016543C; // module=em21
+Em21_Dead = 0x8016558C; // module=em21
+Em21_dead_normal = 0x801655C0; // module=em21
+Em21_dead_bomb = 0x8016581C; // module=em21
+Em21_dead_bow = 0x80165850; // module=em21
+Em21_dead_instant = 0x80165AA8; // module=em21
+Em21_foot_set = 0x80165BC4; // module=em21
+Em21_r0_set = 0x80165C58; // module=em21
+Em21_r1_set = 0x80165C68;
+Em21_sca_avoid_ck = 0x80165C74; // module=em21
+Em21_attack_ck = 0x80165DA8; // module=em21
+Em21_run_away_ck = 0x80165F80; // module=em21
+Em21_pl_dead_ck = 0x80165FF0; // module=em21
+Em21_lock_off_ck = 0x8016601C; // module=em21
+Em21_set_flg_all = 0x8016608C; // module=em21
+Em_21_blood_call = 0x80166100; // module=em21
+Em_21_blood_call2 = 0x8016618C; // module=em21
+Em_21_feather_call = 0x801661D8; // module=em21
+Em21_atd_set = 0x80166294;
+Pldamege_Em121 = 0x801662A8; // module=em21
+Em21_pldm00 = 0x801662DC; // module=em21
+Em21_dummy_br = 0x801663E8; // module=em21
+Em21_dummy = 0x801663F0; // module=em21
+Em23_life = 0x80166540;
+Em23_life_easy = 0x80166542;
+Em2a_life = 0x80166544;
+Em2a_life_easy = 0x80166558;
+Em2b_life = 0x8016656C;
+Em2b_life_easy = 0x8016656E;
+Em21_routine_0 = 0x80166570;
+Em21_indoor_br = 0x80166590;
+Em21_indoor_mv = 0x801665CC;
+Em21_outdoor_br = 0x80166608;
+Em21_outdoor_mv = 0x80166644;
+Em21_dm = 0x80166680;
+Em21_sce_mv = 0x801666CC;
+Em21_dead_mv = 0x801666D8;
+Pldamage_Em21_tbl = 0x801666E8;

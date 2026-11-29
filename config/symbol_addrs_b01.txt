@@ -1,0 +1,234 @@
+biniosim_init = 0x8017B410; // module=n64glue
+biniosim_refresh_buffer = 0x8017B44C; // module=n64glue
+biniosim_open = 0x8017B4D4; // module=n64glue
+biniosim_read = 0x8017B50C; // module=n64glue
+biniosim_close = 0x8017B598; // module=n64glue
+Mem_fill64 = 0x8017B5A0; // module=n64glue
+Write_Frame = 0x8017B5E8; // module=n64glue
+Movie_part_open = 0x8017B60C; // module=n64glue
+func_8017B7A0 = 0x8017B7A0; // module=n64glue
+Initialize_Buffer = 0x8017B7A8; // module=getbits
+Fill_Buffer = 0x8017B7E8; // module=getbits
+Get_Byte = 0x8017B8F4; // module=getbits
+Get_Word = 0x8017B98C; // module=getbits
+Get_Long = 0x8017B9BC; // module=getbits
+Next_Packet = 0x8017B9EC; // module=getbits
+Show_Bits = 0x8017BBB0; // module=getbits
+Get_Bits1 = 0x8017BBCC; // module=getbits
+Flush_Buffer = 0x8017BBE8; // module=getbits
+Flush_Buffer32 = 0x8017BD8C; // module=getbits
+Get_Bits = 0x8017BEC8; // module=getbits
+Get_Bits32 = 0x8017BEFC; // module=getbits
+Decode_MPEG1_Intra_Block = 0x8017BF30; // module=getblk
+Decode_MPEG1_Non_Intra_Block = 0x8017C38C; // module=getblk
+Decode_MPEG2_Intra_Block = 0x8017C788; // module=getblk
+Decode_MPEG2_Non_Intra_Block = 0x8017CC94; // module=getblk
+Headers = 0x8017D0F0; // module=gethdr
+Get_Hdr = 0x8017D158; // module=gethdr
+next_start_code = 0x8017D214; // module=gethdr
+sequence_header = 0x8017D25C; // module=gethdr
+group_of_pictures_header = 0x8017D404; // module=gethdr
+picture_header = 0x8017D460; // module=gethdr
+slice_header = 0x8017D524; // module=gethdr
+extension_and_user_data = 0x8017D61C; // module=gethdr
+sequence_extension = 0x8017D744; // module=gethdr
+sequence_display_extension = 0x8017D81C; // module=gethdr
+quant_matrix_extension = 0x8017D880; // module=gethdr
+sequence_scalable_extension = 0x8017D9E4; // module=gethdr
+picture_display_extension = 0x8017DA9C; // module=gethdr
+picture_coding_extension = 0x8017DB54; // module=gethdr
+picture_spatial_scalable_extension = 0x8017DCA4; // module=gethdr
+picture_temporal_scalable_extension = 0x8017DD70; // module=gethdr
+extra_bit_information = 0x8017DD78; // module=gethdr
+Decode_Picture = 0x8017DDB0; // module=getpic
+Output_Last_Frame_of_Sequence = 0x8017DF4C; // module=getpic
+picture_data = 0x8017DF6C; // module=getpic
+macroblock_modes = 0x8017EBB8; // module=getpic
+Clear_Block = 0x8017EDE4; // module=getpic
+Sum_Block = 0x8017EE88; // module=getpic
+Add_Block = 0x8017EED4; // module=getpic
+Get_macroblock_type = 0x8017F260; // module=getvlc
+Get_I_macroblock_type = 0x8017F370; // module=getvlc
+Get_P_macroblock_type = 0x8017F3B4; // module=getvlc
+Get_B_macroblock_type = 0x8017F430; // module=getvlc
+Get_D_macroblock_type = 0x8017F4AC; // module=getvlc
+Get_I_Spatial_macroblock_type = 0x8017F4DC; // module=getvlc
+Get_P_Spatial_macroblock_type = 0x8017F540; // module=getvlc
+Get_B_Spatial_macroblock_type = 0x8017F5BC; // module=getvlc
+Get_SNR_macroblock_type = 0x8017F658; // module=getvlc
+Get_motion_code = 0x8017F6BC; // module=getvlc
+Get_dmvector = 0x8017F7A0; // module=getvlc
+Get_coded_block_pattern = 0x8017F7DC; // module=getvlc
+Get_macroblock_address_increment = 0x8017F870; // module=getvlc
+Get_Luma_DC_dct_diff = 0x8017F94C; // module=getvlc
+Get_Chroma_DC_dct_diff = 0x8017F9EC; // module=getvlc
+idctrow = 0x8017FA90; // module=idct
+idctcol = 0x8017FCF0; // module=idct
+Fast_IDCT = 0x8017FF78; // module=idct
+Initialize_Fast_IDCT = 0x80180014; // module=idct
+Movie_alloc = 0x80180070; // module=n64mem
+func_801800E8 = 0x801800E8; // module=n64mem
+Movie_alloc_init = 0x801800F0; // module=n64mem
+motion_vectors = 0x80180150; // module=motion
+motion_vector = 0x801802A8; // module=motion
+decode_motion_vector = 0x801803E4; // module=motion
+Dual_Prime_Arithmetic = 0x8018046C; // module=motion
+Movie_bgm_play = 0x801805F0; // module=movie_cue
+Movie_bgm_stop = 0x801806CC; // module=movie_cue
+Movie_cue_set = 0x801806F4; // module=movie_cue
+Movie_snd_stop = 0x80180958; // module=movie_cue
+Movie_vi_mode_make = 0x80180A20; // module=movie_vi
+Movie_vi_mode_set = 0x80180B10; // module=movie_vi
+Movie_pad_open = 0x80180BE4; // module=movie_vi
+Movie_pad_count = 0x80180C10; // module=movie_vi
+Movie_play = 0x80180CD0; // module=movie_vi
+Initialize_Sequence = 0x80181020; // module=mpeg2dec
+Error = 0x801813C8; // module=mpeg2dec
+Print_Bits = 0x801813D0; // module=mpeg2dec
+Decode_frame = 0x801813D8; // module=mpeg2dec
+Frame_side_clear = 0x80181414; // module=mpeg2dec
+Movie_part_play = 0x8018152C; // module=mpeg2dec
+form_predictions = 0x801818A0; // module=recon
+form_prediction = 0x801822E4; // module=recon
+form_component_prediction = 0x801824C0; // module=recon
+pred_copy_16 = 0x801826C0; // module=recon
+pred_copy_8 = 0x8018277C; // module=recon
+pred_copy_16_avg = 0x801827F8; // module=recon
+pred_copy_8_avg = 0x801829B4; // module=recon
+pred_h_16 = 0x80182AB0; // module=recon
+pred_h_8 = 0x80182C28; // module=recon
+pred_h_16_avg = 0x80182D00; // module=recon
+pred_h_8_avg = 0x80182F78; // module=recon
+pred_v_16 = 0x801830D0; // module=recon
+pred_v_8 = 0x80183298; // module=recon
+pred_v_16_avg = 0x801833A0; // module=recon
+pred_v_8_avg = 0x80183668; // module=recon
+pred_hv_16 = 0x801837F0; // module=recon
+pred_hv_8 = 0x80183A40; // module=recon
+pred_hv_16_avg = 0x80183B90; // module=recon
+pred_hv_8_avg = 0x80183EA4; // module=recon
+Bin_ofs = 0x80184B20;
+Bin_buf = 0x80184B24;
+Bin_buf_left = 0x80184B28;
+Bin_file_left = 0x80184B2C;
+Fb_addr = 0x80184B30;
+Fb_shown = 0x80184B38;
+display_frame = 0x80184B3C;
+stwc_table = 0x80184B50;
+stwclass_table = 0x80184B5C;
+PMBtab0 = 0x80184B70;
+PMBtab1 = 0x80184B80;
+BMBtab0 = 0x80184B90;
+BMBtab1 = 0x80184BB0;
+spIMBtab = 0x80184BC0;
+spPMBtab0 = 0x80184BE0;
+spPMBtab1 = 0x80184C00;
+spBMBtab0 = 0x80184C20;
+spBMBtab1 = 0x80184C3C;
+spBMBtab2 = 0x80184C54;
+SNRMBtab = 0x80184C64;
+MVtab0 = 0x80184C74;
+MVtab1 = 0x80184C84;
+MVtab2 = 0x80184C94;
+CBPtab0 = 0x80184CAC;
+CBPtab1 = 0x80184CEC;
+CBPtab2 = 0x80184D6C;
+MBAtab1 = 0x80184D7C;
+MBAtab2 = 0x80184D9C;
+DClumtab0 = 0x80184E6C;
+DClumtab1 = 0x80184EAC;
+DCchromtab0 = 0x80184ECC;
+DCchromtab1 = 0x80184F0C;
+DCTtabfirst = 0x80184F4C;
+DCTtabnext = 0x80184F70;
+DCTtab0 = 0x80184F94;
+DCTtab0a = 0x80185048;
+DCTtab1 = 0x8018533C;
+DCTtab1a = 0x80185354;
+DCTtab2 = 0x8018536C;
+DCTtab3 = 0x8018539C;
+DCTtab4 = 0x801853CC;
+DCTtab5 = 0x801853FC;
+DCTtab6 = 0x8018542C;
+Movie_mem_page = 0x80185460;
+Movie_mem_ofs = 0x80185464;
+Movie_mem_page_no = 0x80185468;
+Part_no = 0x80185470;
+Se_cue = 0x80185474;
+Bgm_cue = 0x80185478;
+Movie_stop = 0x8018547C;
+Se_handle = 0x80185480;
+Se_handle_old = 0x80185484;
+Bgm_handle = 0x80185488;
+View_bak = 0x8018548C;
+Fb_side_cleared = 0x80185490;
+pMovie_pad = 0x80185498;
+scan = 0x801854A0;
+default_intra_quantizer_matrix = 0x80185520;
+Non_Linear_quantizer_scale = 0x80185560;
+Inverse_Table_6_9 = 0x80185580;
+Table_6_20 = 0x80185600;
+D_8018560C = 0x8018560C;
+backward_reference_frame = 0x80185710;
+forward_reference_frame = 0x8018571C;
+auxframe = 0x80185728;
+current_frame = 0x80185734;
+Clip = 0x80185740;
+horizontal_size = 0x80185744;
+vertical_size = 0x80185748;
+mb_width = 0x8018574C;
+mb_height = 0x80185750;
+Coded_Picture_Width = 0x80185754;
+Coded_Picture_Height = 0x80185758;
+chroma_format = 0x8018575C;
+Chroma_Width = 0x80185760;
+Chroma_Height = 0x80185764;
+block_count = 0x80185768;
+picture_coding_type = 0x8018576C;
+forward_f_code = 0x80185770;
+backward_f_code = 0x80185774;
+full_pel_forward_vector = 0x80185778;
+full_pel_backward_vector = 0x8018577C;
+Fault_Flag = 0x80185780;
+D_80185784 = 0x80185784;
+progressive_sequence = 0x80185788;
+f_code_0_0 = 0x8018578C;
+f_code_0_1 = 0x80185790;
+f_code_1_0 = 0x80185794;
+f_code_1_1 = 0x80185798;
+intra_dc_precision = 0x8018579C;
+picture_structure = 0x801857A0;
+top_field_first = 0x801857A4;
+frame_pred_frame_dct = 0x801857A8;
+concealment_motion_vectors = 0x801857AC;
+intra_vlc_format = 0x801857B0;
+repeat_first_field = 0x801857B4;
+progressive_frame = 0x801857B8;
+Second_Field = 0x801857BC;
+spatial_temporal_weight_code_table_index = 0x801857C0;
+lower_layer_prediction_horizontal_size = 0x801857C4;
+lower_layer_prediction_vertical_size = 0x801857C8;
+horizontal_subsampling_factor_m = 0x801857CC;
+horizontal_subsampling_factor_n = 0x801857D0;
+vertical_subsampling_factor_m = 0x801857D4;
+vertical_subsampling_factor_n = 0x801857D8;
+lower_layer_temporal_reference = 0x801857DC;
+lower_layer_horizontal_offset = 0x801857E0;
+lower_layer_vertical_offset = 0x801857E4;
+lower_layer_progressive_frame = 0x801857E8;
+lower_layer_deinterlaced_field_select = 0x801857EC;
+llframe0 = 0x801857F0;
+llframe1 = 0x801857FC;
+lltmp = 0x80185808;
+D_8018580C = 0x8018580C;
+Two_Streams = 0x80185810;
+D_80185814 = 0x80185814;
+matrix_coefficients = 0x80185818;
+System_Stream_Flag = 0x8018581C;
+No_Write_Flag = 0x80185820;
+base = 0x80185824;
+enhan = 0x8018625C;
+ld = 0x80186C94;
+Bitstream_Framenum = 0x80186C98;
+iclip = 0x80186CA0;
+iclp = 0x801874A0;

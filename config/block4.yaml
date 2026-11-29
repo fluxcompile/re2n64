@@ -1,0 +1,6 @@
+# Table0 block 4, loaded at 0x8017B410
+sha1: 1f8a2e3b8ec5826e0261c0b2a24295d9d172dfbb
+files:
+  - [0x0, c, config]
+  - [0x29D0, .rodata, config]
+  - [0x2A10, .data, config]

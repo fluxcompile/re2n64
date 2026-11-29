@@ -1,0 +1,112 @@
+Em110 = 0x80161CF0; // module=em10
+Em10_Init = 0x80162094; // module=em10
+Em10_Move = 0x80162A2C; // module=em10
+Em10_Move_type00 = 0x80162A64; // module=em10
+Em10_Move_type01 = 0x80162AE0; // module=em10
+Em10_mv00_br = 0x80162B5C; // module=em10
+Em10_mv00 = 0x80162CC0; // module=em10
+Em10_seq_sound = 0x80162F78; // module=em10
+Em10_mv01_br = 0x80162FBC; // module=em10
+Em10_mv01 = 0x8016332C; // module=em10
+Em10_mv02_br = 0x8016384C; // module=em10
+Em10_mv02 = 0x80163B6C; // module=em10
+Em10_mv03_br = 0x80163EDC; // module=em10
+Em10_mv03 = 0x80163EE4; // module=em10
+Em10_mv04_br = 0x80164828; // module=em10
+Em10_mv04 = 0x80164964; // module=em10
+Em10_mv05_br = 0x80164AAC; // module=em10
+Em10_mv05 = 0x80164AB4; // module=em10
+Em10_mv06_br = 0x80164ABC; // module=em10
+Em10_mv06 = 0x80164AC4; // module=em10
+Em10_mv07_br = 0x80165098; // module=em10
+Em10_mv07 = 0x801650A0; // module=em10
+Em10_mv08_br = 0x80165254; // module=em10
+Em10_mv08 = 0x8016525C; // module=em10
+Em10_mv09_br = 0x80165364; // module=em10
+Em10_mv09 = 0x80165424; // module=em10
+Em10_mv0a_br = 0x80165444; // module=em10
+Em10_mv0a = 0x8016544C; // module=em10
+Em10_mv0b_br = 0x8016571C; // module=em10
+Em10_mv0b = 0x80165724; // module=em10
+Em10_mv0c_br = 0x80165A40; // module=em10
+Em10_mv0c = 0x80165A48; // module=em10
+Em10_mv0d_br = 0x80165C60; // module=em10
+Em10_mv0d = 0x80165C68; // module=em10
+Em10_mv0e_br = 0x80165EA8; // module=em10
+Em10_mv0e = 0x80165FDC; // module=em10
+Em10_mv0f_br = 0x801661C8; // module=em10
+Em10_mv0f = 0x801661D0; // module=em10
+Em10_mv10_br = 0x801665C8; // module=em10
+Em10_mv10 = 0x801665D0; // module=em10
+Em10_mv11_br = 0x801666A0; // module=em10
+Em10_mv11 = 0x801666A8; // module=em10
+Em10_Damage = 0x80166788; // module=em10
+Em10_dm00 = 0x80166C1C; // module=em10
+Em10_dm01 = 0x8016738C; // module=em10
+Em10_Firedm = 0x80167910;
+Em10_Ryudm = 0x80167ABC;
+Em10_Tudm = 0x80167BA4; // module=em10
+Em10_Spdm = 0x80167C88; // module=em10
+Em10_dm02 = 0x80167EBC; // module=em10
+Em10_dm03 = 0x801686F0; // module=em10
+Em10_dm04 = 0x801687E4; // module=em10
+Em10_dm05 = 0x80168BCC; // module=em10
+Em10_dm06 = 0x80169060; // module=em10
+Em10_dm07 = 0x8016922C; // module=em10
+Em10_dm08 = 0x8016964C; // module=em10
+Em10_Die = 0x801699D4; // module=em10
+Em10_die00 = 0x80169C68; // module=em10
+Em10_die01 = 0x8016A12C; // module=em10
+Em10_die02 = 0x8016A2EC; // module=em10
+Em10_die03 = 0x8016AA90; // module=em10
+Em10_die04 = 0x8016AE0C; // module=em10
+Em10_die05 = 0x8016B1F4; // module=em10
+Em10_Scenario = 0x8016B4F0; // module=em10
+Em10_sce00 = 0x8016B524; // module=em10
+Em10_sce01 = 0x8016B594; // module=em10
+Em10_sce02 = 0x8016B630; // module=em10
+Em10_sce03 = 0x8016B820; // module=em10
+Em10_sce04 = 0x8016BA14; // module=em10
+Em10_Dead = 0x8016BC30; // module=em10
+Pldamege_Em110 = 0x8016C0B4; // module=em10
+Em10_pldm00 = 0x8016C130; // module=em10
+Em10_pldm01 = 0x8016C6A4; // module=em10
+Em10_pldm02 = 0x8016C6AC; // module=em10
+Pldie_Em110 = 0x8016CAF8; // module=em10
+Em10_pldie00 = 0x8016CB84; // module=em10
+Em10_Kahannsin_walk = 0x8016CEC4; // module=em10
+Em10_Kubigoro = 0x8016D348; // module=em10
+Em10_water = 0x8016D778; // module=em10
+Em10_ude_down = 0x8016D960; // module=em10
+Em10_life = 0x8016DF90;
+Em10_life_easy = 0x8016DFB0;
+Em23_life = 0x8016DFD0;
+Em23_life_easy = 0x8016DFD2;
+Em2a_life = 0x8016DFD4;
+Em2a_life_easy = 0x8016DFE8;
+Em2b_life = 0x8016DFFC;
+Em2b_life_easy = 0x8016DFFE;
+Subpl_walk_8016E000 = 0x8016E000;
+Subpl_back_8016E040 = 0x8016E040;
+Subpl_dir_8016E080 = 0x8016E080;
+Subpl_ato_8016E0C0 = 0x8016E0C0;
+Subpl_run_8016E100 = 0x8016E100;
+Em4a_zobiparts_tbl_8016E140 = 0x8016E140;
+Em10_routine_0 = 0x8016E150;
+Em10_Move_type = 0x8016E174;
+Em10_mv_br_type00 = 0x8016E1AC;
+Em10_mv_type00 = 0x8016E1EC;
+Em10_mv_br_type01 = 0x8016E22C;
+Em10_mv_type01 = 0x8016E238;
+Em10_walk_rnd = 0x8016E244;
+Em10_dm = 0x8016E284;
+Em10_haidm = 0x8016E50C;
+Em10_dm00_usonum = 0x8016E554;
+Em10_die = 0x8016E568;
+Em10_haidie = 0x8016E7F0;
+Em10_sce = 0x8016E838;
+Pldamage_Em10_tbl = 0x8016E84C;
+Pldie_Em10_tbl = 0x8016E85C;
+D_8016E864 = 0x8016E864;
+Em10_pldm00_hajiki = 0x8016E870;
+Em10_hajiki_no = 0x8016E874;

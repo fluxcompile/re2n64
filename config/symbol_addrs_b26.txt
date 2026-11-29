@@ -1,0 +1,65 @@
+Em12f = 0x80161CF0; // module=em2f
+Em2f_after = 0x80161DC4; // module=em2f
+Em2f_Init = 0x80161DE0; // module=em2f
+Em2f_Move = 0x80162024; // module=em2f
+Em2f_Mv_dummy = 0x8016205C;
+Em2f_Mv_move = 0x80162064; // module=em2f
+Em2f_move_taiki = 0x80162114; // module=em2f
+Em2f_move_atck = 0x80162190; // module=em2f
+move_atck00 = 0x80162224; // module=em2f
+move_atck10 = 0x80162298; // module=em2f
+move_atck20 = 0x801623C4; // module=em2f
+move_atck20_0 = 0x801624A4; // module=em2f
+move_atck30 = 0x801624D0; // module=em2f
+Em2f_move_neck = 0x801624D8; // module=em2f
+Em2f_move_dmg = 0x801626B4; // module=em2f
+Em2f_move_color = 0x80162754; // module=em2f
+Em2f_move_ivyfall = 0x801627A8; // module=em2f
+Em2f_move_gas = 0x801627F0; // module=em2f
+Em2f_move_hole = 0x8016289C; // module=em2f
+Em2f_move_hole00 = 0x80162930; // module=em2f
+Em2f_move_hole10 = 0x80162A14; // module=em2f
+Em2f_Damage = 0x80162AC4; // module=em2f
+Em2f_dmg_down = 0x80162AF8; // module=em2f
+Em2f_dmg_fall = 0x80162CF4; // module=em2f
+Em2f_dmg_omake = 0x80162E14; // module=em2f
+Em2f_dmg_omake00 = 0x80162EE8; // module=em2f
+Em2f_dmg_omake10 = 0x80162FEC; // module=em2f
+Em2f_dmg_oki = 0x80163204; // module=em2f
+Em2f_dmg_H2SO4 = 0x801632A0; // module=em2f
+Em2f_dmg_bom = 0x80163410; // module=em2f
+Em2f_Die = 0x80163498; // module=em2f
+Em2f_Die_nml = 0x801634D8; // module=em2f
+Em2f_Die_fire = 0x80163578; // module=em2f
+Em2f_Scenario = 0x8016370C; // module=em2f
+Em2f_Dead = 0x80163714; // module=em2f
+Get_parts_pos = 0x80163724; // module=em2f
+On_Ivyparts = 0x8016375C; // module=em2f
+hit_ck_main = 0x80163898; // module=em2f
+Atck_hit_ck = 0x80163A30; // module=em2f
+Em2f_Pl_to_dmg = 0x80163AB8;
+Em2f_Pl_to_die = 0x80163B0C; // module=em2f
+Set_req = 0x80163B24; // module=em2f
+Pcolor_dec = 0x80163B50; // module=em2f
+Set_blood = 0x80163BB8; // module=em2f
+Iv_Jh_init = 0x80163C44; // module=em2f
+Iv_Jh_move = 0x80163C90; // module=em2f
+Em23_life = 0x80163D20;
+Em23_life_easy = 0x80163D22;
+Em2a_life = 0x80163D24;
+Em2a_life_easy = 0x80163D38;
+Em2b_life = 0x80163D4C;
+Em2b_life_easy = 0x80163D4E;
+Em2f_die_cnt = 0x80163D50;
+Em2f_routine_0 = 0x80163D54;
+Mv_move_tbl = 0x80163D74;
+move_atck_tbl = 0x80163D9C;
+atck_wait_tbl = 0x80163DA8;
+Em2f_dmg_tbl = 0x80163DB0;
+dmg_omake_tbl = 0x80163DC8;
+em2f_die_tbl = 0x80163DD0;
+blood_id_tbl = 0x80163E1C;
+Iv_jh0_tbl = 0x80163E40;
+Iv_jh0_head = 0x80163E68;
+Iv_jh1_tbl = 0x80163EA0;
+Iv_jh1_head = 0x80163ED4;

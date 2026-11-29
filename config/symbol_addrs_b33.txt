@@ -1,0 +1,56 @@
+Em138 = 0x80161CF0; // module=em38
+Em38_after = 0x80161D9C; // module=em38
+Em38_Init = 0x80161DA4; // module=em38
+Em38_Move = 0x80161EBC; // module=em38
+Em38_Move_type00 = 0x80161EF4; // module=em38
+Em38_Move_type01 = 0x80161F70; // module=em38
+Em38_mv00_br = 0x80161FEC; // module=em38
+Em38_mv00 = 0x80162054; // module=em38
+Em38_mv01_br = 0x801620A8; // module=em38
+Em38_mv01 = 0x8016211C; // module=em38
+Em38_mv02_br = 0x80162124; // module=em38
+Em38_mv02 = 0x8016212C; // module=em38
+Em38_mv03_br = 0x80162134; // module=em38
+Em38_mv03 = 0x8016213C; // module=em38
+Em38_mv04_br = 0x80162144; // module=em38
+Em38_mv04 = 0x8016214C; // module=em38
+Em38_mv05_br = 0x80162154; // module=em38
+Em38_mv05 = 0x8016215C; // module=em38
+Em38_mv06_br = 0x80162164; // module=em38
+Em38_mv06 = 0x8016216C; // module=em38
+Em38_mv07_br = 0x80162174; // module=em38
+Em38_mv07 = 0x8016217C; // module=em38
+Em38_mv08_br = 0x80162184; // module=em38
+Em38_mv08 = 0x8016218C; // module=em38
+Em38_mv09_br = 0x80162194; // module=em38
+Em38_mv09 = 0x8016219C; // module=em38
+Em38_Damage = 0x801621A4; // module=em38
+Em38_dm00 = 0x801621EC; // module=em38
+Em38_dm01 = 0x801621F4; // module=em38
+Em38_Die = 0x801621FC; // module=em38
+Em38_die00 = 0x80162244; // module=em38
+Em38_Scenario = 0x8016224C; // module=em38
+Em38_sce00 = 0x80162280; // module=em38
+Em38_Dead = 0x80162288; // module=em38
+Pldamege_Em138 = 0x80162290; // module=em38
+Em38_pldm00 = 0x801622C4; // module=em38
+Em38_pldm01 = 0x801623F0; // module=em38
+Pldie_Em138 = 0x80162568; // module=em38
+Em23_life = 0x801625C0;
+Em23_life_easy = 0x801625C2;
+Em2a_life = 0x801625C4;
+Em2a_life_easy = 0x801625D8;
+Em2b_life = 0x801625EC;
+Em2b_life_easy = 0x801625EE;
+Em38_routine_0 = 0x801625F0;
+Em38_Move_type = 0x80162610;
+Em38_mv_br_type00 = 0x80162618;
+Em38_mv_type00 = 0x80162620;
+Em38_mv_br_type01 = 0x80162628;
+Em38_mv_type01 = 0x80162628;
+Em38_dm = 0x80162628;
+Em38_Dm_cnt = 0x8016288C;
+Em38_die = 0x801628B0;
+Em38_sce = 0x80162B14;
+Pldamage_Em38_tbl = 0x80162B14;
+Pldie_Em38_tbl = 0x80162B1C;
